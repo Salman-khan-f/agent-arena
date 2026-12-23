@@ -65,6 +65,6 @@ class Bodyguard:
             return "kill"
         if agent.cash < 0 or agent.shares < 0:
             return "kill"
-        if agent.value(price) < agent.start_cash:
+        if agent.value(price) < agent.start_cash - 1e-9:  # ignore float rounding
             return "kill"
         return "ok"

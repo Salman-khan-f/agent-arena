@@ -27,26 +27,34 @@ class Colony:
         self.counter += 1
         return Agent(f"{self.market}-{self.counter}", sym)
 
-    def fx(self):
-        if not self.cfg["fx"]:
-            return 1.0
-        r = last_two_closes(self.cfg["fx"])
-        return r[0] if r else 1.0
+    def fetch(self):
+        """Return (rate, quotes, date), or None if any price is missing or stale."""
+        rate = 1.0
+        if self.cfg["fx"]:
+            r = last_two_closes(self.cfg["fx"])
+            if not r:
+                return None  # never treat rupees as dollars
+            rate = r[0]
+        quotes = {s: last_two_closes(s) for s in {a.symbol for a in self.agents}}
+        if not quotes or not all(quotes.values()):
+            return None
+        dates = {q[2] for q in quotes.values()}
+        if len(dates) != 1:
+            return None
+        date = dates.pop()
+        if self.last_date and date <= self.last_date:
+            return None
+        return rate, quotes, date
 
     def step(self):
-        rate = self.fx()
-        quotes, survivors = {}, []
-        date = None
+        data = self.fetch()
+        if not data:
+            return None
+        rate, quotes, date = data
+        survivors = []
         for a in self.agents:
-            if a.symbol not in quotes:
-                quotes[a.symbol] = last_two_closes(a.symbol)
             q = quotes[a.symbol]
-            if not q:
-                survivors.append(a)
-                continue
-            price, prev, date = q[0] / rate, q[1] / rate, q[2]
-            if date == self.last_date:
-                return None
+            price, prev = q[0] / rate, q[1] / rate
             action = a.decide(price, prev)
             a.trade(action, price)
             if self.guard.check(a, action, price) == "kill":
@@ -57,6 +65,8 @@ class Colony:
             else:
                 a.good_days = 0
             survivors.append(a)
+        # spawn after all deletions, so the colony never exceeds MAX_AGENTS
+        for a in list(survivors):
             if a.good_days >= SPAWN_DAYS and a.shares == 0 \
                     and len(survivors) < MAX_AGENTS:
                 self.counter += 1
@@ -65,7 +75,7 @@ class Colony:
                 a.good_days = 0
                 self.log.append(f"{date} {a.name} spawned {child.name}")
         self.agents = survivors
-        self.last_date = date or self.last_date
+        self.last_date = date
         return self.total(quotes, rate)
 
     def total(self, quotes, rate):
