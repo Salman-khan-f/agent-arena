@@ -1,0 +1,44 @@
+{
+  "US": {
+    "invested": 100.0,
+    "recovered": 0.0,
+    "counter": 1,
+    "last_date": "2026-12-23",
+    "log": [],
+    "agents": [
+      {
+        "name": "US-1",
+        "symbol": "AAPL",
+        "dip": 0.01,
+        "stop_loss": 0.03,
+        "take_profit": 0.02,
+        "cash": 100.0,
+        "shares": 0.0,
+        "buy_price": null,
+        "start_cash": 100.0,
+        "good_days": 0
+      }
+    ]
+  },
+  "IN": {
+    "invested": 100.0,
+    "recovered": 0.0,
+    "counter": 1,
+    "last_date": "2026-12-22",
+    "log": [],
+    "agents": [
+      {
+        "name": "IN-1",
+        "symbol": "RELIANCE.NS",
+        "dip": 0.01,
+        "stop_loss": 0.03,
+        "take_profit": 0.02,
+        "cash": 100.0,
+        "shares": 0.0,
+        "buy_price": null,
+        "start_cash": 100.0,
+        "good_days": 0
+      }
+    ]
+  }
+}
