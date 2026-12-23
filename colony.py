@@ -1,6 +1,6 @@
 import yfinance as yf
 from agents import Agent, Bodyguard
-from config import SPAWN_MARGIN, SPAWN_DAYS, MAX_AGENTS
+from config import START_CASH, SPAWN_MARGIN, SPAWN_DAYS, MAX_AGENTS
 
 def last_two_closes(ticker):
     h = yf.Ticker(ticker).history(period="7d")["Close"].dropna()
@@ -17,6 +17,9 @@ class Colony:
         self.last_date = state.get("last_date")
         self.log = state.get("log", [])
         saved = state.get("agents")
+        # invested: fresh money put in; recovered: what deleted agents still held
+        self.invested = state.get("invested", START_CASH if saved else 0.0)
+        self.recovered = state.get("recovered", 0.0)
         if saved:
             self.agents = [Agent.from_dict(a) for a in saved]
         else:
@@ -25,6 +28,7 @@ class Colony:
     def new_agent(self):
         sym = self.cfg["symbols"][self.counter % len(self.cfg["symbols"])]
         self.counter += 1
+        self.invested += START_CASH
         return Agent(f"{self.market}-{self.counter}", sym)
 
     def fetch(self):
@@ -58,6 +62,7 @@ class Colony:
             action = a.decide(price, prev)
             a.trade(action, price)
             if self.guard.check(a, action, price) == "kill":
+                self.recovered += a.value(price)
                 self.log.append(f"{date} {a.name} deleted at {a.value(price):.2f}")
                 continue
             if a.value(price) >= a.start_cash * SPAWN_MARGIN:
@@ -86,6 +91,7 @@ class Colony:
         return t
 
     def to_dict(self):
-        return {"counter": self.counter, "last_date": self.last_date,
+        return {"invested": self.invested, "recovered": self.recovered,
+                "counter": self.counter, "last_date": self.last_date,
                 "log": self.log[-200:],
                 "agents": [a.to_dict() for a in self.agents]}
