@@ -1,0 +1,81 @@
+import yfinance as yf
+from agents import Agent, Bodyguard
+from config import SPAWN_MARGIN, SPAWN_DAYS, MAX_AGENTS
+
+def last_two_closes(ticker):
+    h = yf.Ticker(ticker).history(period="7d")["Close"].dropna()
+    if len(h) < 2:
+        return None
+    return float(h.iloc[-1]), float(h.iloc[-2]), str(h.index[-1].date())
+
+class Colony:
+    def __init__(self, market, cfg, state=None):
+        self.market, self.cfg = market, cfg
+        self.guard = Bodyguard()
+        state = state or {}
+        self.counter = state.get("counter", 0)
+        self.last_date = state.get("last_date")
+        self.log = state.get("log", [])
+        saved = state.get("agents")
+        if saved:
+            self.agents = [Agent.from_dict(a) for a in saved]
+        else:
+            self.agents = [self.new_agent()]
+
+    def new_agent(self):
+        sym = self.cfg["symbols"][self.counter % len(self.cfg["symbols"])]
+        self.counter += 1
+        return Agent(f"{self.market}-{self.counter}", sym)
+
+    def fx(self):
+        if not self.cfg["fx"]:
+            return 1.0
+        r = last_two_closes(self.cfg["fx"])
+        return r[0] if r else 1.0
+
+    def step(self):
+        rate = self.fx()
+        quotes, survivors = {}, []
+        date = None
+        for a in self.agents:
+            if a.symbol not in quotes:
+                quotes[a.symbol] = last_two_closes(a.symbol)
+            q = quotes[a.symbol]
+            if not q:
+                survivors.append(a)
+                continue
+            price, prev, date = q[0] / rate, q[1] / rate, q[2]
+            if date == self.last_date:
+                return None
+            action = a.decide(price, prev)
+            a.trade(action, price)
+            if self.guard.check(a, action, price) == "kill":
+                self.log.append(f"{date} {a.name} deleted at {a.value(price):.2f}")
+                continue
+            if a.value(price) >= a.start_cash * SPAWN_MARGIN:
+                a.good_days += 1
+            else:
+                a.good_days = 0
+            survivors.append(a)
+            if a.good_days >= SPAWN_DAYS and a.shares == 0 \
+                    and len(survivors) < MAX_AGENTS:
+                self.counter += 1
+                child = a.spawn(f"{self.market}-{self.counter}")
+                survivors.append(child)
+                a.good_days = 0
+                self.log.append(f"{date} {a.name} spawned {child.name}")
+        self.agents = survivors
+        self.last_date = date or self.last_date
+        return self.total(quotes, rate)
+
+    def total(self, quotes, rate):
+        t = 0.0
+        for a in self.agents:
+            q = quotes.get(a.symbol)
+            t += a.value(q[0] / rate) if q else a.cash
+        return t
+
+    def to_dict(self):
+        return {"counter": self.counter, "last_date": self.last_date,
+                "log": self.log[-200:],
+                "agents": [a.to_dict() for a in self.agents]}
