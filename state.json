@@ -2,7 +2,7 @@
  "US": {
   "counter": 14,
   "last_date": "2026-12-23",
-  "last_bar": "2026-12-24T17:30:00+00:00",
+  "last_bar": "2026-12-24T17:45:00+00:00",
   "waiting": {
    "day": "2026-12-23",
    "tries": 1
@@ -64,7 +64,7 @@
     "entry": 352.010009765625,
     "entry_time": "2026-12-24T17:00:00+00:00",
     "cost": 98.97384527485653,
-    "mark": 350.4200134277344,
+    "mark": 350.3699951171875,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
@@ -89,7 +89,7 @@
     "entry": 1348.9200439453125,
     "entry_time": "2026-12-24T15:45:00+00:00",
     "cost": 99.63218208589315,
-    "mark": 1346.6800537109375,
+    "mark": 1347.06005859375,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
@@ -106,19 +106,19 @@
      "gap": 0.008,
      "stop": 0.01
     },
-    "cash": 0.0,
+    "cash": 99.43688254651417,
     "start_cash": 100.0,
     "born": null,
-    "symbol": "SNDK",
-    "shares": 1.138160641704326,
-    "entry": 88.84500122070312,
-    "entry_time": "2026-12-24T16:30:00+00:00",
-    "cost": 101.1704688359951,
-    "mark": 88.18000030517578,
+    "symbol": null,
+    "shares": 0.0,
+    "entry": null,
+    "entry_time": null,
+    "cost": 0.0,
+    "mark": null,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 2,
+    "closed": 3,
     "wins": 1,
     "trades_today": 1,
     "trade_day": "2026-12-24",
@@ -139,7 +139,7 @@
     "entry": 214.39999389648438,
     "entry_time": "2026-12-24T17:45:00+00:00",
     "cost": 100.96373795707525,
-    "mark": 214.39999389648438,
+    "mark": 213.97999572753906,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
@@ -749,7 +749,7 @@
   "last_bar": null,
   "waiting": {
    "day": "2026-12-24",
-   "tries": 1
+   "tries": 2
   },
   "money": {
    "intraday": {
@@ -1490,7 +1490,7 @@
  "RW": {
   "counter": 14,
   "last_date": "2026-12-23",
-  "last_bar": "2026-12-24T17:30:00+00:00",
+  "last_bar": "2026-12-24T17:45:00+00:00",
   "waiting": {
    "day": "2026-12-23",
    "tries": 1
@@ -1526,7 +1526,7 @@
     "entry": 98.98999786376953,
     "entry_time": "2026-12-24T15:45:00+00:00",
     "cost": 100.71439287669531,
-    "mark": 98.8949966430664,
+    "mark": 98.86000061035156,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
@@ -1551,7 +1551,7 @@
     "entry": 58.880001068115234,
     "entry_time": "2026-12-24T15:45:00+00:00",
     "cost": 99.80626741618518,
-    "mark": 58.86000061035156,
+    "mark": 58.88999938964844,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
@@ -1584,7 +1584,7 @@
     "wins": 1,
     "trades_today": 0,
     "trade_day": "2026-12-24",
-    "note": "Waiting for a price 0.8% under the day's average. Closest: Power Corporation of Canada -0.3%."
+    "note": "Waiting for a price 0.8% under the day's average. Closest: Celestica Inc. -0.5%."
    },
    {
     "name": "RW-4",
@@ -1609,7 +1609,7 @@
     "wins": 0,
     "trades_today": 0,
     "trade_day": "2026-12-24",
-    "note": "Waiting for a price 0.9% under the day's average. Closest: Power Corporation of Canada -0.3%."
+    "note": "Waiting for a price 0.9% under the day's average. Closest: Celestica Inc. -0.5%."
    },
    {
     "name": "RW-5",
