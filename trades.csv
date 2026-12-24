@@ -104,3 +104,8 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-24T17:00:00+00:00,US,US-2,intraday,opening,buy,UNH,352.01,98.97,,opening breakout signal
 2026-12-24T17:45:00+00:00,US,US-5,intraday,pullback,buy,BE,214.4,100.96,,average-price pullback signal
 2026-12-24T18:00:00+00:00,US,US-4,intraday,pullback,sell,SNDK,87.41,99.44,-1.73,stop loss
+2026-12-24T21:00:00+00:00,US,US-2,intraday,opening,sell,UNH,350.37,98.41,-0.56,end of day
+2026-12-24T21:00:00+00:00,US,US-3,intraday,opening,sell,LLY,1347.06,99.4,-0.24,end of day
+2026-12-24T21:00:00+00:00,US,US-5,intraday,pullback,sell,BE,213.98,100.67,-0.3,end of day
+2026-12-24T21:00:00+00:00,RW,RW-1,intraday,opening,sell,TRP.TO,98.67,100.29,-0.43,end of day
+2026-12-24T21:00:00+00:00,RW,RW-2,intraday,opening,sell,MFC.TO,58.83,99.62,-0.18,end of day

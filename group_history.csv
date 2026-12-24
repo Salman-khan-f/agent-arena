@@ -14,3 +14,6 @@ date,market,group,agents,total_usd,invested_usd,recovered_usd,profit_usd
 2026-12-24,EU,intraday,4,399.13,400.0,0.0,-0.87
 2026-12-24,EU,short,6,599.8,600.0,0.0,-0.2
 2026-12-24,EU,long,4,399.8,400.0,0.0,-0.2
+2026-12-24,US,intraday,4,397.91,400.0,0.0,-2.09
+2026-12-24,US,short,6,604.37,600.0,0.0,4.37
+2026-12-24,US,long,4,399.96,400.0,0.0,-0.04
