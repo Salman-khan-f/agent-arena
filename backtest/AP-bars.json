@@ -1,0 +1,28 @@
+{
+ "market": "AP",
+ "kind": "bars",
+ "from": "2026-09-24",
+ "to": "2026-12-24",
+ "days": 65,
+ "stocks": 40,
+ "runs": 5,
+ "hold_pct": -22.4,
+ "concepts": {
+  "opening": {
+   "return_pct": -6.9,
+   "low_pct": -7.2,
+   "high_pct": -6.6,
+   "trades": 265,
+   "deleted": 4.0,
+   "win_rate": 44
+  },
+  "pullback": {
+   "return_pct": -8.6,
+   "low_pct": -9.0,
+   "high_pct": -8.2,
+   "trades": 293,
+   "deleted": 3.2,
+   "win_rate": 42
+  }
+ }
+}

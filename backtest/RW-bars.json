@@ -1,0 +1,28 @@
+{
+ "market": "RW",
+ "kind": "bars",
+ "from": "2026-09-28",
+ "to": "2026-12-24",
+ "days": 76,
+ "stocks": 40,
+ "runs": 5,
+ "hold_pct": -0.9,
+ "concepts": {
+  "opening": {
+   "return_pct": -16.5,
+   "low_pct": -16.8,
+   "high_pct": -16.3,
+   "trades": 301,
+   "deleted": 6.0,
+   "win_rate": 34
+  },
+  "pullback": {
+   "return_pct": -7.6,
+   "low_pct": -8.2,
+   "high_pct": -6.8,
+   "trades": 273,
+   "deleted": 3.2,
+   "win_rate": 50
+  }
+ }
+}

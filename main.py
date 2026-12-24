@@ -1,36 +1,105 @@
-import json, os, csv
-from config import COLONIES
+import csv
+import json
+import os
+from datetime import date, datetime, timedelta, timezone
+
+import market_data
+import report
+import universe
 from colony import Colony
+from config import COLONIES
 
 STATE = "state.json"
 HISTORY = "history.csv"
+GROUP_HISTORY = "group_history.csv"
+TRADES = "trades.csv"
+MONEY = ["agents", "total_usd", "invested_usd", "recovered_usd", "profit_usd"]
+
+
+def read_csv(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def write_csv(path, fields, rows):
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fields, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def upsert(path, keys, fields, new):
+    """Add rows, replacing any with the same keys (for example, same date)."""
+    if not new:
+        return
+    rows = {tuple(str(r[k]) for k in keys): r for r in read_csv(path) + new}
+    write_csv(path, fields, sorted(rows.values(), key=lambda r: str(r["date"])))
+
+
+def totals(rows):
+    out = {}
+    for r in rows:
+        t = out.setdefault((r["date"], r["market"]), {
+            "date": r["date"], "market": r["market"], **{k: 0 for k in MONEY}})
+        for k in MONEY:
+            t[k] = round(t[k] + r[k], 2)
+    return list(out.values())
+
 
 def main():
-    state = json.load(open(STATE)) if os.path.exists(STATE) else {}
-    colonies = {m: Colony(m, c, state.get(m)) for m, c in COLONIES.items()}
-    totals = {}
-    for m, col in colonies.items():
-        totals[m] = col.step()
-    if any(v is not None for v in totals.values()):
-        new = not os.path.exists(HISTORY)
-        with open(HISTORY, "a", newline="") as f:
-            w = csv.writer(f)
-            if new:
-                w.writerow(["date", "market", "agents", "total_usd",
-                            "invested_usd", "recovered_usd", "profit_usd"])
-            for m, v in totals.items():
-                if v is not None:
-                    c = colonies[m]
-                    w.writerow([c.last_date, m, len(c.agents), round(v, 2),
-                                round(c.invested, 2), round(c.recovered, 2),
-                                round(v + c.recovered - c.invested, 2)])
-    json.dump({m: c.to_dict() for m, c in colonies.items()},
-              open(STATE, "w"), indent=2)
-    for m, v in totals.items():
-        c = colonies[m]
-        print(m, "no new data" if v is None else
-              f"{v:.2f} USD, profit {v + c.recovered - c.invested:+.2f}",
-              len(c.agents), "agents")
+    now = datetime.now(timezone.utc)
+    state = {}
+    if os.path.exists(STATE):
+        with open(STATE, encoding="utf-8") as f:
+            state = json.load(f)
+    held = {a["symbol"] for c in state.values() for a in c["agents"] if a.get("symbol")}
+    stocks = universe.load(keep=held)
+    colonies = {m: Colony(m, cfg, universe.colony_stocks(stocks, m), state.get(m))
+                for m, cfg in COLONIES.items()}
+
+    due = [c for c in colonies.values() if c.due(now)]
+    analysis, latest = {}, {}
+    if due:
+        wanted = {s: x for c in due for s, x in c.stocks.items()}
+        starts = [date.fromisoformat(c.last_date) for c in due if c.last_date]
+        since = min(starts + [now.date()]) - timedelta(days=15)
+        analysis, latest = market_data.daily_by_colony(wanted, since, now)
+
+    day_stocks = {m: universe.intraday_stocks(c.stocks) for m, c in colonies.items()}
+    followed = {s for group in day_stocks.values() for s in group} | {
+        a.symbol for c in colonies.values() for a in c.agents
+        if a.symbol and a.symbol in stocks}
+    bars = market_data.bars({s: stocks[s] for s in followed})
+    prices = {s: row["price"] for d in sorted(bars) for _, rows in bars[d]
+              for s, row in rows.items()}
+
+    for m, c in colonies.items():
+        mine = set(day_stocks[m])
+        sessions = {}
+        for d, at in bars.items():
+            picked = [(t, {s: r for s, r in rows.items() if s in mine}) for t, rows in at]
+            sessions[d] = [(t, rows) for t, rows in picked if rows]
+        days = c.step(now, analysis.get(m, {}), latest, sessions)
+        print(f"{m}: {days} new day(s), {len(c.trades)} trades, {len(c.agents)} agents, "
+              f"{sum(bool(a.symbol) for a in c.agents)} holding, last day {c.last_date}")
+
+    trades = [t for c in colonies.values() for t in c.trades]
+    rows = [r for c in colonies.values() for r in c.rows]
+    if trades or not os.path.exists(TRADES):
+        fields = ["time", "market", "agent", "group", "concept", "action", "symbol",
+                  "price", "amount_usd", "profit_usd", "reason"]
+        write_csv(TRADES, fields, sorted(read_csv(TRADES) + trades,
+                                         key=lambda t: datetime.fromisoformat(t["time"])))
+    upsert(GROUP_HISTORY, ["date", "market", "group"],
+           ["date", "market", "group"] + MONEY, rows)
+    upsert(HISTORY, ["date", "market"], ["date", "market"] + MONEY, totals(rows))
+    with open(STATE, "w", encoding="utf-8", newline="\n") as f:
+        json.dump({m: c.to_dict() for m, c in colonies.items()}, f, indent=1)
+    report.write(now, colonies, stocks, prices, analysis,
+                 read_csv(TRADES), read_csv(GROUP_HISTORY))
+
 
 if __name__ == "__main__":
     main()

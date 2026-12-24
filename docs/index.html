@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Arena live</title>
+<style>
+:root{color-scheme:light;--plane:#f9f9f9;--card:#fff;--ink:#191919;--ink2:#666;--line:#e7e7e7;--axis:#c2c2c2;
+--intraday:#257de0;--short:#f47230;--long:#00b894;--up:#006c10;--down:#c22f30;--good:#0aac23;--wash:#f1f1f1;--accent:#2370cd}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--plane:#0b0b0b;--card:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--axis:#474747;
+--intraday:#338ced;--short:#e76624;--long:#00a888;--up:#53c556;--down:#f07f80;--wash:#262626;--accent:#6aabf1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+h1{font-size:26px;margin:0}h2{font-size:19px;margin:36px 0 4px}h3{font-size:15px;margin:0}
+p{margin:4px 0;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.bar{position:sticky;top:0;z-index:5;background:var(--plane);border-bottom:1px solid var(--line);margin-top:14px}
+.bar>div{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+select,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--axis);border-radius:7px;padding:6px 10px;max-width:100%}
+label{color:var(--ink2);font-size:14px;display:flex;gap:6px;align-items:center}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.tile b{display:block;font-size:27px;font-weight:600;line-height:1.25}.tile span{color:var(--ink2);font-size:14px}
+.world{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:10px;margin-top:12px}
+.country{padding:11px 13px}.country .top{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.small{font-size:13px;color:var(--ink2)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--axis);flex:none}
+.dot.open{background:var(--good)}
+.colony{margin-top:14px}.colony>.head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;margin-bottom:10px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cols.one{grid-template-columns:1fr}
+.col>.t{display:flex;align-items:center;gap:7px;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:6px}
+.key{display:inline-block;width:11px;height:11px;border-radius:3px;flex:none}
+.agent{padding:9px 0;border-bottom:1px solid var(--line)}.agent:last-child{border:0}
+.agent .r{display:flex;justify-content:space-between;gap:10px}.agent .brand{font-weight:600;overflow-wrap:anywhere}
+.idle{color:var(--ink2);font-weight:400}
+.up{color:var(--up)}.down{color:var(--down)}.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow:auto;max-height:460px;padding:0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{position:sticky;top:0;background:var(--card);color:var(--ink2);font-weight:600;white-space:nowrap}
+td.n,th.n{text-align:right}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--ink2);margin-bottom:6px}
+.legend span{display:flex;align-items:center;gap:6px}.legend i{width:16px;height:2px;display:block}
+.chart{position:relative}svg{display:block;width:100%;height:auto}svg text{fill:var(--ink2);font-size:12px}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:13px;white-space:nowrap;z-index:3}
+.warn{border-left:3px solid var(--short);padding:8px 12px;background:var(--card);margin:10px 0;color:var(--ink)}
+.empty{padding:16px;color:var(--ink2)}
+footer{max-width:1240px;margin:40px auto;padding:0 20px;color:var(--ink2);font-size:14px}
+@media(max-width:820px){.cols{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header><h1>Agent Arena</h1><p id="status">Loading the latest data…</p></header>
+<div class="bar"><div>
+<label>Colony <select id="fColony"><option value="">All colonies</option></select></label>
+<label>Group <select id="fGroup"><option value="">All groups</option></select></label>
+</div></div>
+<main>
+<section class="tiles" id="tiles"></section>
+<h2>World markets</h2><p>Average move of the stocks followed in each country on its latest finished trading day.</p><div class="world" id="world"></div>
+<h2>What every agent is doing</h2><p>Each agent trades $100 of virtual money and holds one stock at a time.</p><div id="agents"></div>
+<h2>Results by concept</h2><p>Profit of the agents working today, from open and closed trades. Losses of deleted agents count in the total at the top.</p><div class="card scroll" id="concepts"></div>
+<h2>Profit over time</h2><p>Total profit per group at the end of each trading day.</p><div class="card" id="profit"></div>
+<h2>Trade history</h2><div class="tools"><input id="qTrade" type="search" placeholder="Search brand, agent or reason" aria-label="Search trades"></div><div class="card scroll" id="trades"></div>
+<h2>Stock analysis</h2><p id="stockIntro"></p>
+<div class="tools"><label>Show <select id="fList"></select></label><input id="qStock" type="search" placeholder="Search stock or country" aria-label="Search stocks"></div>
+<div class="card scroll" id="stocks"></div>
+<h2>How the concepts did on past prices</h2><div id="past"></div>
+<h2>Colony events</h2><div class="card scroll" id="log"></div>
+</main>
+<footer>Simulation with virtual money. Not financial advice. Prices come from Yahoo and can be late or wrong. Exchange-rate changes are ignored.</footer>
+<script>
+const LIVE = location.hostname.endsWith('github.io')
+  ? 'https://raw.githubusercontent.com/Salman-khan-f/agent-arena/live-data/' : '../public/';
+const $ = id => document.getElementById(id);
+let D, S = {stocks:{}, shortlists:{}}, B = [];
+function h(tag, attrs, ...kids){
+  const e = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs||{})) if (v != null) k === 'style' ? e.style.cssText = v : e.setAttribute(k, v);
+  for (const k of kids.flat()) if (k != null) e.append(k);
+  return e;
+}
+const fill = (id, ...kids) => $(id).replaceChildren(...kids.flat());
+const usd = x => (x < 0 ? '-$' : '$') + Math.abs(x).toLocaleString('en', {minimumFractionDigits:2, maximumFractionDigits:2});
+const signed = x => (x > 0 ? '+' : '') + usd(x);
+const pct = (x, d=1) => { if (x == null) return '–'; const v = +(x*100).toFixed(d); return (v > 0 ? '+' : '') + (v || 0).toFixed(d) + '%'; };
+const tone = x => x > 0 ? 'n up' : x < 0 ? 'n down' : 'n';
+const arrow = x => x > 0 ? '▲ ' : x < 0 ? '▼ ' : '';
+const price = (x, c) => x == null ? '–' : x.toLocaleString('en', {maximumFractionDigits:2}) + ' ' + (c||'');
+const when = t => new Date(t).toLocaleString([], {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'});
+const colour = g => `var(--${g})`;
+const pick = () => ({c: $('fColony').value, g: $('fGroup').value});
+const colonies = () => Object.entries(D.colonies).filter(([m]) => !pick().c || m === pick().c);
+const agentsOf = c => c.agents.filter(a => !pick().g || a.group === pick().g);
+function table(heads, rows, empty){
+  if (!rows.length) return h('div', {class:'empty'}, empty);
+  return h('table', {}, h('thead', {}, h('tr', {}, heads.map(x => h('th', {class: x[0]==='#' ? 'n' : null}, x.replace('#',''))))),
+    h('tbody', {}, rows.map(r => h('tr', {}, r.map((x,i) => x instanceof Node && x.tagName==='TD' ? x : h('td', {class: heads[i][0]==='#' ? 'n' : null}, x))))));
+}
+function isOpen(c){
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {timeZone:c.tz, weekday:'short', hour:'2-digit', minute:'2-digit', hour12:false}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  const t = p.hour + ':' + p.minute, off = c.tz === 'Asia/Riyadh' ? ['Fri','Sat'] : ['Sat','Sun'];
+  return !off.includes(p.weekday) && t >= c.open && t < c.close;
+}
+function status(){
+  const mins = Math.max(0, Math.round((Date.now() - new Date(D.updated)) / 60000));
+  const ago = mins < 60 ? `${mins} min ago` : `${Math.round(mins/60)} h ago`;
+  $('status').textContent = `Last update ${ago} (${when(D.updated)}, your time). The agents run about every 30 minutes on weekdays, and GitHub can be late.`;
+}
+function tiles(){
+  const {g} = pick(); let total = 0, inv = 0, rec = 0, n = 0, busy = 0;
+  for (const [,c] of colonies()){
+    for (const a of agentsOf(c)){ total += a.value; n++; busy += !!a.symbol; }
+    for (const [k,m] of Object.entries(c.money)) if (!g || k === g){ inv += m.invested; rec += m.recovered; }
+  }
+  const names = new Set(colonies().map(x => x[0]));
+  const recent = D.trades.filter(t => names.has(t.market) && (!g || t.group === g) && Date.now() - new Date(t.time) < 864e5).length;
+  const profit = total + rec - inv;
+  const tile = (label, value, note, cls) => h('div', {class:'card tile'}, h('span', {}, label), h('b', {class:cls}, value), h('span', {}, note));
+  fill('tiles', tile('Virtual money now', usd(total), `${usd(inv)} put in so far`),
+    tile('Total profit', signed(profit), pct(inv ? profit/inv : 0, 2) + ' of money put in', tone(profit).slice(2)),
+    tile('Agents holding a stock', `${busy} of ${n}`, `${n-busy} looking for a trade`),
+    tile('Trades in the last 24 hours', String(recent), 'buys and sells'));
+}
+function world(){
+  const by = {};
+  for (const v of Object.values(S.stocks)) if (v[4] != null) (by[v[1]] ??= []).push(v);
+  fill('world', colonies().flatMap(([,c]) => c.countries).map(k => {
+    const c = D.countries[k], list = by[k] || [], open = isOpen(c);
+    const avg = list.length ? list.reduce((s,v) => s + v[4], 0) / list.length : null;
+    const up = list.filter(v => v[4] > 0).length, down = list.filter(v => v[4] < 0).length;
+    return h('div', {class:'card country'}, h('div', {class:'top'}, h('span', {}, c.name), h('span', {class:tone(avg)}, avg == null ? '–' : arrow(avg) + pct(avg))),
+      h('div', {class:'small'}, h('span', {class:'dot' + (open ? ' open' : '')}), open ? 'In trading hours' : 'Closed'),
+      h('div', {class:'small'}, list.length ? `${up} up, ${down} down` : 'Prices arrive after the next close'));
+  }));
+}
+function agentRow(a){
+  const rules = D.concepts[a.concept];
+  return h('div', {class:'agent'},
+    h('div', {class:'r'}, a.symbol ? h('span', {class:'brand'}, a.brand) : h('span', {class:'idle'}, 'No stock yet'),
+      h('span', {class:tone(a.profit)}, signed(a.profit))),
+    h('div', {class:'small'}, `${a.name} · ${rules.title}`),
+    a.symbol ? h('div', {class:'small'}, `${D.countries[a.country]?.name || ''} · bought ${when(a.since)} at ${price(a.entry, a.currency)}, now ${price(a.price)} (${pct(a.change)})`)
+      : h('div', {class:'small'}, a.note));
+}
+function agents(){
+  const {g} = pick(), groups = Object.entries(D.groups).filter(([k]) => !g || k === g);
+  fill('agents', colonies().map(([,c]) => h('div', {class:'card colony'},
+    h('div', {class:'head'}, h('h3', {}, c.title), h('span', {class:'small'}, `${c.agents.length} agents, ${c.stocks} stocks scanned, ` + (c.last_day ? `last full day ${c.last_day}` : 'waiting for the first finished day'))),
+    h('div', {class:'cols' + (g ? ' one' : '')}, groups.map(([k,x]) => { const team = c.agents.filter(a => a.group === k);
+      return h('div', {class:'col'}, h('div', {class:'t'}, h('span', {class:'key', style:`background:${colour(k)}`}), `${x.title} (${team.length})`), team.map(agentRow)); })))));
+}
+function concepts(){
+  const all = colonies().flatMap(([,c]) => agentsOf(c));
+  const rows = Object.entries(D.concepts).filter(([,x]) => !pick().g || x.group === pick().g).map(([k,x]) => {
+    const team = all.filter(a => a.concept === k), sum = f => team.reduce((s,a) => s + f(a), 0);
+    const closed = sum(a => a.closed), profit = sum(a => a.profit);
+    return [h('td', {}, h('span', {class:'key', style:`background:${colour(x.group)};margin-right:7px`}), h('b', {}, x.title), h('div', {class:'small'}, x.about)),
+      D.groups[x.group].title, String(team.length), String(team.filter(a => a.symbol).length), String(closed),
+      closed ? Math.round(100*sum(a => a.wins)/closed) + '%' : '–', h('td', {class:tone(profit)}, signed(profit))];
+  });
+  fill('concepts', table(['Concept','Group','#Agents','#Holding','#Closed trades','#Won','#Profit (current agents)'], rows, ''));
+}
+function profit(){
+  const {c, g} = pick(), groups = Object.keys(D.groups).filter(k => !g || k === g);
+  const hist = D.history.filter(r => !c || r.market === c), days = [...new Set(hist.map(r => r.date))].sort();
+  if (days.length < 2) return fill('profit', h('div', {class:'empty'}, 'The chart starts after two finished trading days.'));
+  const markets = [...new Set(hist.map(r => r.market))], series = {};
+  for (const k of groups){ const last = {};
+    series[k] = days.map(d => { for (const m of markets){ const r = hist.find(r => r.date === d && r.market === m && r.group === k); if (r) last[m] = +r.profit_usd; } return Object.values(last).reduce((a,b) => a+b, 0); }); }
+  const W = 1160, H = 280, L = 60, R = 20, T = 14, Bm = 28, vals = Object.values(series).flat();
+  let lo = Math.min(0, ...vals), hi = Math.max(0, ...vals); if (hi - lo < 2){ hi += 1; lo -= 1; }
+  const raw = (hi-lo)/4, mag = 10**Math.floor(Math.log10(raw)), step = [1,2,5,10].map(x => x*mag).find(x => x >= raw);
+  lo = Math.floor(lo/step)*step; hi = Math.ceil(hi/step)*step;
+  const x = i => L + i*(W-L-R)/(days.length-1), y = v => T + (hi-v)*(H-T-Bm)/(hi-lo), ns = 'http://www.w3.org/2000/svg';
+  const s = (t, a, txt) => { const e = document.createElementNS(ns, t); for (const k in a) e.setAttribute(k, a[k]); if (txt) e.textContent = txt; return e; };
+  const svg = s('svg', {viewBox:`0 0 ${W} ${H}`, role:'img', 'aria-label':'Profit per group over time'});
+  for (let v = lo; v <= hi + step/2; v += step){ svg.append(s('line', {x1:L, x2:W-R, y1:y(v), y2:y(v), stroke: Math.abs(v) < step/2 ? 'var(--axis)' : 'var(--line)'}), s('text', {x:L-8, y:y(v)+4, 'text-anchor':'end'}, usd(+v.toFixed(6)).replace(/\.00$/, ''))); }
+  const gap = Math.ceil(days.length/8);
+  days.forEach((d,i) => { if (i % gap === 0) svg.append(s('text', {x:x(i), y:H-8, 'text-anchor': i ? 'middle' : 'start'}, new Date(d+'T12:00').toLocaleDateString([], {day:'numeric', month:'short'}))); });
+  for (const k of groups){ svg.append(s('polyline', {points: series[k].map((v,i) => `${x(i)},${y(v)}`).join(' '), fill:'none', stroke:colour(k), 'stroke-width':2, 'stroke-linejoin':'round'}),
+    s('circle', {cx:x(days.length-1), cy:y(series[k].at(-1)), r:4.5, fill:colour(k), stroke:'var(--card)', 'stroke-width':2})); }
+  const cross = s('line', {y1:T, y2:H-Bm, stroke:'var(--axis)', visibility:'hidden'}); svg.append(cross);
+  const tip = h('div', {class:'tip', hidden:''}), box = h('div', {class:'chart'}, svg, tip);
+  box.onpointermove = e => { const r = svg.getBoundingClientRect(), i = Math.max(0, Math.min(days.length-1, Math.round(((e.clientX-r.left)*W/r.width - L)/(W-L-R)*(days.length-1))));
+    cross.setAttribute('x1', x(i)); cross.setAttribute('x2', x(i)); cross.setAttribute('visibility', 'visible'); tip.hidden = false;
+    tip.replaceChildren(h('div', {class:'small'}, days[i]), ...groups.map(k => h('div', {}, h('span', {class:'key', style:`background:${colour(k)};margin-right:6px`}), h('b', {}, signed(series[k][i])), ' ' + D.groups[k].title)));
+    const px = x(i)*r.width/W; tip.style.top = '10px'; tip.style.left = (px > r.width/2 ? px - tip.offsetWidth - 10 : px + 10) + 'px'; };
+  box.onpointerleave = () => { tip.hidden = true; cross.setAttribute('visibility', 'hidden'); };
+  fill('profit', h('div', {class:'legend'}, groups.map(k => h('span', {}, h('i', {style:`background:${colour(k)}`}), `${D.groups[k].title} ${signed(series[k].at(-1))}`))), box);
+}
+function trades(){
+  const {c, g} = pick(), q = $('qTrade').value.toLowerCase();
+  const rows = D.trades.filter(t => (!c || t.market === c) && (!g || t.group === g) && (!q || `${t.brand} ${t.symbol} ${t.agent} ${t.reason} ${D.concepts[t.concept].title}`.toLowerCase().includes(q))).reverse();
+  fill('trades', table(['Time','Action','Stock','Agent','Concept','#Price','#Amount','#Profit','Why'], rows.map(t => [
+    h('td', {class:'n', style:'text-align:left'}, when(t.time)), t.action === 'buy' ? 'Bought' : 'Sold', t.brand, t.agent, D.concepts[t.concept].title, price(+t.price, t.currency), usd(+t.amount_usd),
+    h('td', {class: t.profit_usd === '' ? 'n' : tone(+t.profit_usd)}, t.profit_usd === '' ? '–' : signed(+t.profit_usd)), t.reason[0].toUpperCase() + t.reason.slice(1)]), 'No trades match yet.'));
+}
+function stocks(){
+  const {c} = pick(), q = $('qStock').value.toLowerCase(), list = $('fList').value;
+  const countries = new Set(colonies().flatMap(([,x]) => x.countries));
+  let keys = Object.keys(S.stocks).filter(s => countries.has(S.stocks[s][1]));
+  $('stockIntro').textContent = `${keys.length} stocks analysed. Agents buy from the top of each concept's list.`;
+  if (list){ const lists = colonies().map(([m]) => (S.shortlists[m] || {})[list] || []); keys = lists.flat().filter(s => S.stocks[s]); }
+  if (q) keys = keys.filter(s => `${s} ${S.stocks[s][0]} ${D.countries[S.stocks[s][1]].name}`.toLowerCase().includes(q));
+  const owners = {}; for (const x of Object.values(D.colonies)) for (const a of x.agents) if (a.symbol) (owners[a.symbol] ??= []).push(a.name);
+  const shown = keys.slice(0, 200);
+  fill('stocks', table(['Stock','Country','#Price','#Last day','#6 months','#RSI (14)','Trend','Owned by'], shown.map(s => { const v = S.stocks[s];
+    return [h('td', {}, v[0], h('div', {class:'small'}, s)), D.countries[v[1]].name, price(v[3], v[2]), h('td', {class:tone(v[4])}, pct(v[4])), h('td', {class:tone(v[6])}, pct(v[6],0)), v[5] == null ? '–' : String(v[5]), v[7], (owners[s] || []).join(', ') || '–']; }), 'No stocks match.'),
+    keys.length > 200 ? h('div', {class:'empty'}, `Showing the first 200 of ${keys.length}. Search to narrow the list.`) : null);
+}
+function past(){
+  if (!B.length) return fill('past', h('p', {}, 'Test results are not available.'));
+  const parts = [['daily','Short and long term, about 3 years'],['bars','Intraday, about 60 trading days']].map(([kind,title]) => {
+    const runs = B.filter(b => b.kind === kind && (!pick().c || b.market === pick().c)), ids = Object.keys(runs[0].concepts);
+    return h('div', {class:'card scroll', style:'margin-top:12px'}, h('div', {style:'padding:12px 12px 0'}, h('h3', {}, title)),
+      table(['Concept', ...runs.map(r => '#' + D.colonies[r.market].title)], [...ids.map(k => [D.concepts[k].title, ...runs.map(r => h('td', {class:tone(r.concepts[k].return_pct)}, pct(r.concepts[k].return_pct/100,0)))]),
+        [h('td', {}, h('b', {}, 'Just holding every stock')), ...runs.map(r => h('td', {class:tone(r.hold_pct)}, pct(r.hold_pct/100,0)))]], ''));
+  });
+  fill('past', h('div', {class:'warn'}, 'Read with care: these tests use today\'s largest companies, which are large because they already did well. That makes past results look much better than they would have been, most of all for the long-term concepts.'), parts);
+}
+function log(){
+  const rows = colonies().flatMap(([,c]) => c.log.map(x => [c.title, x])).sort((a,b) => b[1].localeCompare(a[1]));
+  fill('log', table(['Colony','Event'], rows, 'No agent has been deleted or spawned yet.'));
+}
+function draw(){ status(); tiles(); world(); agents(); concepts(); profit(); trades(); stocks(); past(); log(); }
+async function get(url){ const r = await fetch(url, {cache:'no-store'}); if (!r.ok) throw Error(url + ' ' + r.status); return r.json(); }
+async function load(){
+  try {
+    const [live, st] = await Promise.all([get(LIVE + 'live.json'), get(LIVE + 'stocks.json')]);
+    const first = !D, changed = first || live.updated !== D.updated; D = live; S = st;
+    if (first){
+      B = await get('backtest.json').catch(() => []);
+      for (const [k,c] of Object.entries(D.colonies)) $('fColony').append(h('option', {value:k}, c.title));
+      for (const [k,g] of Object.entries(D.groups)) $('fGroup').append(h('option', {value:k}, g.title));
+      $('fList').append(h('option', {value:''}, 'All stocks'));
+      for (const [k,c] of Object.entries(D.concepts)) if (c.group !== 'intraday') $('fList').append(h('option', {value:k}, `Best for ${c.title.toLowerCase()}`));
+    }
+    changed ? draw() : status();
+  } catch (e) { $('status').textContent = (D ? 'Could not refresh. Showing the last data received. ' : 'Could not load the live data yet. Trying again every minute. ') + `(${e.message})`; }
+}
+$('fColony').onchange = $('fGroup').onchange = () => D && draw();
+$('qTrade').oninput = () => D && trades(); $('qStock').oninput = $('fList').onchange = () => D && stocks();
+load(); setInterval(load, 60000);
+</script>
+</body>
+</html>

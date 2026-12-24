@@ -1,0 +1,28 @@
+{
+ "market": "US",
+ "kind": "bars",
+ "from": "2026-10-01",
+ "to": "2026-12-24",
+ "days": 60,
+ "stocks": 40,
+ "runs": 5,
+ "hold_pct": -5.3,
+ "concepts": {
+  "opening": {
+   "return_pct": -6.6,
+   "low_pct": -6.8,
+   "high_pct": -6.4,
+   "trades": 231,
+   "deleted": 2.0,
+   "win_rate": 41
+  },
+  "pullback": {
+   "return_pct": -2.7,
+   "low_pct": -3.0,
+   "high_pct": -2.3,
+   "trades": 248,
+   "deleted": 3.2,
+   "win_rate": 43
+  }
+ }
+}

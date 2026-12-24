@@ -1,0 +1,165 @@
+"""Run with: python -m unittest"""
+import copy
+import json
+import math
+import random
+import unittest
+from datetime import date, datetime, timedelta, timezone
+
+from agents import Agent
+from colony import Colony, last_finished_day, session_end
+from config import COLONIES, GROUPS
+from main import totals
+
+
+def utc(*a):
+    return datetime(*a, tzinfo=timezone.utc)
+
+
+STOCKS = {f"S{i}": {"name": f"Stock {i}", "country": "in", "currency": "INR",
+                    "turnover": 1e9} for i in range(12)}
+D1, D2 = date(2026, 12, 23), date(2026, 12, 24)
+
+
+def session(day, seed):
+    """One day of made-up 15-minute bars that move enough to cause trades."""
+    rnd, close = random.Random(seed), session_end("in", day)
+    start = close - timedelta(minutes=375)
+    prices, out = {s: 100.0 for s in STOCKS}, []
+    for i in range(25):
+        rows = {}
+        for s in STOCKS:
+            prices[s] *= 1 + rnd.gauss(0, 0.006)
+            rows[s] = {"bar": i + 1, "price": prices[s], "vwap": 100.0,
+                       "open_high": 100.5, "closing": i == 24, "late": i > 20}
+        out.append((start + timedelta(minutes=15 * i), rows))
+    return out
+
+
+def day_rows(seed, base=100.0):
+    rnd = random.Random(seed)
+    out = {}
+    for i, s in enumerate(STOCKS):
+        change = rnd.uniform(-0.05, 0.05)
+        out[s] = {"price": base * (1 + change), "change": change, "avg10": base,
+                  "avg50": base * 0.95, "avg200": base * 0.9, "rsi14": 50.0,
+                  "rsi2": rnd.uniform(0, 100), "high20": base * 1.02,
+                  "gain6m": 0.1 + i / 100, "rank6m": 12 - i}
+    return out
+
+
+class ClockTest(unittest.TestCase):
+    def test_finished_day(self):
+        india, us = COLONIES["IN"], COLONIES["US"]
+        self.assertEqual(last_finished_day(india, utc(2026, 12, 24, 10, 29)), D1)
+        self.assertEqual(last_finished_day(india, utc(2026, 12, 24, 10, 30)), D2)
+        self.assertEqual(last_finished_day(us, utc(2026, 12, 24, 21, 29)), D1)
+        self.assertEqual(last_finished_day(us, utc(2026, 12, 25, 2, 50)), D2)
+        self.assertEqual(last_finished_day(us, utc(2026, 7, 1, 20, 30)), date(2026, 7, 1))
+
+    def test_colony_waits_for_its_last_exchange(self):
+        self.assertEqual(last_finished_day(COLONIES["RW"], utc(2026, 12, 24, 21, 0)), D1)
+
+
+class ColonyTest(unittest.TestCase):
+    def new(self, state=None):
+        random.seed(1)
+        return Colony("IN", COLONIES["IN"], STOCKS, state)
+
+    def test_upgrade_keeps_first_agents_and_money(self):
+        old = {"counter": 1, "last_date": "2026-12-24", "invested": 100.0,
+               "recovered": 0.0, "agents": [{
+                   "name": "IN-1", "cash": 90.0, "shares": 0.0, "buy_price": None,
+                   "start_cash": 100.0}]}
+        c = self.new(old)
+        self.assertEqual((c.agents[0].name, c.agents[0].concept, c.agents[0].cash),
+                         ("IN-1", "dip", 90.0))
+        self.assertEqual(len(c.agents), 14)
+        self.assertEqual(len({a.name for a in c.agents}), 14)
+        self.assertEqual(sum(m["invested"] for m in c.money.values()), 1400.0)
+
+    def test_late_run_makes_the_same_trades(self):
+        first = self.new()
+        first.step(utc(2026, 12, 23, 12, 0), {D1: day_rows(1)}, {"in": D1}, {})
+        state = json.dumps(first.to_dict())
+        analysis = {D1: day_rows(1), D2: day_rows(2)}
+        bars = {D2: session(D2, 5)}
+        late = self.new(json.loads(state))
+        late.step(utc(2026, 12, 24, 20, 0), analysis, {"in": D2}, copy.deepcopy(bars))
+        trades, saved = [], json.loads(state)
+        now = utc(2026, 12, 24, 4, 0)
+        while now <= utc(2026, 12, 24, 20, 0):
+            c = self.new(json.loads(json.dumps(saved)))
+            done = now >= utc(2026, 12, 24, 10, 30)
+            c.step(now, analysis if done else {}, {"in": D2}, copy.deepcopy(bars))
+            trades += c.trades
+            saved = c.to_dict()
+            now += timedelta(minutes=30)
+        key = lambda t: json.dumps(t, sort_keys=True)
+        self.assertGreater(sum(t["group"] == "intraday" for t in trades), 2)
+        self.assertEqual(sorted(trades, key=key), sorted(late.trades, key=key))
+
+    def test_intraday_never_holds_overnight(self):
+        for seed in range(20):
+            c = self.new()
+            c.last_date = D1.isoformat()
+            c.run_bars(D2, session(D2, seed), finished=False)
+            self.assertFalse([a for a in c.team("intraday") if a.symbol])
+
+    def test_early_close_is_flattened(self):
+        c = self.new()
+        for seed in range(20):
+            c.last_bar = None
+            c.run_bars(D2, session(D2, seed)[:14], finished=True)
+            self.assertFalse([a for a in c.team("intraday") if a.symbol])
+
+    def test_split_does_not_look_like_a_loss(self):
+        c = self.new()
+        a = next(a for a in c.agents if a.concept == "trend")
+        a.buy("S1", 1000.0, "x")
+        a.mark_day = D1.isoformat()
+        before = a.value()
+        rows = day_rows(2)
+        rows["S1"].update(price=100.0)
+        c.run_day(D2, {D1: {"S1": {"price": 100.0}}, D2: rows})
+        self.assertAlmostEqual(a.value(), before, places=6)
+        self.assertEqual(a.symbol, "S1")
+
+    def test_bodyguard_and_money_add_up(self):
+        c = self.new()
+        a = next(a for a in c.agents if a.concept == "dip")
+        a.cash = 94.0
+        c.run_day(D2, {D2: day_rows(3)})
+        self.assertNotIn(a, c.agents)
+        short = [r for r in c.rows if r["group"] == "short"][0]
+        self.assertAlmostEqual(short["recovered_usd"], 94.0, delta=0.1)  # minus fees
+        total = totals(c.rows)[0]
+        self.assertAlmostEqual(
+            total["profit_usd"],
+            total["total_usd"] + total["recovered_usd"] - total["invested_usd"], places=2)
+
+    def test_teammates_do_not_buy_the_same_stock(self):
+        c = self.new()
+        c.run_day(D2, {D2: day_rows(3)})
+        for concept in {a.concept for a in c.agents}:
+            held = [a.symbol for a in c.agents if a.concept == concept and a.symbol]
+            self.assertEqual(len(held), len(set(held)))
+
+    def test_holiday_is_skipped_after_three_checks(self):
+        c = self.new()
+        c.last_date = D1.isoformat()
+        now = utc(2026, 12, 24, 12, 0)
+        for _ in range(3):
+            self.assertEqual(c.due(now), D2)
+            c.step(now, {D1: day_rows(1)}, {"in": D1}, {})
+        self.assertIsNone(c.due(now))
+        self.assertEqual(c.last_date, D1.isoformat())
+
+    def test_spawn_shares_cash(self):
+        a = Agent("A", "dip", cash=120.0)
+        child = a.spawn("B", "x")
+        self.assertAlmostEqual(a.cash + child.cash, 120.0)
+
+
+if __name__ == "__main__":
+    unittest.main()

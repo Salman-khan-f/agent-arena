@@ -1,0 +1,52 @@
+{
+ "market": "IN",
+ "kind": "daily",
+ "from": "2023-12-26",
+ "to": "2026-12-24",
+ "days": 741,
+ "stocks": 150,
+ "runs": 5,
+ "hold_pct": 73.8,
+ "concepts": {
+  "dip": {
+   "return_pct": 0.5,
+   "low_pct": -2.3,
+   "high_pct": 2.8,
+   "trades": 2235,
+   "deleted": 28.4,
+   "win_rate": 54
+  },
+  "breakout": {
+   "return_pct": -36.3,
+   "low_pct": -42.2,
+   "high_pct": -25.4,
+   "trades": 212,
+   "deleted": 15.8,
+   "win_rate": 30
+  },
+  "rebound": {
+   "return_pct": 17.0,
+   "low_pct": 6.7,
+   "high_pct": 24.7,
+   "trades": 2495,
+   "deleted": 35.2,
+   "win_rate": 60
+  },
+  "trend": {
+   "return_pct": 191.9,
+   "low_pct": 161.2,
+   "high_pct": 199.6,
+   "trades": 7,
+   "deleted": 1.2,
+   "win_rate": 31
+  },
+  "leaders": {
+   "return_pct": 258.4,
+   "low_pct": 91.9,
+   "high_pct": 446.2,
+   "trades": 38,
+   "deleted": 0.4,
+   "win_rate": 47
+  }
+ }
+}
