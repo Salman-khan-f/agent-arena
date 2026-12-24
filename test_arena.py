@@ -1,12 +1,11 @@
 """Run with: python -m unittest"""
 import copy
+import io
 import json
-import math
 import random
 import unittest
+import urllib.error
 from datetime import date, datetime, timedelta, timezone
-
-from types import SimpleNamespace as NS
 
 import alerts
 import analyst
@@ -166,22 +165,6 @@ class ColonyTest(unittest.TestCase):
 
 
 
-class FakeClaude:
-    """Pauses once, answers in text once, then submits."""
-
-    def __init__(self, reviews):
-        call = NS(type="tool_use", name="submit_reviews", input={"reviews": reviews})
-        self.replies = [NS(stop_reason="pause_turn", content=["p"], container=NS(id="c1")),
-                        NS(stop_reason="end_turn", content=["t"], container=None),
-                        NS(stop_reason="tool_use", content=[call], container=None)]
-        self.sent = []
-        self.beta = NS(messages=NS(create=self.create))
-
-    def create(self, **request):
-        self.sent.append(dict(request, messages=list(request["messages"])))
-        return self.replies[len(self.sent) - 1]
-
-
 class ExtrasTest(unittest.TestCase):
     live = {"concepts": {"dip": {"title": "Dip buyer"}, "opening": {"title": "Opening"}},
             "colonies": {"IN": {"agents": [
@@ -192,17 +175,41 @@ class ExtrasTest(unittest.TestCase):
                 {"name": "IN-3", "symbol": None, "group": "short", "concept": "dip"}]}}}
 
     def test_analyst_reviews_once_a_day(self):
+        now, sent = utc(2026, 12, 24, 22, 0), []
         good = {"id": "IN-1|S1|t", "view": "caution", "reason": "Weak results."}
-        client = FakeClaude([good, dict(good, id="made up")])
-        now = utc(2026, 12, 24, 22, 0)
-        saved = analyst.review(client, self.live, {}, now)
-        self.assertEqual(list(saved["reviews"]), ["IN-1|S1|t"])
-        self.assertEqual(client.sent[2]["container"], "c1")
-        self.assertEqual(client.sent[1]["messages"][-1]["role"], "assistant")
+
+        def send(body, key):
+            sent.append(body)
+            if len(sent) == 1:       # the first model is busy, so the backup answers
+                raise urllib.error.HTTPError("u", 429, "busy", {}, io.BytesIO(b"busy"))
+            text = json.dumps({"reviews": [good, dict(good, id="made up")]})
+            return {"status": "completed", "steps": [{"type": "thought"}, {
+                "type": "model_output", "content": [{"type": "text", "text": text}]}]}
+
+        current = analyst.positions(self.live)
+        self.assertEqual(list(current), ["IN-1|S1|t"])
+        reviews, following, model = analyst.review(current, {}, {}, now, "k", send)
+        self.assertEqual((list(reviews), model), (["IN-1|S1|t"], analyst.MODELS[1]))
         later = now + timedelta(hours=2)
-        self.assertIsNone(analyst.review(client, self.live, saved, later))
-        self.assertIsNone(analyst.review(client, self.live, saved, now + timedelta(days=2)))
-        self.assertEqual(len(client.sent), 3)
+        self.assertEqual(analyst.review(current, {"next": following}, {}, later, "k", send)[0], {})
+        self.assertEqual(analyst.review(current, {}, {}, now, None, send)[0], {})
+        self.assertEqual(len(sent), 2)
+
+    def test_analyst_error_is_retried_later(self):
+        now = utc(2026, 12, 24, 22, 0)
+        reviews, following, _ = analyst.review(
+            analyst.positions(self.live), {}, {}, now, "k", lambda *_: {"status": "failed"})
+        self.assertEqual(reviews, {})
+        self.assertEqual(following, (now + timedelta(hours=3)).isoformat())
+
+    def test_news_is_refreshed_and_pruned(self):
+        now = utc(2026, 12, 24, 22, 0)
+        saved = {"news": {"A": {"time": now.isoformat(), "items": ["kept"]},
+                          "B": {"time": "2026-12-20", "items": ["old"]},
+                          "C": {"time": now.isoformat(), "items": ["sold"]}}}
+        news = analyst.collect_news(["A", "B"], saved, now, lambda s, n: ["new " + s])
+        self.assertEqual({s: x["items"] for s, x in news.items()},
+                         {"A": ["kept"], "B": ["new B"]})
 
     def test_alert_text(self):
         nothing = {"trades": [], "events": []}

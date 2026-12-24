@@ -21,7 +21,7 @@
 Add these under Settings > Secrets and variables > Actions. Without them, the features stay off.
 
 - `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`: a message for each run that had trades.
-- `ANTHROPIC_API_KEY`: an AI analyst that checks the news behind new short- and long-term positions once a day. It only comments and never trades. Uses paid Claude API credit.
+- `GEMINI_API_KEY`: an AI analyst (Google Gemini, free tier) that reads the headlines behind new short- and long-term positions once a day. It only comments and never trades. Headlines are shown without a key too.
 
 ## Files
 

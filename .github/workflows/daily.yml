@@ -21,10 +21,10 @@ jobs:
       - run: python -m unittest
       - run: bash publish.sh fetch
       - run: python main.py
-      - name: AI analyst
+      - name: News and AI analyst
         run: python analyst.py
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: bash publish.sh push
       - name: Telegram alerts
         run: python alerts.py

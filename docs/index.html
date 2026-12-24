@@ -36,6 +36,7 @@ label{color:var(--ink2);font-size:14px;display:flex;gap:6px;align-items:center}
 .idle{color:var(--ink2);font-weight:400}
 .up{color:var(--up)}.down{color:var(--down)}.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 .scroll{overflow:auto;max-height:460px;padding:0}
+a{color:var(--accent)}summary{cursor:pointer}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{position:sticky;top:0;background:var(--card);color:var(--ink2);font-weight:600;white-space:nowrap}
@@ -70,12 +71,12 @@ footer{max-width:1240px;margin:40px auto;padding:0 20px;color:var(--ink2);font-s
 <h2>How the concepts did on past prices</h2><div id="past"></div>
 <h2>Colony events</h2><div class="card scroll" id="log"></div>
 </main>
-<footer>Simulation with virtual money. Not financial advice. Prices come from Yahoo and can be late or wrong. Exchange-rate changes are ignored.</footer>
+<footer>Simulation with virtual money. Not financial advice. Prices come from Yahoo and can be late or wrong. AI comments are based on headlines only and can be wrong too. Exchange-rate changes are ignored.</footer>
 <script>
 const LIVE = location.hostname.endsWith('github.io')
   ? 'https://raw.githubusercontent.com/Salman-khan-f/agent-arena/live-data/' : '../public/';
 const $ = id => document.getElementById(id);
-let D, S = {stocks:{}, shortlists:{}}, B = [], A = {};
+let D, S = {stocks:{}, shortlists:{}}, B = [], A = {reviews:{}, news:{}};
 const VIEW = {agree:'agrees', caution:'advises caution', disagree:'disagrees'};
 function h(tag, attrs, ...kids){
   const e = document.createElement(tag);
@@ -138,8 +139,11 @@ function world(){
   }));
 }
 function opinion(a){
-  const r = a.symbol && A[`${a.name}|${a.symbol}|${a.since}`];
-  return r ? h('div', {class:'small', style:'margin-top:3px'}, h('b', {}, `AI analyst ${VIEW[r.view] || r.view}: `), r.reason) : null;
+  if (!a.symbol || a.group === 'intraday') return null;
+  const r = A.reviews[`${a.name}|${a.symbol}|${a.since}`], news = (A.news[a.symbol] || {}).items || [];
+  return [r ? h('div', {class:'small', style:'margin-top:3px'}, h('b', {}, `AI analyst ${VIEW[r.view] || r.view}: `), r.reason) : null,
+    news.length ? h('details', {class:'small'}, h('summary', {}, news.length === 1 ? '1 headline' : `${news.length} headlines`),
+      news.filter(n => n.url.startsWith('https://')).map(n => h('div', {style:'margin:4px 0'}, h('a', {href:n.url, target:'_blank', rel:'noopener noreferrer'}, n.title), ` ${n.source}, ${n.date}`))) : null];
 }
 function agentRow(a){
   const rules = D.concepts[a.concept];
@@ -236,7 +240,7 @@ async function load(){
   try {
     const [live, st] = await Promise.all([get(LIVE + 'live.json'), get(LIVE + 'stocks.json')]);
     const first = !D, changed = first || live.updated !== D.updated; D = live; S = st;
-    A = (await get(LIVE + 'analyst.json').catch(() => ({}))).reviews || {};
+    A = Object.assign({reviews:{}, news:{}}, await get(LIVE + 'analyst.json').catch(() => ({})));
     if (first){
       B = await get('backtest.json').catch(() => []);
       for (const [k,c] of Object.entries(D.colonies)) $('fColony').append(h('option', {value:k}, c.title));
