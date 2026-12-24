@@ -67,6 +67,8 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-24T08:00:00+00:00,AP,AP-8,short,breakout,buy,2269.HK,52.6,100.0,,breakout signal
 2026-12-24T08:30:00+00:00,RW,RW-1,intraday,opening,buy,FSR.JO,9030.0,101.53,,opening breakout signal
 2026-12-24T08:30:00+00:00,RW,RW-2,intraday,opening,buy,CPI.JO,465510.0,100.84,,opening breakout signal
+2026-12-24T09:15:00+00:00,EU,EU-1,intraday,opening,buy,MC.PA,374.2,100.0,,opening breakout signal
+2026-12-24T09:15:00+00:00,EU,EU-2,intraday,opening,buy,INGA.AS,27.55,100.0,,opening breakout signal
 2026-12-24T09:30:00+00:00,RW,RW-1,intraday,opening,sell,FSR.JO,8966.0,100.71,-0.82,stop loss
 2026-12-24T10:00:00+00:00,IN,IN-2,intraday,opening,sell,LAURUSLABS.NS,2923.0,100.48,0.48,end of day
 2026-12-24T10:00:00+00:00,IN,IN-3,intraday,opening,sell,ATHERENERG.NS,2160.0,98.53,-0.63,end of day
@@ -88,6 +90,16 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-24T15:45:00+00:00,RW,RW-1,intraday,opening,buy,TRP.TO,98.99,100.71,,opening breakout signal
 2026-12-24T15:45:00+00:00,RW,RW-2,intraday,opening,buy,MFC.TO,58.88,99.81,,opening breakout signal
 2026-12-24T16:30:00+00:00,US,US-4,intraday,pullback,buy,SNDK,88.85,101.17,,average-price pullback signal
+2026-12-24T16:30:00+00:00,EU,EU-1,intraday,opening,sell,MC.PA,373.2,99.63,-0.37,end of day
+2026-12-24T16:30:00+00:00,EU,EU-2,intraday,opening,sell,INGA.AS,27.43,99.5,-0.5,end of day
+2026-12-24T16:30:00+00:00,EU,EU-5,short,dip,buy,AIBG.L,874.0,100.0,,dip buyer signal
+2026-12-24T16:30:00+00:00,EU,EU-6,short,dip,buy,BOL.PA,4.03,100.0,,dip buyer signal
+2026-12-24T16:30:00+00:00,EU,EU-7,short,breakout,buy,IMB.L,3835.0,100.0,,breakout signal
+2026-12-24T16:30:00+00:00,EU,EU-8,short,breakout,buy,AAF.L,301.6,100.0,,breakout signal
+2026-12-24T16:30:00+00:00,EU,EU-11,long,trend,buy,WKL.AS,97.88,100.0,,trend follower signal
+2026-12-24T16:30:00+00:00,EU,EU-12,long,trend,buy,DSFIR.AS,118.75,100.0,,trend follower signal
+2026-12-24T16:30:00+00:00,EU,EU-13,long,leaders,buy,WKL.AS,97.88,100.0,,market leader signal
+2026-12-24T16:30:00+00:00,EU,EU-14,long,leaders,buy,MRO.L,691.0,100.0,,market leader signal
 2026-12-24T16:45:00+00:00,US,US-2,intraday,opening,sell,CSCO,132.93,98.97,-0.86,stop loss
 2026-12-24T17:00:00+00:00,US,US-2,intraday,opening,buy,UNH,352.01,98.97,,opening breakout signal
 2026-12-24T17:45:00+00:00,US,US-5,intraday,pullback,buy,BE,214.4,100.96,,average-price pullback signal

@@ -745,11 +745,11 @@
  },
  "EU": {
   "counter": 14,
-  "last_date": null,
-  "last_bar": null,
+  "last_date": "2026-12-24",
+  "last_bar": "2026-12-24T13:00:00+00:00",
   "waiting": {
    "day": "2026-12-24",
-   "tries": 2
+   "tries": 3
   },
   "money": {
    "intraday": {
@@ -774,7 +774,7 @@
      "stop": 0.007,
      "target": 0.015
     },
-    "cash": 100.0,
+    "cash": 99.63305540689178,
     "start_cash": 100.0,
     "born": null,
     "symbol": null,
@@ -786,11 +786,11 @@
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 0,
+    "closed": 1,
     "wins": 0,
-    "trades_today": 0,
-    "trade_day": null,
-    "note": "Just joined. Waiting for the next market day."
+    "trades_today": 1,
+    "trade_day": "2026-12-24",
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "EU-2",
@@ -799,7 +799,7 @@
      "stop": 0.0082404293121716,
      "target": 0.015132559569477658
     },
-    "cash": 100.0,
+    "cash": 99.50107551030318,
     "start_cash": 100.0,
     "born": null,
     "symbol": null,
@@ -811,11 +811,11 @@
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 0,
+    "closed": 1,
     "wins": 0,
-    "trades_today": 0,
-    "trade_day": null,
-    "note": "Just joined. Waiting for the next market day."
+    "trades_today": 1,
+    "trade_day": "2026-12-24",
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "EU-3",
@@ -839,8 +839,8 @@
     "closed": 0,
     "wins": 0,
     "trades_today": 0,
-    "trade_day": null,
-    "note": "Just joined. Waiting for the next market day."
+    "trade_day": "2026-12-24",
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "EU-4",
@@ -864,8 +864,8 @@
     "closed": 0,
     "wins": 0,
     "trades_today": 0,
-    "trade_day": null,
-    "note": "Just joined. Waiting for the next market day."
+    "trade_day": "2026-12-24",
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "EU-5",
@@ -875,21 +875,21 @@
      "stop": 0.03,
      "target": 0.02
     },
-    "cash": 100.0,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
+    "symbol": "AIBG.L",
+    "shares": 0.11435926773455378,
+    "entry": 874.0,
+    "entry_time": "2026-12-24T16:30:00+00:00",
+    "cost": 100.0,
+    "mark": 874.0,
+    "mark_day": "2026-12-24",
     "days_held": 0,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
-    "trades_today": 0,
+    "trades_today": 1,
     "trade_day": null,
     "note": "Just joined. Waiting for the next market day."
    },
@@ -901,21 +901,21 @@
      "stop": 0.035304318374486617,
      "target": 0.023278265225438674
     },
-    "cash": 100.0,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
+    "symbol": "BOL.PA",
+    "shares": 24.77689687279216,
+    "entry": 4.033999919891357,
+    "entry_time": "2026-12-24T16:30:00+00:00",
+    "cost": 100.0,
+    "mark": 4.033999919891357,
+    "mark_day": "2026-12-24",
     "days_held": 0,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
-    "trades_today": 0,
+    "trades_today": 1,
     "trade_day": null,
     "note": "Just joined. Waiting for the next market day."
    },
@@ -925,21 +925,21 @@
     "genes": {
      "stop": 0.04
     },
-    "cash": 100.0,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
+    "symbol": "IMB.L",
+    "shares": 0.0260625814863103,
+    "entry": 3835.0,
+    "entry_time": "2026-12-24T16:30:00+00:00",
+    "cost": 100.0,
+    "mark": 3835.0,
+    "mark_day": "2026-12-24",
     "days_held": 0,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
-    "trades_today": 0,
+    "trades_today": 1,
     "trade_day": null,
     "note": "Just joined. Waiting for the next market day."
    },
@@ -949,21 +949,21 @@
     "genes": {
      "stop": 0.03687016726784086
     },
-    "cash": 100.0,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
+    "symbol": "AAF.L",
+    "shares": 0.3313991975374663,
+    "entry": 301.6000061035156,
+    "entry_time": "2026-12-24T16:30:00+00:00",
+    "cost": 100.0,
+    "mark": 301.6000061035156,
+    "mark_day": "2026-12-24",
     "days_held": 0,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
-    "trades_today": 0,
+    "trades_today": 1,
     "trade_day": null,
     "note": "Just joined. Waiting for the next market day."
    },
@@ -990,7 +990,7 @@
     "wins": 0,
     "trades_today": 0,
     "trade_day": null,
-    "note": "Just joined. Waiting for the next market day."
+    "note": "Waiting for a strong stock to become oversold (2-day RSI under 10). Closest: 3i Group Ord at 46."
    },
    {
     "name": "EU-10",
@@ -1015,7 +1015,7 @@
     "wins": 0,
     "trades_today": 0,
     "trade_day": null,
-    "note": "Just joined. Waiting for the next market day."
+    "note": "Waiting for a strong stock to become oversold (2-day RSI under 8). Closest: 3i Group Ord at 46."
    },
    {
     "name": "EU-11",
@@ -1023,21 +1023,21 @@
     "genes": {
      "room": 0.02
     },
-    "cash": 100.0,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
+    "symbol": "WKL.AS",
+    "shares": 1.021148373566283,
+    "entry": 97.87999725341797,
+    "entry_time": "2026-12-24T16:30:00+00:00",
+    "cost": 100.0,
+    "mark": 97.87999725341797,
+    "mark_day": "2026-12-24",
     "days_held": 0,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
-    "trades_today": 0,
+    "trades_today": 1,
     "trade_day": null,
     "note": "Just joined. Waiting for the next market day."
    },
@@ -1047,21 +1047,21 @@
     "genes": {
      "room": 0.01857332954584077
     },
-    "cash": 100.0,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
+    "symbol": "DSFIR.AS",
+    "shares": 0.8416842105263158,
+    "entry": 118.75,
+    "entry_time": "2026-12-24T16:30:00+00:00",
+    "cost": 100.0,
+    "mark": 118.75,
+    "mark_day": "2026-12-24",
     "days_held": 0,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
-    "trades_today": 0,
+    "trades_today": 1,
     "trade_day": null,
     "note": "Just joined. Waiting for the next market day."
    },
@@ -1071,21 +1071,21 @@
     "genes": {
      "keep_rank": 25.0
     },
-    "cash": 100.0,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
+    "symbol": "WKL.AS",
+    "shares": 1.021148373566283,
+    "entry": 97.87999725341797,
+    "entry_time": "2026-12-24T16:30:00+00:00",
+    "cost": 100.0,
+    "mark": 97.87999725341797,
+    "mark_day": "2026-12-24",
     "days_held": 0,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
-    "trades_today": 0,
+    "trades_today": 1,
     "trade_day": null,
     "note": "Just joined. Waiting for the next market day."
    },
@@ -1095,21 +1095,21 @@
     "genes": {
      "keep_rank": 27.06930149243405
     },
-    "cash": 100.0,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
+    "symbol": "MRO.L",
+    "shares": 0.1446454413892909,
+    "entry": 691.0,
+    "entry_time": "2026-12-24T16:30:00+00:00",
+    "cost": 100.0,
+    "mark": 691.0,
+    "mark_day": "2026-12-24",
     "days_held": 0,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
-    "trades_today": 0,
+    "trades_today": 1,
     "trade_day": null,
     "note": "Just joined. Waiting for the next market day."
    }
@@ -1490,7 +1490,7 @@
  "RW": {
   "counter": 14,
   "last_date": "2026-12-23",
-  "last_bar": "2026-12-24T17:45:00+00:00",
+  "last_bar": "2026-12-24T18:00:00+00:00",
   "waiting": {
    "day": "2026-12-23",
    "tries": 1
@@ -1526,7 +1526,7 @@
     "entry": 98.98999786376953,
     "entry_time": "2026-12-24T15:45:00+00:00",
     "cost": 100.71439287669531,
-    "mark": 98.86000061035156,
+    "mark": 98.66999816894531,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
@@ -1551,7 +1551,7 @@
     "entry": 58.880001068115234,
     "entry_time": "2026-12-24T15:45:00+00:00",
     "cost": 99.80626741618518,
-    "mark": 58.88999938964844,
+    "mark": 58.83000183105469,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
@@ -1584,7 +1584,7 @@
     "wins": 1,
     "trades_today": 0,
     "trade_day": "2026-12-24",
-    "note": "Waiting for a price 0.8% under the day's average. Closest: Celestica Inc. -0.5%."
+    "note": "Waiting for a price 0.8% under the day's average. Closest: Celestica Inc. -0.7%."
    },
    {
     "name": "RW-4",
@@ -1609,7 +1609,7 @@
     "wins": 0,
     "trades_today": 0,
     "trade_day": "2026-12-24",
-    "note": "Waiting for a price 0.9% under the day's average. Closest: Celestica Inc. -0.5%."
+    "note": "Waiting for a price 0.9% under the day's average. Closest: Celestica Inc. -0.7%."
    },
    {
     "name": "RW-5",
