@@ -15,6 +15,9 @@ from datetime import datetime, timedelta, timezone
 
 import yfinance as yf
 
+import scorecard
+from main import TRADES, read_csv
+
 MODELS = ["gemini-helium", "gemini-3.8-flash"]   # the second is a backup
 URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 LIVE = os.path.join("public", "live.json")
@@ -155,9 +158,11 @@ def main():
         print("AI reviews are off: no Gemini key")
     news = collect_news(sorted({x["symbol"] for x in current.values()}), saved, now)
     reviews, following, model = review(current, saved, news, now, key)
+    rows = scorecard.record(current, reviews, news, now)
+    score = scorecard.score(rows, read_csv(TRADES), current)
     with open(FILE, "w", encoding="utf-8", newline="\n") as f:
-        json.dump({"next": following, "model": model, "reviews": reviews, "news": news},
-                  f, ensure_ascii=False)
+        json.dump({"next": following, "model": model, "reviews": reviews, "news": news,
+                   "score": score}, f, ensure_ascii=False)
     print(f"{sum(bool(n['items']) for n in news.values())} of {len(news)} stocks have "
           f"headlines, {len(reviews)} of {len(current)} positions have a review")
 

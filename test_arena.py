@@ -2,13 +2,16 @@
 import copy
 import io
 import json
+import os
 import random
+import tempfile
 import unittest
 import urllib.error
 from datetime import date, datetime, timedelta, timezone
 
 import alerts
 import analyst
+import scorecard
 from agents import Agent
 from colony import Colony, last_finished_day, session_end
 from config import COLONIES, GROUPS
@@ -210,6 +213,33 @@ class ExtrasTest(unittest.TestCase):
         news = analyst.collect_news(["A", "B"], saved, now, lambda s, n: ["new " + s])
         self.assertEqual({s: x["items"] for s, x in news.items()},
                          {"A": ["kept"], "B": ["new B"]})
+
+    def test_scorecard_measures_from_the_review(self):
+        bought = "2026-12-21T10:00:00+00:00"
+        keys = [f"IN-{i}|S{i}|{bought}" for i in (1, 2, 3)]
+        current = {k: {"change_since": 0.10} for k in keys}
+        views = dict(zip(keys, ["caution", "agree", "agree"]))
+        reviews = {k: {"view": v, "reason": ""} for k, v in views.items()}
+        news = {"S2": {"items": ["headline"]}}
+        with tempfile.TemporaryDirectory() as folder:
+            path = os.path.join(folder, "reviews.csv")
+            for _ in range(2):       # a second run must not add the reviews again
+                rows = scorecard.record(current, reviews, news, utc(2026, 12, 22), path)
+        self.assertEqual(len(rows), 3)
+
+        # IN-1 bought at 100, was reviewed at 110 and sold at 99.
+        a = Agent("IN-1", "dip")
+        a.buy("S1", 100.0, bought)
+        profit = a.sell(99.0)
+        sell = {"action": "sell", "agent": "IN-1", "symbol": "S1", "amount_usd": a.cash,
+                "profit_usd": profit, "time": "2026-12-23T10:00:00+00:00"}
+        earlier = dict(sell, time="2026-12-20T10:00:00+00:00", profit_usd=50.0)
+        now = {keys[1]: {"change_since": 0.21}, keys[2]: {"change_since": 0.10}}
+        result = scorecard.score(rows, [earlier, sell], now)
+        self.assertEqual((result["caution"]["closed"], result["caution"]["rose"]), (1, 0))
+        self.assertAlmostEqual(result["caution"]["closed_avg"], -0.10, places=4)
+        self.assertAlmostEqual(result["agree"]["open_avg"], 0.10, places=4)
+        self.assertEqual((result["no_news"]["open"], result["no_news"]["open_avg"]), (1, 0.0))
 
     def test_alert_text(self):
         nothing = {"trades": [], "events": []}

@@ -64,6 +64,7 @@ footer{max-width:1240px;margin:40px auto;padding:0 20px;color:var(--ink2);font-s
 <h2>What every agent is doing</h2><p>Each agent trades $100 of virtual money and holds one stock at a time.</p><div id="agents"></div>
 <h2>Results by concept</h2><p>Profit of the agents working today, from open and closed trades. Losses of deleted agents count in the total at the top.</p><div class="card scroll" id="concepts"></div>
 <h2>Profit over time</h2><p>Total profit per group at the end of each trading day.</p><div class="card" id="profit"></div>
+<h2>AI analyst scorecard</h2><p>What each stock did after the AI gave its view, before trading fees. All colonies and groups together.</p><div class="card scroll" id="score"></div><p id="scoreNote"></p>
 <h2>Trade history</h2><div class="tools"><input id="qTrade" type="search" placeholder="Search brand, agent or reason" aria-label="Search trades"></div><div class="card scroll" id="trades"></div>
 <h2>Stock analysis</h2><p id="stockIntro"></p>
 <div class="tools"><label>Show <select id="fList"></select></label><input id="qStock" type="search" placeholder="Search stock or country" aria-label="Search stocks"></div>
@@ -200,6 +201,16 @@ function profit(){
   box.onpointerleave = () => { tip.hidden = true; cross.setAttribute('visibility', 'hidden'); };
   fill('profit', h('div', {class:'legend'}, groups.map(k => h('span', {}, h('i', {style:`background:${colour(k)}`}), `${D.groups[k].title} ${signed(series[k].at(-1))}`))), box);
 }
+function score(){
+  const names = {agree:'Agreed', no_news:'Agreed, but had no headlines', caution:'Advised caution', disagree:'Disagreed'}, s = A.score;
+  if (!s) return fill('score', h('div', {class:'empty'}, 'The scorecard starts after the first AI reviews.'));
+  const cell = x => h('td', {class:tone(x)}, pct(x, 2));
+  fill('score', table(['AI view','#Finished trades','#Rose after review','#Average result','#Still open','#Average so far'], Object.keys(names).map(k => [names[k], String(s[k].closed),
+    s[k].closed ? Math.round(100*s[k].rose/s[k].closed) + '%' : '–', cell(s[k].closed_avg), String(s[k].open), cell(s[k].open_avg)]), ''));
+  const warned = s.caution.closed + s.disagree.closed, need = 30;
+  $('scoreNote').textContent = 'The AI is useful if stocks it warned about do clearly worse than stocks it agreed with. ' +
+    (Math.min(warned, s.agree.closed) < need ? `Too early to judge: this needs at least ${need} finished trades of each kind. So far there are ${warned} with a warning and ${s.agree.closed} it agreed with.` : 'There are now enough finished trades for a first comparison.');
+}
 function trades(){
   const {c, g} = pick(), q = $('qTrade').value.toLowerCase();
   const rows = D.trades.filter(t => (!c || t.market === c) && (!g || t.group === g) && (!q || `${t.brand} ${t.symbol} ${t.agent} ${t.reason} ${D.concepts[t.concept].title}`.toLowerCase().includes(q))).reverse();
@@ -234,7 +245,7 @@ function log(){
   const rows = colonies().flatMap(([,c]) => c.log.map(x => [c.title, x])).sort((a,b) => b[1].localeCompare(a[1]));
   fill('log', table(['Colony','Event'], rows, 'No agent has been deleted or spawned yet.'));
 }
-function draw(){ status(); tiles(); world(); agents(); concepts(); profit(); trades(); stocks(); past(); log(); }
+function draw(){ status(); tiles(); world(); agents(); concepts(); profit(); score(); trades(); stocks(); past(); log(); }
 async function get(url){ const r = await fetch(url, {cache:'no-store'}); if (!r.ok) throw Error(url + ' ' + r.status); return r.json(); }
 async function load(){
   try {

@@ -16,7 +16,7 @@ if [ "$1" = fetch ]; then
 fi
 git config user.name "arena-bot"
 git config user.email "bot@users.noreply.github.com"
-git add state.json universe.json history.csv group_history.csv trades.csv
+git add state.json universe.json history.csv group_history.csv trades.csv reviews.csv
 if git diff --cached --quiet; then
   echo "nothing to commit"
 else

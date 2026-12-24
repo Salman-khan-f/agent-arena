@@ -27,6 +27,7 @@ Add these under Settings > Secrets and variables > Actions. Without them, the fe
 
 - `history.csv`, `group_history.csv`: results per trading day. `profit_usd` is current value plus money recovered from deleted agents, minus all money put in.
 - `trades.csv`: every buy and sell, with the reason.
+- `reviews.csv`: every AI review, used to score the analyst from the moment of the review.
 - `universe.json`: the stocks followed, refreshed monthly.
 - `docs/`: the live page. Its data is on the `live-data` branch.
 
