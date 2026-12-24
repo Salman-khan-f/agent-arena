@@ -1,4 +1,5 @@
 """Sends one Telegram message per run that had trades or colony events.
+Runs started by hand always send one, which is an easy way to test the alerts.
 
 Needs the secrets TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID. Without them it does
 nothing. A failed message never stops the simulation.
@@ -13,7 +14,7 @@ PAGE = "https://salman-khan-f.github.io/agent-arena/"
 MAX_LINES = 20
 
 
-def message(new):
+def message(new, manual=False):
     lines = [f"Event: {e}" for e in new["events"]]
     # Sells first: they show a result.
     for t in sorted(new["trades"], key=lambda t: t["action"] != "sell"):
@@ -23,7 +24,9 @@ def message(new):
         else:
             lines.append(f"{t['agent']} bought {t['brand']} ({t['concept']})")
     if not lines:
-        return None
+        if not manual:
+            return None
+        lines = ["Manual run finished. No new trades."]
     more = len(lines) - MAX_LINES
     text = "Agent Arena (virtual money)\n" + "\n".join(lines[:MAX_LINES])
     return text + (f"\n...and {more} more" if more > 0 else "") + "\n" + PAGE
@@ -43,7 +46,8 @@ def main():
         print("alerts are off: no Telegram secrets")
         return
     with open(NEW, encoding="utf-8") as f:
-        text = message(json.load(f))
+        text = message(json.load(f),
+                       os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch")
     if not text:
         print("nothing to report")
         return

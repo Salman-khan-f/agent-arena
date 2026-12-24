@@ -205,7 +205,9 @@ class ExtrasTest(unittest.TestCase):
         self.assertEqual(len(client.sent), 3)
 
     def test_alert_text(self):
-        self.assertIsNone(alerts.message({"trades": [], "events": []}))
+        nothing = {"trades": [], "events": []}
+        self.assertIsNone(alerts.message(nothing))
+        self.assertIn("No new trades", alerts.message(nothing, manual=True))
         buy = {"action": "buy", "agent": "IN-1", "brand": "Stock 1", "concept": "dip"}
         sell = {"action": "sell", "agent": "IN-2", "brand": "Stock 2", "profit_usd": -0.5,
                 "reason": "stop loss"}
