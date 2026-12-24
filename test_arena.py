@@ -6,6 +6,10 @@ import random
 import unittest
 from datetime import date, datetime, timedelta, timezone
 
+from types import SimpleNamespace as NS
+
+import alerts
+import analyst
 from agents import Agent
 from colony import Colony, last_finished_day, session_end
 from config import COLONIES, GROUPS
@@ -159,6 +163,55 @@ class ColonyTest(unittest.TestCase):
         a = Agent("A", "dip", cash=120.0)
         child = a.spawn("B", "x")
         self.assertAlmostEqual(a.cash + child.cash, 120.0)
+
+
+
+class FakeClaude:
+    """Pauses once, answers in text once, then submits."""
+
+    def __init__(self, reviews):
+        call = NS(type="tool_use", name="submit_reviews", input={"reviews": reviews})
+        self.replies = [NS(stop_reason="pause_turn", content=["p"], container=NS(id="c1")),
+                        NS(stop_reason="end_turn", content=["t"], container=None),
+                        NS(stop_reason="tool_use", content=[call], container=None)]
+        self.sent = []
+        self.beta = NS(messages=NS(create=self.create))
+
+    def create(self, **request):
+        self.sent.append(dict(request, messages=list(request["messages"])))
+        return self.replies[len(self.sent) - 1]
+
+
+class ExtrasTest(unittest.TestCase):
+    live = {"concepts": {"dip": {"title": "Dip buyer"}, "opening": {"title": "Opening"}},
+            "colonies": {"IN": {"agents": [
+                {"name": "IN-1", "symbol": "S1", "group": "short", "concept": "dip",
+                 "brand": "Stock 1", "since": "t", "change": 0.01},
+                {"name": "IN-2", "symbol": "S2", "group": "intraday", "concept": "opening",
+                 "brand": "Stock 2", "since": "t", "change": 0.01},
+                {"name": "IN-3", "symbol": None, "group": "short", "concept": "dip"}]}}}
+
+    def test_analyst_reviews_once_a_day(self):
+        good = {"id": "IN-1|S1|t", "view": "caution", "reason": "Weak results."}
+        client = FakeClaude([good, dict(good, id="made up")])
+        now = utc(2026, 12, 24, 22, 0)
+        saved = analyst.review(client, self.live, {}, now)
+        self.assertEqual(list(saved["reviews"]), ["IN-1|S1|t"])
+        self.assertEqual(client.sent[2]["container"], "c1")
+        self.assertEqual(client.sent[1]["messages"][-1]["role"], "assistant")
+        later = now + timedelta(hours=2)
+        self.assertIsNone(analyst.review(client, self.live, saved, later))
+        self.assertIsNone(analyst.review(client, self.live, saved, now + timedelta(days=2)))
+        self.assertEqual(len(client.sent), 3)
+
+    def test_alert_text(self):
+        self.assertIsNone(alerts.message({"trades": [], "events": []}))
+        buy = {"action": "buy", "agent": "IN-1", "brand": "Stock 1", "concept": "dip"}
+        sell = {"action": "sell", "agent": "IN-2", "brand": "Stock 2", "profit_usd": -0.5,
+                "reason": "stop loss"}
+        text = alerts.message({"trades": [buy] * 30 + [sell], "events": []})
+        self.assertIn("IN-2 sold Stock 2: -0.50 USD (stop loss)", text.splitlines()[1])
+        self.assertIn("...and 11 more", text)
 
 
 if __name__ == "__main__":

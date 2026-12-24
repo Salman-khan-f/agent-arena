@@ -16,6 +16,13 @@
 - Short- and long-term agents trade at the closing price. Intraday agents trade at 15-minute prices.
 - Results ignore exchange-rate changes.
 
+## Optional extras
+
+Add these under Settings > Secrets and variables > Actions. Without them, the features stay off.
+
+- `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`: a message for each run that had trades.
+- `ANTHROPIC_API_KEY`: an AI analyst that checks the news behind new short- and long-term positions once a day. It only comments and never trades. Uses paid Claude API credit.
+
 ## Files
 
 - `history.csv`, `group_history.csv`: results per trading day. `profit_usd` is current value plus money recovered from deleted agents, minus all money put in.

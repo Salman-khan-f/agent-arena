@@ -21,4 +21,13 @@ jobs:
       - run: python -m unittest
       - run: bash publish.sh fetch
       - run: python main.py
+      - name: AI analyst
+        run: python analyst.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - run: bash publish.sh push
+      - name: Telegram alerts
+        run: python alerts.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

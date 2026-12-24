@@ -99,6 +99,10 @@ def main():
         json.dump({m: c.to_dict() for m, c in colonies.items()}, f, indent=1)
     report.write(now, colonies, stocks, prices, analysis,
                  read_csv(TRADES), read_csv(GROUP_HISTORY))
+    report.write_json("new.json", {
+        "trades": [dict(t, brand=stocks.get(t["symbol"], {}).get("name", t["symbol"]))
+                   for t in trades],
+        "events": [e for c in colonies.values() for e in c.events]})
 
 
 if __name__ == "__main__":

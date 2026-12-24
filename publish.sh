@@ -6,7 +6,9 @@ set -euo pipefail
 if [ "$1" = fetch ]; then
   mkdir -p public
   if git fetch -q --depth 1 origin live-data; then
-    git show FETCH_HEAD:stocks.json > public/stocks.json
+    for f in stocks.json analyst.json; do
+      git show "FETCH_HEAD:$f" > "public/$f" 2>/dev/null || rm -f "public/$f"
+    done
   else
     echo "no live data published yet"
   fi
@@ -24,6 +26,7 @@ else
 fi
 export GIT_INDEX_FILE="$(mktemp -u)"
 git add -f public/live.json public/stocks.json
+if [ -f public/analyst.json ]; then git add -f public/analyst.json; fi
 tree=$(git write-tree --prefix=public/)
 commit=$(git commit-tree "$tree" -m "live data")
 git push -q --force origin "$commit:refs/heads/live-data"

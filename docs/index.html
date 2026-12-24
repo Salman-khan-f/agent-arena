@@ -75,7 +75,8 @@ footer{max-width:1240px;margin:40px auto;padding:0 20px;color:var(--ink2);font-s
 const LIVE = location.hostname.endsWith('github.io')
   ? 'https://raw.githubusercontent.com/Salman-khan-f/agent-arena/live-data/' : '../public/';
 const $ = id => document.getElementById(id);
-let D, S = {stocks:{}, shortlists:{}}, B = [];
+let D, S = {stocks:{}, shortlists:{}}, B = [], A = {};
+const VIEW = {agree:'agrees', caution:'advises caution', disagree:'disagrees'};
 function h(tag, attrs, ...kids){
   const e = document.createElement(tag);
   for (const [k,v] of Object.entries(attrs||{})) if (v != null) k === 'style' ? e.style.cssText = v : e.setAttribute(k, v);
@@ -136,6 +137,10 @@ function world(){
       h('div', {class:'small'}, list.length ? `${up} up, ${down} down` : 'Prices arrive after the next close'));
   }));
 }
+function opinion(a){
+  const r = a.symbol && A[`${a.name}|${a.symbol}|${a.since}`];
+  return r ? h('div', {class:'small', style:'margin-top:3px'}, h('b', {}, `AI analyst ${VIEW[r.view] || r.view}: `), r.reason) : null;
+}
 function agentRow(a){
   const rules = D.concepts[a.concept];
   return h('div', {class:'agent'},
@@ -143,7 +148,7 @@ function agentRow(a){
       h('span', {class:tone(a.profit)}, signed(a.profit))),
     h('div', {class:'small'}, `${a.name} · ${rules.title}`),
     a.symbol ? h('div', {class:'small'}, `${D.countries[a.country]?.name || ''} · bought ${when(a.since)} at ${price(a.entry, a.currency)}, now ${price(a.price)} (${pct(a.change)})`)
-      : h('div', {class:'small'}, a.note));
+      : h('div', {class:'small'}, a.note), opinion(a));
 }
 function agents(){
   const {g} = pick(), groups = Object.entries(D.groups).filter(([k]) => !g || k === g);
@@ -231,6 +236,7 @@ async function load(){
   try {
     const [live, st] = await Promise.all([get(LIVE + 'live.json'), get(LIVE + 'stocks.json')]);
     const first = !D, changed = first || live.updated !== D.updated; D = live; S = st;
+    A = (await get(LIVE + 'analyst.json').catch(() => ({}))).reviews || {};
     if (first){
       B = await get('backtest.json').catch(() => []);
       for (const [k,c] of Object.entries(D.colonies)) $('fColony').append(h('option', {value:k}, c.title));

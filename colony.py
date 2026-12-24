@@ -36,6 +36,7 @@ class Colony:
         self.names = {s: x["name"] for s, x in stocks.items()}
         self.trades = []     # new trades made during this run
         self.rows = []       # new per-group history rows
+        self.events = []     # agents deleted, spawned or added during this run
         state = state or {}
         self.counter = state.get("counter", 0)
         self.log = state.get("log", [])
@@ -76,6 +77,10 @@ class Colony:
         agent = Agent(f"{self.market}-{self.counter}", concept, genes, born=born)
         self.money[agent.group]["invested"] += START_CASH
         self.agents.append(agent)
+
+    def tell(self, event):
+        self.log.append(event)
+        self.events.append(event)
 
     # ---------- trading ----------
     def team(self, group):
@@ -196,7 +201,7 @@ class Colony:
                     self.close(a, a.mark, when, "deleted by bodyguard")
                 self.agents.remove(a)
                 self.money[a.group]["recovered"] += a.cash
-                self.log.append(f"{day} {a.name} ({a.rules.title}) deleted at "
+                self.tell(f"{day} {a.name} ({a.rules.title}) deleted at "
                                 f"${a.cash:.2f}")
         for a in list(self.agents):
             good = a.value() >= a.start_cash * SPAWN_MARGIN
@@ -206,12 +211,12 @@ class Colony:
                 self.counter += 1
                 child = a.spawn(f"{self.market}-{self.counter}", day.isoformat())
                 self.agents.append(child)
-                self.log.append(f"{day} {a.name} ({a.rules.title}) spawned "
+                self.tell(f"{day} {a.name} ({a.rules.title}) spawned "
                                 f"{child.name} with ${child.cash:.2f}")
         for concept, rules in CONCEPTS.items():
             if not self.count(concept):
                 self.recruit(concept, day.isoformat())
-                self.log.append(f"{day} {self.agents[-1].name} ({rules.title}) "
+                self.tell(f"{day} {self.agents[-1].name} ({rules.title}) "
                                 f"joined to replace a deleted agent")
 
     def due(self, now):
