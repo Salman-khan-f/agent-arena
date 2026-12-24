@@ -1,5 +1,4 @@
 import json, os, csv
-from datetime import date
 from config import COLONIES
 from colony import Colony
 
@@ -22,7 +21,7 @@ def main():
             for m, v in totals.items():
                 if v is not None:
                     c = colonies[m]
-                    w.writerow([date.today(), m, len(c.agents), round(v, 2),
+                    w.writerow([c.last_date, m, len(c.agents), round(v, 2),
                                 round(c.invested, 2), round(c.recovered, 2),
                                 round(v + c.recovered - c.invested, 2)])
     json.dump({m: c.to_dict() for m, c in colonies.items()},

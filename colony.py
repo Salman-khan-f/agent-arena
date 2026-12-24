@@ -1,9 +1,24 @@
+from datetime import datetime, time, timedelta
+from zoneinfo import ZoneInfo
+
 import yfinance as yf
 from agents import Agent, Bodyguard
-from config import START_CASH, SPAWN_MARGIN, SPAWN_DAYS, MAX_AGENTS
+from config import (START_CASH, SPAWN_MARGIN, SPAWN_DAYS, MAX_AGENTS,
+                    CLOSE_BUFFER_MINUTES)
 
-def last_two_closes(ticker):
+def last_finished_day(cfg, now=None):
+    """Latest date whose regular trading session is over in this market."""
+    tz = ZoneInfo(cfg["tz"])
+    now = now.astimezone(tz) if now else datetime.now(tz)
+    ready = datetime.combine(now.date(), time.fromisoformat(cfg["close"]), tz) \
+        + timedelta(minutes=CLOSE_BUFFER_MINUTES)
+    return now.date() if now >= ready else now.date() - timedelta(days=1)
+
+def last_two_closes(ticker, last_day=None):
+    """Latest two closes and the latest date, ignoring days after last_day."""
     h = yf.Ticker(ticker).history(period="7d")["Close"].dropna()
+    if last_day:
+        h = h[[d.date() <= last_day for d in h.index]]
     if len(h) < 2:
         return None
     return float(h.iloc[-1]), float(h.iloc[-2]), str(h.index[-1].date())
@@ -39,7 +54,9 @@ class Colony:
             if not r:
                 return None  # never treat rupees as dollars
             rate = r[0]
-        quotes = {s: last_two_closes(s) for s in {a.symbol for a in self.agents}}
+        last_day = last_finished_day(self.cfg)
+        quotes = {s: last_two_closes(s, last_day)
+                  for s in {a.symbol for a in self.agents}}
         if not quotes or not all(quotes.values()):
             return None
         dates = {q[2] for q in quotes.values()}
