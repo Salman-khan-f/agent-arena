@@ -97,4 +97,8 @@ def run(market, kind):
 
 
 if __name__ == "__main__":
-    print(json.dumps(run(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "daily")))
+    chosen = [m for m in COLONIES if m in sys.argv[1:]]
+    if not chosen:
+        sys.exit("Choose a colony: " + ", ".join(COLONIES))
+    for m in chosen:
+        print(json.dumps(run(m, "bars" if "bars" in sys.argv[1:] else "daily")))

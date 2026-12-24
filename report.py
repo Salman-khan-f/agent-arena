@@ -1,5 +1,6 @@
 """Writes the files the dashboard reads: public/live.json and public/stocks.json."""
 import json
+import math
 import os
 
 from config import COLONIES, COUNTRIES, GROUPS, START_CASH
@@ -9,7 +10,7 @@ FOLDER = "public"
 
 
 def num(x, digits=2):
-    return None if x is None or x != x else round(x, digits)
+    return None if x is None or math.isnan(x) else round(x, digits)
 
 
 def agent_view(a, prices, stocks):

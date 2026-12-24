@@ -51,7 +51,7 @@ def fill_late_closes(close, stocks, now):
         if last.notna().sum().sum():
             for s in symbols:
                 price = last[s].iloc[0]
-                if price == price:
+                if pd.notna(price):
                     close.loc[pd.Timestamp(day), s] = price
             print(f"{country}: closes for {day} taken from 15-minute prices")
     return close.sort_index()
