@@ -109,7 +109,14 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-24T21:00:00+00:00,US,US-5,intraday,pullback,sell,BE,213.98,100.67,-0.3,end of day
 2026-12-24T21:00:00+00:00,RW,RW-1,intraday,opening,sell,TRP.TO,98.67,100.29,-0.43,end of day
 2026-12-24T21:00:00+00:00,RW,RW-2,intraday,opening,sell,MFC.TO,58.83,99.62,-0.18,end of day
+2026-12-24T21:00:00+00:00,RW,RW-10,short,rebound,buy,BEP-UN.TO,48.76,100.0,,rebound signal
 2026-12-25T01:15:00+00:00,AP,AP-3,intraday,pullback,buy,7011.T,3383.0,100.59,,average-price pullback signal
 2026-12-25T02:00:00+00:00,AP,AP-1,intraday,opening,buy,6146.T,45720.0,100.01,,opening breakout signal
 2026-12-25T02:00:00+00:00,AP,AP-2,intraday,opening,buy,9983.T,76550.0,98.53,,opening breakout signal
 2026-12-25T02:15:00+00:00,AP,AP-4,intraday,pullback,buy,9984.T,4382.0,100.85,,average-price pullback signal
+2026-12-25T03:45:00+00:00,AP,AP-1,intraday,opening,sell,6146.T,45310.0,99.01,-1.0,stop loss
+2026-12-25T05:15:00+00:00,AP,AP-1,intraday,opening,buy,300750.SZ,208.45,99.01,,opening breakout signal
+2026-12-25T06:00:00+00:00,AP,AP-1,intraday,opening,sell,300750.SZ,206.96,98.21,-0.81,stop loss
+2026-12-25T06:30:00+00:00,AP,AP-2,intraday,opening,sell,9983.T,76570.0,98.45,-0.07,end of day
+2026-12-25T06:30:00+00:00,AP,AP-3,intraday,pullback,sell,7011.T,3376.0,100.28,-0.31,end of day
+2026-12-25T06:30:00+00:00,AP,AP-4,intraday,pullback,sell,9984.T,4448.0,102.26,1.42,end of day
