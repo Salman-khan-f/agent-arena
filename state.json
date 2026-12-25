@@ -377,7 +377,7 @@
   "last_bar": "2026-12-24T09:45:00+00:00",
   "waiting": {
    "day": "2026-12-25",
-   "tries": 1
+   "tries": 2
   },
   "money": {
    "intraday": {
@@ -748,8 +748,8 @@
   "last_date": "2026-12-24",
   "last_bar": "2026-12-24T13:00:00+00:00",
   "waiting": {
-   "day": "2026-12-24",
-   "tries": 3
+   "day": "2026-12-25",
+   "tries": 1
   },
   "money": {
    "intraday": {
@@ -1121,7 +1121,7 @@
   "last_bar": "2026-12-25T06:45:00+00:00",
   "waiting": {
    "day": "2026-12-25",
-   "tries": 1
+   "tries": 2
   },
   "money": {
    "intraday": {
