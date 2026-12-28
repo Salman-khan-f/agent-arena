@@ -123,6 +123,8 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-27T06:30:00+00:00,AP,AP-1,intraday,opening,sell,7011.T,3428.0,97.08,-0.32,end of day
 2026-12-27T06:30:00+00:00,AP,AP-3,intraday,pullback,sell,009150.KS,910000.0,99.74,-0.54,end of day
 2026-12-27T06:30:00+00:00,AP,AP-4,intraday,pullback,sell,402340.KS,692000.0,101.87,-0.4,end of day
+2026-12-27T06:30:00+00:00,AP,AP-3,intraday,pullback,sell,9983.T,75420.0,99.72,-0.02,end of day
+2026-12-27T08:00:00+00:00,AP,AP-4,intraday,pullback,sell,2513.HK,427.6,103.35,-0.1,end of day
 2026-12-28T01:15:00+00:00,AP,AP-1,intraday,opening,buy,005930.KS,181600.0,98.21,,opening breakout signal
 2026-12-28T01:30:00+00:00,AP,AP-1,intraday,opening,sell,005930.KS,180300.0,97.4,-0.8,stop loss
 2026-12-28T01:30:00+00:00,AP,AP-3,intraday,pullback,buy,009150.KS,914000.0,100.28,,average-price pullback signal
@@ -141,3 +143,30 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-28T05:15:00+00:00,IN,IN-4,intraday,pullback,buy,LAURUSLABS.NS,2804.8,99.8,,average-price pullback signal
 2026-12-28T05:15:00+00:00,AP,AP-4,intraday,pullback,sell,601899.SS,24.51,103.45,1.59,back to average price
 2026-12-28T05:30:00+00:00,AP,AP-4,intraday,pullback,buy,2513.HK,427.6,103.45,,average-price pullback signal
+2026-12-28T05:45:00+00:00,IN,IN-4,intraday,pullback,sell,LAURUSLABS.NS,2830.0,100.59,0.8,back to average price
+2026-12-28T05:45:00+00:00,AP,AP-3,intraday,pullback,buy,2513.HK,417.6,99.72,,average-price pullback signal
+2026-12-28T05:45:00+00:00,AP,AP-4,intraday,pullback,buy,688981.SS,110.05,103.35,,average-price pullback signal
+2026-12-28T06:00:00+00:00,AP,AP-3,intraday,pullback,sell,2513.HK,412.8,98.47,-1.24,stop loss
+2026-12-28T06:15:00+00:00,AP,AP-3,intraday,pullback,buy,2513.HK,405.8,98.47,,average-price pullback signal
+2026-12-28T06:30:00+00:00,IN,IN-2,intraday,opening,sell,PAYTM.NS,1616.5,99.51,-0.97,stop loss
+2026-12-28T06:30:00+00:00,AP,AP-3,intraday,pullback,sell,2513.HK,401.2,97.26,-1.21,stop loss
+2026-12-28T06:45:00+00:00,IN,IN-2,intraday,opening,buy,GROWW.NS,240.2,99.51,,opening breakout signal
+2026-12-28T06:45:00+00:00,IN,IN-3,intraday,opening,sell,RELIANCE.NS,1226.8,97.82,-0.71,stop loss
+2026-12-28T07:00:00+00:00,IN,IN-3,intraday,opening,buy,MEESHO.NS,268.15,97.82,,opening breakout signal
+2026-12-28T07:00:00+00:00,AP,AP-4,intraday,pullback,sell,688981.SS,109.42,102.66,-0.69,end of day
+2026-12-28T08:30:00+00:00,RW,RW-1,intraday,opening,buy,MTN.JO,22866.0,100.29,,opening breakout signal
+2026-12-28T08:45:00+00:00,IN,IN-4,intraday,pullback,buy,PAYTM.NS,1603.1,100.59,,average-price pullback signal
+2026-12-28T09:15:00+00:00,EU,EU-1,intraday,opening,buy,DBK.DE,30.69,99.63,,opening breakout signal
+2026-12-28T09:15:00+00:00,EU,EU-2,intraday,opening,buy,INGA.AS,27.53,99.5,,opening breakout signal
+2026-12-28T10:00:00+00:00,IN,IN-2,intraday,opening,sell,GROWW.NS,240.35,99.47,-0.04,end of day
+2026-12-28T10:00:00+00:00,IN,IN-3,intraday,opening,sell,MEESHO.NS,268.2,97.74,-0.08,end of day
+2026-12-28T10:00:00+00:00,IN,IN-4,intraday,pullback,sell,PAYTM.NS,1605.0,100.61,0.02,end of day
+2026-12-28T14:15:00+00:00,RW,RW-2,intraday,opening,buy,RDOR3.SA,36.4,99.62,,opening breakout signal
+2026-12-28T15:00:00+00:00,RW,RW-1,intraday,opening,sell,MTN.JO,22792.0,99.86,-0.42,end of day
+2026-12-28T15:15:00+00:00,RW,RW-1,intraday,opening,buy,WEGE3.SA,47.15,99.86,,opening breakout signal
+2026-12-28T15:45:00+00:00,US,US-4,intraday,pullback,buy,DELL,351.92,99.44,,average-price pullback signal
+2026-12-28T16:15:00+00:00,US,US-2,intraday,opening,buy,UNH,353.24,98.41,,opening breakout signal
+2026-12-28T16:30:00+00:00,US,US-5,intraday,pullback,buy,MRNA,230.44,100.67,,average-price pullback signal
+2026-12-28T16:30:00+00:00,EU,EU-1,intraday,opening,sell,DBK.DE,30.81,99.89,0.26,end of day
+2026-12-28T16:30:00+00:00,EU,EU-2,intraday,opening,sell,INGA.AS,27.53,99.38,-0.12,end of day
+2026-12-28T16:45:00+00:00,US,US-3,intraday,opening,buy,NVDA,140.62,99.4,,opening breakout signal
