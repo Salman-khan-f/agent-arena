@@ -120,3 +120,8 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-25T06:30:00+00:00,AP,AP-2,intraday,opening,sell,9983.T,76570.0,98.45,-0.07,end of day
 2026-12-25T06:30:00+00:00,AP,AP-3,intraday,pullback,sell,7011.T,3376.0,100.28,-0.31,end of day
 2026-12-25T06:30:00+00:00,AP,AP-4,intraday,pullback,sell,9984.T,4448.0,102.26,1.42,end of day
+2026-12-28T01:15:00+00:00,AP,AP-1,intraday,opening,buy,005930.KS,181600.0,98.21,,opening breakout signal
+2026-12-28T01:30:00+00:00,AP,AP-1,intraday,opening,sell,005930.KS,180300.0,97.4,-0.8,stop loss
+2026-12-28T01:30:00+00:00,AP,AP-3,intraday,pullback,buy,009150.KS,914000.0,100.28,,average-price pullback signal
+2026-12-28T01:30:00+00:00,AP,AP-4,intraday,pullback,buy,402340.KS,694000.0,102.26,,average-price pullback signal
+2026-12-28T01:45:00+00:00,AP,AP-1,intraday,opening,buy,7011.T,3436.0,97.4,,opening breakout signal
