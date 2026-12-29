@@ -192,11 +192,43 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-29T04:00:00+00:00,AP,AP-3,intraday,pullback,buy,6146.T,46570.0,98.14,,average-price pullback signal
 2026-12-29T05:15:00+00:00,IN,IN-2,intraday,opening,buy,GROWW.NS,245.29,99.47,,opening breakout signal
 2026-12-29T05:15:00+00:00,IN,IN-3,intraday,opening,buy,PAYTM.NS,1628.0,97.74,,opening breakout signal
+2026-12-29T05:30:00+00:00,AP,AP-9,short,rebound,sell,2412.TW,172.0,101.08,1.08,bounced back
 2026-12-29T06:00:00+00:00,IN,IN-4,intraday,pullback,buy,BEL.NS,401.15,100.61,,average-price pullback signal
 2026-12-29T06:15:00+00:00,AP,AP-1,intraday,opening,sell,7011.T,3575.0,97.64,1.35,profit target
 2026-12-29T06:30:00+00:00,AP,AP-2,intraday,opening,sell,7974.T,9534.0,96.56,0.06,end of day
 2026-12-29T06:30:00+00:00,AP,AP-3,intraday,pullback,sell,6146.T,46660.0,98.23,0.09,end of day
 2026-12-29T06:30:00+00:00,AP,AP-4,intraday,pullback,sell,8035.T,8193.0,103.26,0.6,end of day
+2026-12-29T06:30:00+00:00,AP,AP-5,short,dip,sell,373220.KS,353000.0,104.18,4.18,profit target
+2026-12-29T06:30:00+00:00,AP,AP-7,short,breakout,buy,012450.KS,778000.0,95.52,,breakout signal
 2026-12-29T06:45:00+00:00,IN,IN-5,intraday,pullback,buy,MEESHO.NS,266.5,100.11,,average-price pullback signal
 2026-12-29T08:00:00+00:00,IN,IN-3,intraday,opening,sell,PAYTM.NS,1616.9,96.97,-0.76,stop loss
+2026-12-29T08:00:00+00:00,AP,AP-8,short,breakout,buy,0992.HK,19.71,96.48,,breakout signal
 2026-12-29T08:15:00+00:00,IN,IN-3,intraday,opening,buy,KALYANKJIL.NS,725.6,96.97,,opening breakout signal
+2026-12-29T08:30:00+00:00,RW,RW-1,intraday,opening,buy,2222.SR,26.14,99.45,,opening breakout signal
+2026-12-29T09:15:00+00:00,EU,EU-1,intraday,opening,buy,RHM.DE,872.7,99.89,,opening breakout signal
+2026-12-29T09:30:00+00:00,EU,EU-2,intraday,opening,buy,MUV2.DE,601.4,99.38,,opening breakout signal
+2026-12-29T10:00:00+00:00,IN,IN-2,intraday,opening,sell,GROWW.NS,246.5,99.86,0.39,end of day
+2026-12-29T10:00:00+00:00,IN,IN-3,intraday,opening,sell,KALYANKJIL.NS,725.25,96.83,-0.14,end of day
+2026-12-29T10:00:00+00:00,IN,IN-4,intraday,pullback,sell,BEL.NS,400.0,100.22,-0.39,end of day
+2026-12-29T10:00:00+00:00,IN,IN-5,intraday,pullback,sell,MEESHO.NS,264.7,99.34,-0.78,end of day
+2026-12-29T10:00:00+00:00,IN,IN-6,short,dip,sell,COFORGE.NS,2248.0,103.02,3.02,profit target
+2026-12-29T10:30:00+00:00,EU,EU-1,intraday,opening,sell,RHM.DE,863.9,98.78,-1.11,stop loss
+2026-12-29T11:00:00+00:00,EU,EU-1,intraday,opening,buy,TTE.PA,80.26,98.78,,opening breakout signal
+2026-12-29T12:00:00+00:00,RW,RW-1,intraday,opening,sell,2222.SR,26.16,99.43,-0.02,end of day
+2026-12-29T12:45:00+00:00,EU,EU-3,intraday,pullback,buy,RR.L,1486.2,100.0,,average-price pullback signal
+2026-12-29T12:45:00+00:00,EU,EU-4,intraday,pullback,buy,RHM.DE,859.1,100.0,,average-price pullback signal
+2026-12-29T14:15:00+00:00,RW,RW-1,intraday,opening,buy,BPAC11.SA,55.17,99.43,,opening breakout signal
+2026-12-29T15:00:00+00:00,RW,RW-2,intraday,opening,buy,BBAS3.SA,14.76,99.44,,opening breakout signal
+2026-12-29T15:45:00+00:00,US,US-2,intraday,opening,buy,ANT,159.1,98.88,,opening breakout signal
+2026-12-29T15:45:00+00:00,US,US-3,intraday,opening,buy,MRNA,245.95,100.18,,opening breakout signal
+2026-12-29T15:45:00+00:00,US,US-4,intraday,pullback,buy,ORCL,116.34,100.26,,average-price pullback signal
+2026-12-29T16:00:00+00:00,US,US-2,intraday,opening,sell,ANT,157.71,97.92,-0.97,stop loss
+2026-12-29T16:15:00+00:00,US,US-2,intraday,opening,buy,PANW,511.84,97.92,,opening breakout signal
+2026-12-29T16:15:00+00:00,US,US-5,intraday,pullback,buy,BE,213.89,101.75,,average-price pullback signal
+2026-12-29T16:30:00+00:00,EU,EU-1,intraday,opening,sell,TTE.PA,80.49,98.97,0.18,end of day
+2026-12-29T16:30:00+00:00,EU,EU-2,intraday,opening,sell,MUV2.DE,601.4,99.28,-0.1,end of day
+2026-12-29T16:30:00+00:00,EU,EU-3,intraday,pullback,sell,RR.L,1494.8,100.48,0.48,end of day
+2026-12-29T16:30:00+00:00,EU,EU-4,intraday,pullback,sell,RHM.DE,858.8,99.87,-0.13,end of day
+2026-12-29T16:30:00+00:00,EU,EU-5,short,dip,sell,AIBG.L,898.0,102.64,2.64,profit target
+2026-12-29T16:30:00+00:00,EU,EU-9,short,rebound,buy,EMSN.SW,775.0,100.0,,rebound signal
+2026-12-29T16:45:00+00:00,US,US-3,intraday,opening,sell,MRNA,250.74,102.03,1.85,profit target
