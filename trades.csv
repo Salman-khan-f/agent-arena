@@ -125,6 +125,8 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-27T06:30:00+00:00,AP,AP-4,intraday,pullback,sell,402340.KS,692000.0,101.87,-0.4,end of day
 2026-12-27T06:30:00+00:00,AP,AP-3,intraday,pullback,sell,9983.T,75420.0,99.72,-0.02,end of day
 2026-12-27T08:00:00+00:00,AP,AP-4,intraday,pullback,sell,2513.HK,427.6,103.35,-0.1,end of day
+2026-12-27T20:00:00+00:00,RW,RW-1,intraday,opening,sell,WEGE3.SA,47.1,99.66,-0.21,end of day
+2026-12-27T20:00:00+00:00,RW,RW-2,intraday,opening,sell,RDOR3.SA,36.43,99.6,-0.02,end of day
 2026-12-28T01:15:00+00:00,AP,AP-1,intraday,opening,buy,005930.KS,181600.0,98.21,,opening breakout signal
 2026-12-28T01:30:00+00:00,AP,AP-1,intraday,opening,sell,005930.KS,180300.0,97.4,-0.8,stop loss
 2026-12-28T01:30:00+00:00,AP,AP-3,intraday,pullback,buy,009150.KS,914000.0,100.28,,average-price pullback signal
@@ -150,10 +152,13 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-28T06:15:00+00:00,AP,AP-3,intraday,pullback,buy,2513.HK,405.8,98.47,,average-price pullback signal
 2026-12-28T06:30:00+00:00,IN,IN-2,intraday,opening,sell,PAYTM.NS,1616.5,99.51,-0.97,stop loss
 2026-12-28T06:30:00+00:00,AP,AP-3,intraday,pullback,sell,2513.HK,401.2,97.26,-1.21,stop loss
+2026-12-28T06:30:00+00:00,AP,AP-7,short,breakout,sell,066570.KS,170000.0,95.52,-4.48,stop loss
+2026-12-28T06:30:00+00:00,AP,AP-10,short,rebound,buy,7832.T,7088.0,100.0,,rebound signal
 2026-12-28T06:45:00+00:00,IN,IN-2,intraday,opening,buy,GROWW.NS,240.2,99.51,,opening breakout signal
 2026-12-28T06:45:00+00:00,IN,IN-3,intraday,opening,sell,RELIANCE.NS,1226.8,97.82,-0.71,stop loss
 2026-12-28T07:00:00+00:00,IN,IN-3,intraday,opening,buy,MEESHO.NS,268.15,97.82,,opening breakout signal
 2026-12-28T07:00:00+00:00,AP,AP-4,intraday,pullback,sell,688981.SS,109.42,102.66,-0.69,end of day
+2026-12-28T08:00:00+00:00,AP,AP-8,short,breakout,sell,2269.HK,50.8,96.48,-3.52,stop loss
 2026-12-28T08:30:00+00:00,RW,RW-1,intraday,opening,buy,MTN.JO,22866.0,100.29,,opening breakout signal
 2026-12-28T08:45:00+00:00,IN,IN-4,intraday,pullback,buy,PAYTM.NS,1603.1,100.59,,average-price pullback signal
 2026-12-28T09:15:00+00:00,EU,EU-1,intraday,opening,buy,DBK.DE,30.69,99.63,,opening breakout signal
@@ -170,3 +175,12 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-28T16:30:00+00:00,EU,EU-1,intraday,opening,sell,DBK.DE,30.81,99.89,0.26,end of day
 2026-12-28T16:30:00+00:00,EU,EU-2,intraday,opening,sell,INGA.AS,27.53,99.38,-0.12,end of day
 2026-12-28T16:45:00+00:00,US,US-3,intraday,opening,buy,NVDA,140.62,99.4,,opening breakout signal
+2026-12-28T17:00:00+00:00,RW,RW-1,intraday,opening,buy,RDOR3.SA,36.51,99.66,,opening breakout signal
+2026-12-28T17:00:00+00:00,RW,RW-2,intraday,opening,buy,WEGE3.SA,47.18,99.6,,opening breakout signal
+2026-12-28T18:45:00+00:00,US,US-4,intraday,pullback,sell,DELL,355.19,100.26,0.82,back to average price
+2026-12-28T20:00:00+00:00,RW,RW-1,intraday,opening,sell,RDOR3.SA,36.47,99.45,-0.21,end of day
+2026-12-28T20:00:00+00:00,RW,RW-2,intraday,opening,sell,WEGE3.SA,47.15,99.44,-0.16,end of day
+2026-12-28T20:30:00+00:00,US,US-5,intraday,pullback,sell,MRNA,233.15,101.75,1.08,back to average price
+2026-12-28T21:00:00+00:00,US,US-2,intraday,opening,sell,UNH,355.28,98.88,0.47,end of day
+2026-12-28T21:00:00+00:00,US,US-3,intraday,opening,sell,NVDA,141.87,100.18,0.79,end of day
+2026-12-28T21:00:00+00:00,US,US-9,short,rebound,buy,MRNA,234.78,100.0,,rebound signal
