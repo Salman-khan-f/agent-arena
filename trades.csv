@@ -284,3 +284,18 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-30T10:00:00+00:00,IN,IN-6,short,dip,buy,LAURUSLABS.NS,2631.3,103.02,,dip buyer signal
 2026-12-30T10:00:00+00:00,IN,IN-7,short,breakout,sell,LAURUSLABS.NS,2631.3,90.15,-9.85,stop loss
 2026-12-30T10:00:00+00:00,IN,IN-9,short,rebound,sell,INDIGO.NS,5363.0,101.09,1.09,bounced back
+2026-12-30T14:15:00+00:00,RW,RW-1,intraday,opening,buy,RDOR3.SA,37.28,99.38,,opening breakout signal
+2026-12-30T14:15:00+00:00,RW,RW-2,intraday,opening,buy,ITSA4.SA,13.0,99.68,,opening breakout signal
+2026-12-30T15:45:00+00:00,US,US-4,intraday,pullback,buy,SNDK,86.06,98.76,,average-price pullback signal
+2026-12-30T15:45:00+00:00,US,US-5,intraday,pullback,buy,SPCX,149.42,98.44,,average-price pullback signal
+2026-12-30T15:45:00+00:00,RW,RW-3,intraday,pullback,buy,CLS.TO,330.55,100.77,,average-price pullback signal
+2026-12-30T15:45:00+00:00,RW,RW-4,intraday,pullback,buy,CSU.TO,2778.53,100.0,,average-price pullback signal
+2026-12-30T16:00:00+00:00,US,US-2,intraday,opening,buy,CRWD,279.53,97.07,,opening breakout signal
+2026-12-30T16:30:00+00:00,EU,EU-1,intraday,opening,sell,IFX.DE,49.44,99.27,0.3,end of day
+2026-12-30T16:30:00+00:00,EU,EU-2,intraday,opening,sell,DBK.DE,31.25,99.15,-0.13,end of day
+2026-12-30T16:30:00+00:00,EU,EU-5,short,dip,buy,KER.PA,147.06,102.64,,dip buyer signal
+2026-12-30T16:30:00+00:00,RW,RW-3,intraday,pullback,sell,CLS.TO,327.0,99.58,-1.18,stop loss
+2026-12-30T16:45:00+00:00,US,US-2,intraday,opening,sell,CRWD,277.16,96.15,-0.92,stop loss
+2026-12-30T16:45:00+00:00,RW,RW-3,intraday,pullback,buy,CLS.TO,327.03,99.58,,average-price pullback signal
+2026-12-30T18:00:00+00:00,RW,RW-2,intraday,opening,sell,ITSA4.SA,12.91,98.89,-0.79,stop loss
+2026-12-30T18:15:00+00:00,RW,RW-3,intraday,pullback,sell,CLS.TO,323.36,98.37,-1.22,stop loss
