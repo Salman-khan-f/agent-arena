@@ -246,3 +246,10 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-29T21:00:00+00:00,US,US-1,short,dip,sell,EQNR,39.73,103.13,3.13,profit target
 2026-12-29T21:00:00+00:00,US,US-9,short,rebound,sell,MRNA,251.0,106.78,6.78,bounced back
 2026-12-29T21:00:00+00:00,US,US-10,short,rebound,buy,TSLA,384.24,100.0,,rebound signal
+2026-12-30T01:15:00+00:00,AP,AP-1,intraday,opening,buy,285A.T,8744.0,97.64,,opening breakout signal
+2026-12-30T01:15:00+00:00,AP,AP-2,intraday,opening,buy,6857.T,27105.0,96.56,,opening breakout signal
+2026-12-30T01:30:00+00:00,AP,AP-1,intraday,opening,sell,285A.T,8681.0,96.84,-0.8,stop loss
+2026-12-30T01:45:00+00:00,AP,AP-1,intraday,opening,buy,9984.T,4391.0,96.84,,opening breakout signal
+2026-12-30T02:45:00+00:00,AP,AP-3,intraday,pullback,buy,2513.HK,382.2,98.23,,average-price pullback signal
+2026-12-30T02:45:00+00:00,AP,AP-4,intraday,pullback,buy,300308.SZ,366.4,103.26,,average-price pullback signal
+2026-12-30T03:00:00+00:00,AP,AP-3,intraday,pullback,sell,2513.HK,389.2,99.93,1.7,back to average price

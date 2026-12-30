@@ -70,8 +70,8 @@
     "good_days": 0,
     "closed": 6,
     "wins": 1,
-    "trades_today": 2,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -95,8 +95,8 @@
     "good_days": 0,
     "closed": 5,
     "wins": 2,
-    "trades_today": 2,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -120,8 +120,8 @@
     "good_days": 0,
     "closed": 6,
     "wins": 2,
-    "trades_today": 2,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -145,8 +145,8 @@
     "good_days": 0,
     "closed": 5,
     "wins": 2,
-    "trades_today": 2,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -442,8 +442,8 @@
     "good_days": 0,
     "closed": 4,
     "wins": 2,
-    "trades_today": 1,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -467,8 +467,8 @@
     "good_days": 0,
     "closed": 6,
     "wins": 0,
-    "trades_today": 2,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -492,8 +492,8 @@
     "good_days": 0,
     "closed": 5,
     "wins": 3,
-    "trades_today": 1,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -517,8 +517,8 @@
     "good_days": 0,
     "closed": 2,
     "wins": 1,
-    "trades_today": 1,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -788,8 +788,8 @@
     "good_days": 0,
     "closed": 4,
     "wins": 2,
-    "trades_today": 2,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -813,8 +813,8 @@
     "good_days": 0,
     "closed": 3,
     "wins": 0,
-    "trades_today": 1,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -838,8 +838,8 @@
     "good_days": 0,
     "closed": 1,
     "wins": 1,
-    "trades_today": 1,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -863,8 +863,8 @@
     "good_days": 0,
     "closed": 1,
     "wins": 0,
-    "trades_today": 1,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -1118,7 +1118,7 @@
  "AP": {
   "counter": 14,
   "last_date": "2026-12-29",
-  "last_bar": "2026-12-29T07:45:00+00:00",
+  "last_bar": "2026-12-30T02:45:00+00:00",
   "waiting": {
    "day": "2026-12-29",
    "tries": 1
@@ -1146,23 +1146,23 @@
      "stop": 0.007,
      "target": 0.015
     },
-    "cash": 97.64047760081432,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
+    "symbol": "9984.T",
+    "shares": 0.02204319084064848,
+    "entry": 4391.0,
+    "entry_time": "2026-12-30T01:45:00+00:00",
+    "cost": 96.84007101679586,
+    "mark": 4386.0,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 7,
+    "closed": 8,
     "wins": 2,
-    "trades_today": 1,
-    "trade_day": "2026-12-29",
-    "note": "Done for the day. Waiting for the next session."
+    "trades_today": 2,
+    "trade_day": "2026-12-30",
+    "note": "Waiting for a move above the first-hour high. Strongest: Disco Corporation -0.0% from it."
    },
    {
     "name": "AP-2",
@@ -1171,23 +1171,23 @@
      "stop": 0.007866391345434019,
      "target": 0.014037397558337432
     },
-    "cash": 96.563478014938,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
+    "symbol": "6857.T",
+    "shares": 0.003560789384834183,
+    "entry": 27105.0,
+    "entry_time": "2026-12-30T01:15:00+00:00",
+    "cost": 96.563478014938,
+    "mark": 27005.0,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
     "closed": 6,
     "wins": 1,
     "trades_today": 1,
-    "trade_day": "2026-12-29",
-    "note": "Done for the day. Waiting for the next session."
+    "trade_day": "2026-12-30",
+    "note": "Waiting for a move above the first-hour high. Strongest: Disco Corporation -0.0% from it."
    },
    {
     "name": "AP-3",
@@ -1196,7 +1196,7 @@
      "gap": 0.008,
      "stop": 0.01
     },
-    "cash": 98.22763884638537,
+    "cash": 99.92667812031515,
     "start_cash": 100.0,
     "born": null,
     "symbol": null,
@@ -1208,11 +1208,11 @@
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 9,
-    "wins": 3,
-    "trades_today": 2,
-    "trade_day": "2026-12-29",
-    "note": "Done for the day. Waiting for the next session."
+    "closed": 10,
+    "wins": 4,
+    "trades_today": 1,
+    "trade_day": "2026-12-30",
+    "note": "Waiting for a price 0.8% under the day's average. Closest: Zhongji Innolight Co., Ltd. -1.5%."
    },
    {
     "name": "AP-4",
@@ -1221,23 +1221,23 @@
      "gap": 0.009340865385189984,
      "stop": 0.011907249632965012
     },
-    "cash": 103.25882584773859,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
+    "symbol": "300308.SZ",
+    "shares": 0.28167903426322904,
+    "entry": 366.3999938964844,
+    "entry_time": "2026-12-30T02:45:00+00:00",
+    "cost": 103.25882584773859,
+    "mark": 366.8900146484375,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
     "closed": 7,
     "wins": 4,
     "trades_today": 1,
-    "trade_day": "2026-12-29",
-    "note": "Done for the day. Waiting for the next session."
+    "trade_day": "2026-12-30",
+    "note": "Waiting for a price 0.9% under the day's average. Closest: Zhongji Innolight Co., Ltd. -1.5%."
    },
    {
     "name": "AP-5",
@@ -1532,8 +1532,8 @@
     "good_days": 0,
     "closed": 9,
     "wins": 2,
-    "trades_today": 2,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -1557,8 +1557,8 @@
     "good_days": 0,
     "closed": 7,
     "wins": 2,
-    "trades_today": 1,
-    "trade_day": "2026-12-29",
+    "trades_today": 0,
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -1583,7 +1583,7 @@
     "closed": 1,
     "wins": 1,
     "trades_today": 0,
-    "trade_day": "2026-12-29",
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
@@ -1608,7 +1608,7 @@
     "closed": 0,
     "wins": 0,
     "trades_today": 0,
-    "trade_day": "2026-12-29",
+    "trade_day": "2026-12-30",
     "note": "Done for the day. Waiting for the next session."
    },
    {
