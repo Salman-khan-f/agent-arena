@@ -1,10 +1,10 @@
 {
  "US": {
   "counter": 14,
-  "last_date": "2026-12-30",
-  "last_bar": "2026-12-31T15:00:00+00:00",
+  "last_date": "2026-12-31",
+  "last_bar": "2026-12-31T20:45:00+00:00",
   "waiting": {
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "tries": 1
   },
   "money": {
@@ -39,9 +39,9 @@
     "entry": 175.83999633789062,
     "entry_time": "2026-12-30T21:00:00+00:00",
     "cost": 103.13205907035342,
-    "mark": 175.83999633789062,
-    "mark_day": "2026-12-30",
-    "days_held": 0,
+    "mark": 172.2899932861328,
+    "mark_day": "2026-12-31",
+    "days_held": 1,
     "good_days": 0,
     "closed": 1,
     "wins": 1,
@@ -56,7 +56,7 @@
      "stop": 0.007,
      "target": 0.015
     },
-    "cash": 96.14625142400524,
+    "cash": 96.48850387908607,
     "start_cash": 100.0,
     "born": null,
     "symbol": null,
@@ -68,11 +68,11 @@
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 7,
-    "wins": 1,
-    "trades_today": 0,
+    "closed": 8,
+    "wins": 2,
+    "trades_today": 1,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a move above the first-hour high. Strongest: Broadcom Inc. -0.2% from it."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "US-3",
@@ -97,7 +97,7 @@
     "wins": 2,
     "trades_today": 0,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a move above the first-hour high. Strongest: Broadcom Inc. -0.2% from it."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "US-4",
@@ -106,7 +106,7 @@
      "gap": 0.008,
      "stop": 0.01
     },
-    "cash": 98.0654146408265,
+    "cash": 98.03260754830875,
     "start_cash": 100.0,
     "born": null,
     "symbol": null,
@@ -118,11 +118,11 @@
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 7,
-    "wins": 2,
-    "trades_today": 0,
+    "closed": 9,
+    "wins": 3,
+    "trades_today": 2,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a price 0.8% under the day's average. Closest: Anthropic, PBC -1.4%."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "US-5",
@@ -131,7 +131,7 @@
      "gap": 0.009354708984015941,
      "stop": 0.009333713711703592
     },
-    "cash": 98.69847400665186,
+    "cash": 98.73166485322044,
     "start_cash": 100.0,
     "born": null,
     "symbol": null,
@@ -143,11 +143,11 @@
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 6,
-    "wins": 3,
-    "trades_today": 0,
+    "closed": 8,
+    "wins": 4,
+    "trades_today": 2,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a price 0.9% under the day's average. Closest: Anthropic, PBC -1.4%."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "US-6",
@@ -157,55 +157,7 @@
      "stop": 0.03482896117385575,
      "target": 0.01818969528411576
     },
-    "cash": 0.0,
-    "start_cash": 100.0,
-    "born": null,
-    "symbol": "BKNG",
-    "shares": 0.6610011205444338,
-    "entry": 151.21003110808064,
-    "entry_time": "2026-12-23T21:00:00+00:00",
-    "cost": 100.0,
-    "mark": 146.77999877929688,
-    "mark_day": "2026-12-30",
-    "days_held": 4,
-    "good_days": 0,
-    "closed": 0,
-    "wins": 0,
-    "trades_today": 1,
-    "trade_day": null,
-    "note": "Just joined. Waiting for the next market day."
-   },
-   {
-    "name": "US-7",
-    "concept": "breakout",
-    "genes": {
-     "stop": 0.04
-    },
-    "cash": 0.0,
-    "start_cash": 100.0,
-    "born": null,
-    "symbol": "HPE",
-    "shares": 2.0010009704375857,
-    "entry": 49.95000076293945,
-    "entry_time": "2026-12-23T21:00:00+00:00",
-    "cost": 100.0,
-    "mark": 49.439998626708984,
-    "mark_day": "2026-12-30",
-    "days_held": 4,
-    "good_days": 0,
-    "closed": 0,
-    "wins": 0,
-    "trades_today": 1,
-    "trade_day": null,
-    "note": "Just joined. Waiting for the next market day."
-   },
-   {
-    "name": "US-8",
-    "concept": "breakout",
-    "genes": {
-     "stop": 0.03988095800352678
-    },
-    "cash": 96.08173186345269,
+    "cash": 96.01526241202225,
     "start_cash": 100.0,
     "born": null,
     "symbol": null,
@@ -220,6 +172,54 @@
     "closed": 1,
     "wins": 0,
     "trades_today": 1,
+    "trade_day": null,
+    "note": "Waiting for a one-day fall of more than 1.0%. Closest: Anthropic, PBC -5.7%."
+   },
+   {
+    "name": "US-7",
+    "concept": "breakout",
+    "genes": {
+     "stop": 0.04
+    },
+    "cash": 97.38002013539807,
+    "start_cash": 100.0,
+    "born": null,
+    "symbol": null,
+    "shares": 0.0,
+    "entry": null,
+    "entry_time": null,
+    "cost": 0.0,
+    "mark": null,
+    "mark_day": null,
+    "days_held": 0,
+    "good_days": 0,
+    "closed": 1,
+    "wins": 0,
+    "trades_today": 1,
+    "trade_day": null,
+    "note": "Waiting for a new 20-day high. Closest: Freeport-McMoRan Inc., 4.1% away."
+   },
+   {
+    "name": "US-8",
+    "concept": "breakout",
+    "genes": {
+     "stop": 0.03988095800352678
+    },
+    "cash": 0.0,
+    "start_cash": 100.0,
+    "born": null,
+    "symbol": "FCX",
+    "shares": 1.70574941916349,
+    "entry": 56.29999923706055,
+    "entry_time": "2026-12-31T21:00:00+00:00",
+    "cost": 96.08173186345269,
+    "mark": 56.29999923706055,
+    "mark_day": "2026-12-31",
+    "days_held": 0,
+    "good_days": 0,
+    "closed": 1,
+    "wins": 0,
+    "trades_today": 2,
     "trade_day": null,
     "note": "Waiting for a new 20-day high. Closest: Cloudflare, Inc., 4.8% away."
    },
@@ -238,9 +238,9 @@
     "entry": 78.0199966430664,
     "entry_time": "2026-12-30T21:00:00+00:00",
     "cost": 106.78351713182082,
-    "mark": 78.0199966430664,
-    "mark_day": "2026-12-30",
-    "days_held": 0,
+    "mark": 77.38999938964844,
+    "mark_day": "2026-12-31",
+    "days_held": 1,
     "good_days": 0,
     "closed": 1,
     "wins": 1,
@@ -255,23 +255,23 @@
      "oversold": 11.414212742090783,
      "stop": 0.05995299516469985
     },
-    "cash": 0.0,
+    "cash": 101.39498949705722,
     "start_cash": 100.0,
     "born": null,
-    "symbol": "TSLA",
-    "shares": 0.26012388751892657,
-    "entry": 384.239990234375,
-    "entry_time": "2026-12-29T21:00:00+00:00",
-    "cost": 100.0,
-    "mark": 387.5400085449219,
-    "mark_day": "2026-12-30",
-    "days_held": 1,
+    "symbol": null,
+    "shares": 0.0,
+    "entry": null,
+    "entry_time": null,
+    "cost": 0.0,
+    "mark": null,
+    "mark_day": null,
+    "days_held": 0,
     "good_days": 0,
-    "closed": 0,
-    "wins": 0,
+    "closed": 1,
+    "wins": 1,
     "trades_today": 1,
     "trade_day": null,
-    "note": "Waiting for a strong stock to become oversold (2-day RSI under 11). Closest: Tesla, Inc. at 14."
+    "note": "Waiting for a strong stock to become oversold (2-day RSI under 11). Closest: Edwards Lifesciences Corporation at 2."
    },
    {
     "name": "US-11",
@@ -287,9 +287,9 @@
     "entry": 252.16295854764493,
     "entry_time": "2026-12-23T21:00:00+00:00",
     "cost": 100.0,
-    "mark": 259.8800048828125,
-    "mark_day": "2026-12-30",
-    "days_held": 4,
+    "mark": 255.00999450683594,
+    "mark_day": "2026-12-31",
+    "days_held": 5,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
@@ -311,9 +311,9 @@
     "entry": 257.08982748813713,
     "entry_time": "2026-12-23T21:00:00+00:00",
     "cost": 100.0,
-    "mark": 272.1000061035156,
-    "mark_day": "2026-12-30",
-    "days_held": 4,
+    "mark": 269.57000732421875,
+    "mark_day": "2026-12-31",
+    "days_held": 5,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
@@ -335,9 +335,9 @@
     "entry": 252.16295854764493,
     "entry_time": "2026-12-23T21:00:00+00:00",
     "cost": 100.0,
-    "mark": 259.8800048828125,
-    "mark_day": "2026-12-30",
-    "days_held": 4,
+    "mark": 255.00999450683594,
+    "mark_day": "2026-12-31",
+    "days_held": 5,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
@@ -359,9 +359,9 @@
     "entry": 207.85010573782856,
     "entry_time": "2026-12-23T21:00:00+00:00",
     "cost": 100.0,
-    "mark": 212.9199981689453,
-    "mark_day": "2026-12-30",
-    "days_held": 4,
+    "mark": 210.5399932861328,
+    "mark_day": "2026-12-31",
+    "days_held": 5,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
@@ -726,7 +726,7 @@
   "last_date": "2026-12-30",
   "last_bar": "2026-12-31T13:00:00+00:00",
   "waiting": {
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "tries": 1
   },
   "money": {
@@ -752,23 +752,23 @@
      "stop": 0.007,
      "target": 0.015
     },
-    "cash": 0.0,
+    "cash": 99.48021865912416,
     "start_cash": 100.0,
     "born": null,
-    "symbol": "AIR.PA",
-    "shares": 0.4751968732448575,
-    "entry": 208.8000030517578,
-    "entry_time": "2026-12-31T09:15:00+00:00",
-    "cost": 99.27074395568985,
-    "mark": 209.4499969482422,
+    "symbol": null,
+    "shares": 0.0,
+    "entry": null,
+    "entry_time": null,
+    "cost": 0.0,
+    "mark": null,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 5,
-    "wins": 3,
+    "closed": 6,
+    "wins": 4,
     "trades_today": 1,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a move above the first-hour high. Strongest: Airbus SE -0.1% from it."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "EU-2",
@@ -777,23 +777,23 @@
      "stop": 0.0082404293121716,
      "target": 0.015132559569477658
     },
-    "cash": 0.0,
+    "cash": 99.50827046976067,
     "start_cash": 100.0,
     "born": null,
-    "symbol": "SAN.PA",
-    "shares": 0.9878750813694198,
-    "entry": 100.31999969482422,
-    "entry_time": "2026-12-31T10:30:00+00:00",
-    "cost": 99.15320446373651,
-    "mark": 100.77999877929688,
+    "symbol": null,
+    "shares": 0.0,
+    "entry": null,
+    "entry_time": null,
+    "cost": 0.0,
+    "mark": null,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 4,
-    "wins": 0,
+    "closed": 5,
+    "wins": 1,
     "trades_today": 1,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a move above the first-hour high. Strongest: L'Or\u00e9al S.A. -0.0% from it."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "EU-3",
@@ -802,23 +802,23 @@
      "gap": 0.008,
      "stop": 0.01
     },
-    "cash": 0.0,
+    "cash": 100.57177359597925,
     "start_cash": 100.0,
     "born": null,
-    "symbol": "GLEN.L",
-    "shares": 0.1942136448172987,
-    "entry": 517.0999755859375,
-    "entry_time": "2026-12-31T09:45:00+00:00",
-    "cost": 100.47811004850534,
-    "mark": 518.0999755859375,
+    "symbol": null,
+    "shares": 0.0,
+    "entry": null,
+    "entry_time": null,
+    "cost": 0.0,
+    "mark": null,
     "mark_day": null,
     "days_held": 0,
     "good_days": 0,
-    "closed": 1,
-    "wins": 1,
+    "closed": 2,
+    "wins": 2,
     "trades_today": 1,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a price 0.8% under the day's average. Closest: Glencore plc -0.5%."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "EU-4",
@@ -843,7 +843,7 @@
     "wins": 0,
     "trades_today": 0,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a price 0.9% under the day's average. Closest: Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Soci\u00e9t\u00e9 anonyme -0.0%."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "EU-5",
@@ -1099,7 +1099,7 @@
   "last_bar": "2026-12-31T06:45:00+00:00",
   "waiting": {
    "day": "2026-12-31",
-   "tries": 1
+   "tries": 2
   },
   "money": {
    "intraday": {
@@ -1446,9 +1446,9 @@
  "RW": {
   "counter": 14,
   "last_date": "2026-12-30",
-  "last_bar": "2026-12-31T15:00:00+00:00",
+  "last_bar": "2026-12-31T20:45:00+00:00",
   "waiting": {
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "tries": 1
   },
   "money": {
@@ -1490,7 +1490,7 @@
     "wins": 2,
     "trades_today": 0,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a move above the first-hour high. Strongest: Fairfax Financial Holdings Limited +0.0% from it."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "RW-2",
@@ -1515,7 +1515,7 @@
     "wins": 2,
     "trades_today": 0,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a move above the first-hour high. Strongest: Fairfax Financial Holdings Limited +0.0% from it."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "RW-3",
@@ -1524,7 +1524,32 @@
      "gap": 0.008,
      "stop": 0.01
     },
-    "cash": 98.36747671689379,
+    "cash": 98.68877574608024,
+    "start_cash": 100.0,
+    "born": null,
+    "symbol": null,
+    "shares": 0.0,
+    "entry": null,
+    "entry_time": null,
+    "cost": 0.0,
+    "mark": null,
+    "mark_day": null,
+    "days_held": 0,
+    "good_days": 0,
+    "closed": 4,
+    "wins": 2,
+    "trades_today": 1,
+    "trade_day": "2026-12-31",
+    "note": "Done for the day. Waiting for the next session."
+   },
+   {
+    "name": "RW-4",
+    "concept": "pullback",
+    "genes": {
+     "gap": 0.009221654360183669,
+     "stop": 0.008730868612540153
+    },
+    "cash": 102.19433493590094,
     "start_cash": 100.0,
     "born": null,
     "symbol": null,
@@ -1537,35 +1562,10 @@
     "days_held": 0,
     "good_days": 0,
     "closed": 3,
-    "wins": 1,
-    "trades_today": 0,
+    "wins": 3,
+    "trades_today": 1,
     "trade_day": "2026-12-31",
-    "note": "Waiting for a price 0.8% under the day's average. Closest: Constellation Software Inc. -0.6%."
-   },
-   {
-    "name": "RW-4",
-    "concept": "pullback",
-    "genes": {
-     "gap": 0.009221654360183669,
-     "stop": 0.008730868612540153
-    },
-    "cash": 101.12864331633058,
-    "start_cash": 100.0,
-    "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
-    "days_held": 0,
-    "good_days": 0,
-    "closed": 2,
-    "wins": 2,
-    "trades_today": 0,
-    "trade_day": "2026-12-31",
-    "note": "Waiting for a price 0.9% under the day's average. Closest: Constellation Software Inc. -0.6%."
+    "note": "Done for the day. Waiting for the next session."
    },
    {
     "name": "RW-5",

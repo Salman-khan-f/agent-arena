@@ -337,3 +337,24 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-31T10:00:00+00:00,IN,IN-1,short,dip,buy,ULTRACEMCO.NS,11590.0,102.69,,dip buyer signal
 2026-12-31T10:00:00+00:00,IN,IN-9,short,rebound,buy,ATHERENERG.NS,2097.7,101.09,,rebound signal
 2026-12-31T10:30:00+00:00,EU,EU-2,intraday,opening,buy,SAN.PA,100.32,99.15,,opening breakout signal
+2026-12-31T15:45:00+00:00,US,US-4,intraday,pullback,buy,CRWD,268.78,98.07,,average-price pullback signal
+2026-12-31T15:45:00+00:00,US,US-5,intraday,pullback,buy,PANW,515.41,98.7,,average-price pullback signal
+2026-12-31T16:15:00+00:00,RW,RW-3,intraday,pullback,buy,CSU.TO,2756.23,98.37,,average-price pullback signal
+2026-12-31T16:30:00+00:00,EU,EU-1,intraday,opening,sell,AIR.PA,209.45,99.48,0.21,end of day
+2026-12-31T16:30:00+00:00,EU,EU-2,intraday,opening,sell,SAN.PA,100.78,99.51,0.36,end of day
+2026-12-31T16:30:00+00:00,EU,EU-3,intraday,pullback,sell,GLEN.L,518.1,100.57,0.09,end of day
+2026-12-31T16:45:00+00:00,US,US-4,intraday,pullback,sell,CRWD,266.04,96.97,-1.1,stop loss
+2026-12-31T16:45:00+00:00,US,US-5,intraday,pullback,sell,PANW,509.51,97.47,-1.23,stop loss
+2026-12-31T17:00:00+00:00,US,US-4,intraday,pullback,buy,CRWD,266.3,96.97,,average-price pullback signal
+2026-12-31T17:00:00+00:00,US,US-5,intraday,pullback,buy,ANT,142.75,97.47,,average-price pullback signal
+2026-12-31T17:45:00+00:00,RW,RW-4,intraday,pullback,buy,CLS.TO,317.77,101.13,,average-price pullback signal
+2026-12-31T18:45:00+00:00,US,US-2,intraday,opening,buy,APP,490.8,96.15,,opening breakout signal
+2026-12-31T18:45:00+00:00,RW,RW-4,intraday,pullback,sell,CLS.TO,321.44,102.19,1.07,back to average price
+2026-12-31T20:30:00+00:00,RW,RW-3,intraday,pullback,sell,CSU.TO,2768.0,98.69,0.32,back to average price
+2026-12-31T21:00:00+00:00,US,US-2,intraday,opening,sell,APP,493.04,96.49,0.34,end of day
+2026-12-31T21:00:00+00:00,US,US-4,intraday,pullback,sell,CRWD,269.5,98.03,1.07,end of day
+2026-12-31T21:00:00+00:00,US,US-5,intraday,pullback,sell,ANT,144.74,98.73,1.26,end of day
+2026-12-31T21:00:00+00:00,US,US-6,short,dip,sell,BKNG,145.33,96.02,-3.98,stop loss
+2026-12-31T21:00:00+00:00,US,US-7,short,breakout,sell,HPE,48.69,97.38,-2.62,fell below 10-day average
+2026-12-31T21:00:00+00:00,US,US-8,short,breakout,buy,FCX,56.3,96.08,,breakout signal
+2026-12-31T21:00:00+00:00,US,US-10,short,rebound,sell,TSLA,389.99,101.39,1.39,bounced back
