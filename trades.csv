@@ -324,3 +324,16 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-31T06:00:00+00:00,IN,IN-5,intraday,pullback,buy,SUNPHARMA.NS,2111.2,95.59,,average-price pullback signal
 2026-12-31T06:15:00+00:00,IN,IN-4,intraday,pullback,sell,DIVISLAB.NS,12845.0,100.24,-1.12,stop loss
 2026-12-31T06:30:00+00:00,IN,IN-4,intraday,pullback,buy,DIVISLAB.NS,12829.0,100.24,,average-price pullback signal
+2026-12-31T07:00:00+00:00,AP,AP-1,intraday,opening,sell,002371.SZ,518.7,97.01,0.28,end of day
+2026-12-31T07:30:00+00:00,IN,IN-5,intraday,pullback,sell,SUNPHARMA.NS,2133.1,96.48,0.89,back to average price
+2026-12-31T08:00:00+00:00,IN,IN-5,intraday,pullback,buy,HINDALCO.NS,905.7,96.48,,average-price pullback signal
+2026-12-31T08:00:00+00:00,AP,AP-4,intraday,pullback,sell,2513.HK,340.4,102.38,2.55,end of day
+2026-12-31T08:30:00+00:00,IN,IN-4,intraday,pullback,sell,DIVISLAB.NS,12985.0,101.36,1.12,back to average price
+2026-12-31T09:15:00+00:00,EU,EU-1,intraday,opening,buy,AIR.PA,208.8,99.27,,opening breakout signal
+2026-12-31T09:45:00+00:00,EU,EU-3,intraday,pullback,buy,GLEN.L,517.1,100.48,,average-price pullback signal
+2026-12-31T10:00:00+00:00,IN,IN-2,intraday,opening,sell,BSE.NS,4135.0,101.79,0.5,end of day
+2026-12-31T10:00:00+00:00,IN,IN-3,intraday,opening,sell,TCS.NS,2514.7,97.73,0.19,end of day
+2026-12-31T10:00:00+00:00,IN,IN-5,intraday,pullback,sell,HINDALCO.NS,909.0,96.74,0.25,end of day
+2026-12-31T10:00:00+00:00,IN,IN-1,short,dip,buy,ULTRACEMCO.NS,11590.0,102.69,,dip buyer signal
+2026-12-31T10:00:00+00:00,IN,IN-9,short,rebound,buy,ATHERENERG.NS,2097.7,101.09,,rebound signal
+2026-12-31T10:30:00+00:00,EU,EU-2,intraday,opening,buy,SAN.PA,100.32,99.15,,opening breakout signal
