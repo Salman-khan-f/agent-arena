@@ -308,3 +308,19 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-30T21:00:00+00:00,US,US-8,short,breakout,sell,NFLX,62.28,96.08,-3.92,fell below 10-day average
 2026-12-30T21:00:00+00:00,US,US-9,short,rebound,buy,CVNA,78.02,106.78,,rebound signal
 2026-12-30T21:00:00+00:00,RW,RW-4,intraday,pullback,sell,CLS.TO,325.5,101.13,0.46,end of day
+2026-12-31T02:15:00+00:00,AP,AP-1,intraday,opening,buy,2454.TW,3750.0,96.57,,opening breakout signal
+2026-12-31T02:45:00+00:00,AP,AP-2,intraday,opening,buy,002371.SZ,509.4,96.5,,opening breakout signal
+2026-12-31T02:45:00+00:00,AP,AP-3,intraday,pullback,buy,2513.HK,339.6,98.36,,average-price pullback signal
+2026-12-31T03:15:00+00:00,AP,AP-2,intraday,opening,sell,002371.SZ,505.0,95.57,-0.93,stop loss
+2026-12-31T03:15:00+00:00,AP,AP-3,intraday,pullback,sell,2513.HK,331.6,95.95,-2.41,stop loss
+2026-12-31T03:15:00+00:00,AP,AP-4,intraday,pullback,buy,2513.HK,331.6,99.84,,average-price pullback signal
+2026-12-31T03:30:00+00:00,AP,AP-2,intraday,opening,buy,601899.SS,26.6,95.57,,opening breakout signal
+2026-12-31T05:00:00+00:00,IN,IN-2,intraday,opening,buy,BSE.NS,4110.7,101.29,,opening breakout signal
+2026-12-31T05:15:00+00:00,IN,IN-4,intraday,pullback,buy,DIVISLAB.NS,12975.0,101.35,,average-price pullback signal
+2026-12-31T05:30:00+00:00,IN,IN-3,intraday,opening,buy,TCS.NS,2507.4,97.55,,opening breakout signal
+2026-12-31T05:30:00+00:00,AP,AP-1,intraday,opening,sell,2454.TW,3760.0,96.73,0.16,end of day
+2026-12-31T05:45:00+00:00,AP,AP-1,intraday,opening,buy,002371.SZ,516.67,96.73,,opening breakout signal
+2026-12-31T05:45:00+00:00,AP,AP-2,intraday,opening,sell,601899.SS,27.06,97.13,1.56,profit target
+2026-12-31T06:00:00+00:00,IN,IN-5,intraday,pullback,buy,SUNPHARMA.NS,2111.2,95.59,,average-price pullback signal
+2026-12-31T06:15:00+00:00,IN,IN-4,intraday,pullback,sell,DIVISLAB.NS,12845.0,100.24,-1.12,stop loss
+2026-12-31T06:30:00+00:00,IN,IN-4,intraday,pullback,buy,DIVISLAB.NS,12829.0,100.24,,average-price pullback signal
