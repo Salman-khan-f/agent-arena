@@ -299,3 +299,12 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-30T16:45:00+00:00,RW,RW-3,intraday,pullback,buy,CLS.TO,327.03,99.58,,average-price pullback signal
 2026-12-30T18:00:00+00:00,RW,RW-2,intraday,opening,sell,ITSA4.SA,12.91,98.89,-0.79,stop loss
 2026-12-30T18:15:00+00:00,RW,RW-3,intraday,pullback,sell,CLS.TO,323.36,98.37,-1.22,stop loss
+2026-12-30T18:45:00+00:00,RW,RW-4,intraday,pullback,sell,CSU.TO,2799.99,100.67,0.67,back to average price
+2026-12-30T19:00:00+00:00,RW,RW-4,intraday,pullback,buy,CLS.TO,323.7,100.67,,average-price pullback signal
+2026-12-30T20:00:00+00:00,US,US-5,intraday,pullback,sell,SPCX,149.96,98.7,0.26,back to average price
+2026-12-30T20:00:00+00:00,RW,RW-1,intraday,opening,sell,RDOR3.SA,37.01,98.56,-0.82,end of day
+2026-12-30T21:00:00+00:00,US,US-4,intraday,pullback,sell,SNDK,85.54,98.07,-0.7,end of day
+2026-12-30T21:00:00+00:00,US,US-1,short,dip,buy,LRCX,175.84,103.13,,dip buyer signal
+2026-12-30T21:00:00+00:00,US,US-8,short,breakout,sell,NFLX,62.28,96.08,-3.92,fell below 10-day average
+2026-12-30T21:00:00+00:00,US,US-9,short,rebound,buy,CVNA,78.02,106.78,,rebound signal
+2026-12-30T21:00:00+00:00,RW,RW-4,intraday,pullback,sell,CLS.TO,325.5,101.13,0.46,end of day
