@@ -726,8 +726,8 @@
   "last_date": "2026-12-31",
   "last_bar": "2026-12-31T13:00:00+00:00",
   "waiting": {
-   "day": "2026-12-31",
-   "tries": 3
+   "day": "2027-01-01",
+   "tries": 1
   },
   "money": {
    "intraday": {
@@ -1099,7 +1099,7 @@
   "last_bar": "2026-12-31T06:45:00+00:00",
   "waiting": {
    "day": "2027-01-01",
-   "tries": 1
+   "tries": 2
   },
   "money": {
    "intraday": {
