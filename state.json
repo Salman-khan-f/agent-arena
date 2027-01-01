@@ -727,7 +727,7 @@
   "last_bar": "2026-12-31T13:00:00+00:00",
   "waiting": {
    "day": "2026-12-31",
-   "tries": 1
+   "tries": 2
   },
   "money": {
    "intraday": {
@@ -1095,11 +1095,11 @@
  },
  "AP": {
   "counter": 14,
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "last_bar": "2026-12-31T06:45:00+00:00",
   "waiting": {
    "day": "2026-12-31",
-   "tries": 2
+   "tries": 3
   },
   "money": {
    "intraday": {
@@ -1235,9 +1235,9 @@
     "entry": 805.0,
     "entry_time": "2026-12-30T05:30:00+00:00",
     "cost": 104.17934660265878,
-    "mark": 805.0,
-    "mark_day": "2026-12-30",
-    "days_held": 0,
+    "mark": 801.0,
+    "mark_day": "2026-12-31",
+    "days_held": 1,
     "good_days": 0,
     "closed": 1,
     "wins": 1,
@@ -1253,21 +1253,21 @@
      "stop": 0.033842281361989086,
      "target": 0.018569938495447837
     },
-    "cash": 102.66978209023863,
+    "cash": 0.0,
     "start_cash": 100.0,
     "born": null,
-    "symbol": null,
-    "shares": 0.0,
-    "entry": null,
-    "entry_time": null,
-    "cost": 0.0,
-    "mark": null,
-    "mark_day": null,
+    "symbol": "1303.TW",
+    "shares": 0.5653908936594684,
+    "entry": 181.5,
+    "entry_time": "2026-12-31T05:30:00+00:00",
+    "cost": 102.66978209023863,
+    "mark": 181.5,
+    "mark_day": "2026-12-31",
     "days_held": 0,
     "good_days": 0,
     "closed": 1,
     "wins": 1,
-    "trades_today": 1,
+    "trades_today": 2,
     "trade_day": null,
     "note": "Waiting for a one-day fall of more than 0.9%. Closest: Z.AI Co., Ltd. -12.0%."
    },
@@ -1285,9 +1285,9 @@
     "entry": 19.709999084472656,
     "entry_time": "2026-12-29T08:00:00+00:00",
     "cost": 96.4813943156132,
-    "mark": 19.469999313354492,
-    "mark_day": "2026-12-30",
-    "days_held": 1,
+    "mark": 19.43000030517578,
+    "mark_day": "2026-12-31",
+    "days_held": 2,
     "good_days": 0,
     "closed": 1,
     "wins": 0,
@@ -1318,7 +1318,7 @@
     "wins": 1,
     "trades_today": 1,
     "trade_day": null,
-    "note": "Waiting for a strong stock to become oversold (2-day RSI under 10). Closest: Advantech Co., Ltd. at 34."
+    "note": "Waiting for a strong stock to become oversold (2-day RSI under 10). Closest: Midea Group Co., Ltd. at 11."
    },
    {
     "name": "AP-10",
@@ -1343,7 +1343,7 @@
     "wins": 1,
     "trades_today": 1,
     "trade_day": null,
-    "note": "Waiting for a strong stock to become oversold (2-day RSI under 8). Closest: Advantech Co., Ltd. at 34."
+    "note": "Waiting for a strong stock to become oversold (2-day RSI under 8). Closest: Midea Group Co., Ltd. at 11."
    },
    {
     "name": "AP-11",
@@ -1361,7 +1361,7 @@
     "cost": 100.0,
     "mark": 7293.0,
     "mark_day": "2026-12-30",
-    "days_held": 4,
+    "days_held": 5,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
@@ -1383,9 +1383,9 @@
     "entry": 199.85000610351562,
     "entry_time": "2026-12-24T05:00:00+00:00",
     "cost": 100.0,
-    "mark": 203.50999450683594,
-    "mark_day": "2026-12-30",
-    "days_held": 4,
+    "mark": 202.5800018310547,
+    "mark_day": "2026-12-31",
+    "days_held": 5,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
@@ -1409,7 +1409,7 @@
     "cost": 100.0,
     "mark": 7293.0,
     "mark_day": "2026-12-30",
-    "days_held": 4,
+    "days_held": 5,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
@@ -1433,7 +1433,7 @@
     "cost": 100.0,
     "mark": 32650.0,
     "mark_day": "2026-12-30",
-    "days_held": 4,
+    "days_held": 5,
     "good_days": 0,
     "closed": 0,
     "wins": 0,
@@ -1449,7 +1449,7 @@
   "last_bar": "2026-12-31T20:45:00+00:00",
   "waiting": {
    "day": "2026-12-31",
-   "tries": 1
+   "tries": 2
   },
   "money": {
    "intraday": {

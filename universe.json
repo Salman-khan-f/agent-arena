@@ -1,6102 +1,6634 @@
 {
-"built": "2026-12-24",
+"built": "2027-01-01",
 "stocks": {
 "AAPL": {
 "symbol": "AAPL",
 "name": "Apple Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 15362696153
+"turnover": 14634177233
 },
 "GOOGL": {
 "symbol": "GOOGL",
 "name": "Alphabet Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 10190095492
+"turnover": 9672852094
 },
 "MSFT": {
 "symbol": "MSFT",
 "name": "Microsoft Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 12274957397
+"turnover": 11586613321
 },
 "NVDA": {
 "symbol": "NVDA",
 "name": "NVIDIA Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 32935250594
+"turnover": 31526810071
 },
 "AMZN": {
 "symbol": "AMZN",
 "name": "Amazon.com, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 11962073697
+"turnover": 11508829973
 },
 "SPCX": {
 "symbol": "SPCX",
 "name": "Space Exploration Technologies Corp.",
 "country": "us",
 "currency": "USD",
-"turnover": 16423304419
+"turnover": 16100072857
 },
 "ANT": {
 "symbol": "ANT",
-"name": "Anthropic, PBC",
+"name": "Anthropic, PBC Class A Common Stock",
 "country": "us",
 "currency": "USD",
-"turnover": 36334976652
+"turnover": 30911047546
 },
 "AVGO": {
 "symbol": "AVGO",
 "name": "Broadcom Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 11574519772
+"turnover": 11109014776
 },
 "META": {
 "symbol": "META",
 "name": "Meta Platforms, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 13693352747
+"turnover": 12360681569
 },
 "TSM": {
 "symbol": "TSM",
 "name": "Taiwan Semiconductor Manufacturing Company Limited",
 "country": "us",
 "currency": "USD",
-"turnover": 4971518136
+"turnover": 4804253230
 },
 "TSLA": {
 "symbol": "TSLA",
 "name": "Tesla, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 14229569866
+"turnover": 13569888855
 },
 "BRK-B": {
 "symbol": "BRK-B",
 "name": "Berkshire Hathaway Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 2936268374
+"turnover": 2860408156
 },
 "LLY": {
 "symbol": "LLY",
 "name": "Eli Lilly and Company",
 "country": "us",
 "currency": "USD",
-"turnover": 3831818275
+"turnover": 3682629669
 },
 "WMT": {
 "symbol": "WMT",
 "name": "Walmart Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 2874719891
-},
-"MU": {
-"symbol": "MU",
-"name": "Micron Technology, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 25544334648
-},
-"V": {
-"symbol": "V",
-"name": "Visa Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 2945655466
+"turnover": 2773900040
 },
 "JPM": {
 "symbol": "JPM",
 "name": "JPMorgan Chase & Co.",
 "country": "us",
 "currency": "USD",
-"turnover": 2438482069
+"turnover": 2289973268
+},
+"V": {
+"symbol": "V",
+"name": "Visa Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 2782041934
 },
 "AMD": {
 "symbol": "AMD",
 "name": "Advanced Micro Devices, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 14460814796
+"turnover": 13832698362
+},
+"MU": {
+"symbol": "MU",
+"name": "Micron Technology, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 22852540756
 },
 "XOM": {
 "symbol": "XOM",
 "name": "ExxonMobil Holdings Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 2195096148
+"turnover": 2218184077
 },
 "JNJ": {
 "symbol": "JNJ",
 "name": "Johnson & Johnson",
 "country": "us",
 "currency": "USD",
-"turnover": 2038144377
+"turnover": 1993822160
 },
 "MA": {
 "symbol": "MA",
 "name": "Mastercard Incorporated",
 "country": "us",
 "currency": "USD",
-"turnover": 2129649453
+"turnover": 1991241958
 },
 "CSCO": {
 "symbol": "CSCO",
 "name": "Cisco Systems, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 3082050492
+"turnover": 3127409156
 },
 "ASML": {
 "symbol": "ASML",
 "name": "ASML Holding N.V.",
 "country": "us",
 "currency": "USD",
-"turnover": 2272194617
+"turnover": 2261522100
 },
 "ABBV": {
 "symbol": "ABBV",
 "name": "AbbVie Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1619918619
+"turnover": 1582511412
 },
 "PLTR": {
 "symbol": "PLTR",
 "name": "Palantir Technologies Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 4656252564
+"turnover": 4658841331
 },
 "COST": {
 "symbol": "COST",
 "name": "Costco Wholesale Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 2543078840
+"turnover": 2421518538
 },
 "PANW": {
 "symbol": "PANW",
 "name": "Palo Alto Networks, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 3593784742
+"turnover": 3670105869
 },
 "CVX": {
 "symbol": "CVX",
 "name": "Chevron Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 1689472995
-},
-"PG": {
-"symbol": "PG",
-"name": "The Procter & Gamble Company",
-"country": "us",
-"currency": "USD",
-"turnover": 1692233286
+"turnover": 1703062328
 },
 "KO": {
 "symbol": "KO",
 "name": "The Coca-Cola Company",
 "country": "us",
 "currency": "USD",
-"turnover": 1747389736
+"turnover": 1704525568
 },
-"ORCL": {
-"symbol": "ORCL",
-"name": "Oracle Corporation",
+"PG": {
+"symbol": "PG",
+"name": "The Procter & Gamble Company",
 "country": "us",
 "currency": "USD",
-"turnover": 4357531985
+"turnover": 1621819318
 },
 "GE": {
 "symbol": "GE",
 "name": "GE Aerospace",
 "country": "us",
 "currency": "USD",
-"turnover": 1703572237
+"turnover": 1584202448
+},
+"ORCL": {
+"symbol": "ORCL",
+"name": "Oracle Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 3930975787
 },
 "MRK": {
 "symbol": "MRK",
 "name": "Merck & Co., Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1450301523
-},
-"HD": {
-"symbol": "HD",
-"name": "The Home Depot, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 1643154578
+"turnover": 1403199791
 },
 "BAC": {
 "symbol": "BAC",
 "name": "Bank of America Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 1952053141
+"turnover": 1870782519
+},
+"HD": {
+"symbol": "HD",
+"name": "The Home Depot, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 1507940627
 },
 "UNH": {
 "symbol": "UNH",
 "name": "UnitedHealth Group Incorporated",
 "country": "us",
 "currency": "USD",
-"turnover": 2254727840
+"turnover": 2230228376
 },
 "INTC": {
 "symbol": "INTC",
 "name": "Intel Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 6674300603
+"turnover": 6345071109
 },
 "ANET": {
 "symbol": "ANET",
 "name": "Arista Networks, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1756938372
+"turnover": 1711055467
 },
 "PM": {
 "symbol": "PM",
 "name": "Philip Morris International Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 999906232
+"turnover": 978851318
 },
 "RTX": {
 "symbol": "RTX",
 "name": "RTX Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 994641653
-},
-"AZN": {
-"symbol": "AZN",
-"name": "AstraZeneca PLC",
-"country": "us",
-"currency": "USD",
-"turnover": 455831687
-},
-"SHEL": {
-"symbol": "SHEL",
-"name": "Shell plc",
-"country": "us",
-"currency": "USD",
-"turnover": 525525963
-},
-"TMO": {
-"symbol": "TMO",
-"name": "Thermo Fisher Scientific Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 1505900128
-},
-"CAT": {
-"symbol": "CAT",
-"name": "Caterpillar Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 1964005569
-},
-"NFLX": {
-"symbol": "NFLX",
-"name": "Netflix, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 2719587686
-},
-"IBM": {
-"symbol": "IBM",
-"name": "International Business Machines Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 1632736372
-},
-"TXN": {
-"symbol": "TXN",
-"name": "Texas Instruments Incorporated",
-"country": "us",
-"currency": "USD",
-"turnover": 2289720311
+"turnover": 965180422
 },
 "CRWD": {
 "symbol": "CRWD",
 "name": "CrowdStrike Holdings, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 2720167272
+"turnover": 2794015953
+},
+"SHEL": {
+"symbol": "SHEL",
+"name": "Shell plc",
+"country": "us",
+"currency": "USD",
+"turnover": 498370067
+},
+"AZN": {
+"symbol": "AZN",
+"name": "AstraZeneca PLC",
+"country": "us",
+"currency": "USD",
+"turnover": 434753871
+},
+"TMO": {
+"symbol": "TMO",
+"name": "Thermo Fisher Scientific Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 1438162722
+},
+"IBM": {
+"symbol": "IBM",
+"name": "International Business Machines Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 1563919597
+},
+"CAT": {
+"symbol": "CAT",
+"name": "Caterpillar Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 1868554404
+},
+"TXN": {
+"symbol": "TXN",
+"name": "Texas Instruments Incorporated",
+"country": "us",
+"currency": "USD",
+"turnover": 2185933932
+},
+"NFLX": {
+"symbol": "NFLX",
+"name": "Netflix, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 2553864951
 },
 "MS": {
 "symbol": "MS",
 "name": "Morgan Stanley",
 "country": "us",
 "currency": "USD",
-"turnover": 1096752319
+"turnover": 1042536300
 },
 "AMGN": {
 "symbol": "AMGN",
 "name": "Amgen Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1343706591
+"turnover": 1277543739
 },
 "WFC": {
 "symbol": "WFC",
 "name": "Wells Fargo & Company",
 "country": "us",
 "currency": "USD",
-"turnover": 1122901845
+"turnover": 1068513147
 },
 "GS": {
 "symbol": "GS",
 "name": "The Goldman Sachs Group, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1885283545
-},
-"AMAT": {
-"symbol": "AMAT",
-"name": "Applied Materials, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 2311122567
+"turnover": 1787382706
 },
 "LIN": {
 "symbol": "LIN",
 "name": "Linde plc",
 "country": "us",
 "currency": "USD",
-"turnover": 1097201968
+"turnover": 1040031817
 },
 "DIS": {
 "symbol": "DIS",
 "name": "The Walt Disney Company",
 "country": "us",
 "currency": "USD",
-"turnover": 1433715228
+"turnover": 1367852329
 },
-"SHOP": {
-"symbol": "SHOP",
-"name": "Shopify Inc.",
+"AMAT": {
+"symbol": "AMAT",
+"name": "Applied Materials, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 2003232363
+"turnover": 2195043462
 },
 "DELL": {
 "symbol": "DELL",
 "name": "Dell Technologies Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 2976243014
+"turnover": 2812042313
+},
+"SHOP": {
+"symbol": "SHOP",
+"name": "Shopify Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 1898799616
 },
 "LRCX": {
 "symbol": "LRCX",
 "name": "Lam Research Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 2181208944
-},
-"GEV": {
-"symbol": "GEV",
-"name": "GE Vernova Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 2810878860
+"turnover": 2092399336
 },
 "VZ": {
 "symbol": "VZ",
 "name": "Verizon Communications Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1252553907
+"turnover": 1228512754
+},
+"GEV": {
+"symbol": "GEV",
+"name": "GE Vernova Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 2745510649
 },
 "BABA": {
 "symbol": "BABA",
 "name": "Alibaba Group Holding Limited",
 "country": "us",
 "currency": "USD",
-"turnover": 850187742
-},
-"AXP": {
-"symbol": "AXP",
-"name": "American Express Company",
-"country": "us",
-"currency": "USD",
-"turnover": 930005583
+"turnover": 832172682
 },
 "MCD": {
 "symbol": "MCD",
 "name": "McDonald's Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 1493978903
+"turnover": 1431235701
 },
 "GILD": {
 "symbol": "GILD",
 "name": "Gilead Sciences, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1114227624
+"turnover": 1101448151
 },
-"ARM": {
-"symbol": "ARM",
-"name": "Arm Holdings plc",
+"AXP": {
+"symbol": "AXP",
+"name": "American Express Company",
 "country": "us",
 "currency": "USD",
-"turnover": 1057696567
-},
-"WELL": {
-"symbol": "WELL",
-"name": "Welltower Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 799718594
-},
-"APH": {
-"symbol": "APH",
-"name": "Amphenol Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 1134537328
-},
-"PEP": {
-"symbol": "PEP",
-"name": "PepsiCo, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 1385319829
+"turnover": 871943619
 },
 "ABT": {
 "symbol": "ABT",
 "name": "Abbott Laboratories",
 "country": "us",
 "currency": "USD",
-"turnover": 915672463
+"turnover": 914910156
+},
+"PEP": {
+"symbol": "PEP",
+"name": "PepsiCo, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 1326913704
+},
+"WELL": {
+"symbol": "WELL",
+"name": "Welltower Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 764833489
+},
+"APH": {
+"symbol": "APH",
+"name": "Amphenol Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 1067145436
+},
+"ARM": {
+"symbol": "ARM",
+"name": "Arm Holdings plc",
+"country": "us",
+"currency": "USD",
+"turnover": 939537360
 },
 "C": {
 "symbol": "C",
 "name": "Citigroup Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1181978560
+"turnover": 1131971921
 },
 "TMUS": {
 "symbol": "TMUS",
 "name": "T-Mobile US, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 998950640
+"turnover": 953236519
 },
 "KLAC": {
 "symbol": "KLAC",
 "name": "KLA Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 1702241818
-},
-"BLK": {
-"symbol": "BLK",
-"name": "BlackRock, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 790743055
-},
-"QCOM": {
-"symbol": "QCOM",
-"name": "QUALCOMM Incorporated",
-"country": "us",
-"currency": "USD",
-"turnover": 2020575926
-},
-"NEE": {
-"symbol": "NEE",
-"name": "NextEra Energy, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 1006199964
+"turnover": 1627460654
 },
 "NVO": {
 "symbol": "NVO",
 "name": "Novo Nordisk A/S",
 "country": "us",
 "currency": "USD",
-"turnover": 463198254
+"turnover": 448098982
 },
-"ADI": {
-"symbol": "ADI",
-"name": "Analog Devices, Inc.",
+"NEE": {
+"symbol": "NEE",
+"name": "NextEra Energy, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1681126769
-},
-"DE": {
-"symbol": "DE",
-"name": "Deere & Company",
-"country": "us",
-"currency": "USD",
-"turnover": 766988938
+"turnover": 937573425
 },
 "UNP": {
 "symbol": "UNP",
 "name": "Union Pacific Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 814113432
+"turnover": 793927201
+},
+"BLK": {
+"symbol": "BLK",
+"name": "BlackRock, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 755126443
+},
+"QCOM": {
+"symbol": "QCOM",
+"name": "QUALCOMM Incorporated",
+"country": "us",
+"currency": "USD",
+"turnover": 1851977141
+},
+"ADI": {
+"symbol": "ADI",
+"name": "Analog Devices, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 1621194258
 },
 "DHR": {
 "symbol": "DHR",
 "name": "Danaher Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 909005898
+"turnover": 852499975
 },
-"APP": {
-"symbol": "APP",
-"name": "AppLovin Corporation",
+"DE": {
+"symbol": "DE",
+"name": "Deere & Company",
 "country": "us",
 "currency": "USD",
-"turnover": 2705213847
-},
-"SCHW": {
-"symbol": "SCHW",
-"name": "The Charles Schwab Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 915045743
-},
-"SAN": {
-"symbol": "SAN",
-"name": "Banco Santander, S.A.",
-"country": "us",
-"currency": "USD",
-"turnover": 89559517
-},
-"T": {
-"symbol": "T",
-"name": "AT&T Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 1168100142
+"turnover": 708455703
 },
 "COP": {
 "symbol": "COP",
 "name": "ConocoPhillips",
 "country": "us",
 "currency": "USD",
-"turnover": 924962008
+"turnover": 921158675
 },
-"TJX": {
-"symbol": "TJX",
-"name": "The TJX Companies, Inc.",
+"T": {
+"symbol": "T",
+"name": "AT&T Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1038358958
+"turnover": 1141150742
 },
-"PFE": {
-"symbol": "PFE",
-"name": "Pfizer Inc.",
+"APP": {
+"symbol": "APP",
+"name": "AppLovin Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 943815570
+"turnover": 2578417526
 },
-"ISRG": {
-"symbol": "ISRG",
-"name": "Intuitive Surgical, Inc.",
+"SAN": {
+"symbol": "SAN",
+"name": "Banco Santander, S.A.",
 "country": "us",
 "currency": "USD",
-"turnover": 1032793233
+"turnover": 85792851
 },
-"BUD": {
-"symbol": "BUD",
-"name": "Anheuser-Busch InBev SA/NV",
+"SCHW": {
+"symbol": "SCHW",
+"name": "The Charles Schwab Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 165086459
+"turnover": 856901302
 },
 "FTNT": {
 "symbol": "FTNT",
 "name": "Fortinet, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1122388010
+"turnover": 1199251934
 },
-"MRVL": {
-"symbol": "MRVL",
-"name": "Marvell Technology, Inc.",
+"TJX": {
+"symbol": "TJX",
+"name": "The TJX Companies, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 4287590113
+"turnover": 982472631
 },
-"LMT": {
-"symbol": "LMT",
-"name": "Lockheed Martin Corporation",
+"PFE": {
+"symbol": "PFE",
+"name": "Pfizer Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 810199556
+"turnover": 915831085
 },
-"BX": {
-"symbol": "BX",
-"name": "Blackstone Inc.",
+"ISRG": {
+"symbol": "ISRG",
+"name": "Intuitive Surgical, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 601585843
+"turnover": 988600157
 },
 "NET": {
 "symbol": "NET",
 "name": "Cloudflare, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1762785131
+"turnover": 1811725395
 },
-"IBKR": {
-"symbol": "IBKR",
-"name": "Interactive Brokers Group, Inc.",
+"LMT": {
+"symbol": "LMT",
+"name": "Lockheed Martin Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 389197878
+"turnover": 789894050
+},
+"BUD": {
+"symbol": "BUD",
+"name": "Anheuser-Busch InBev SA/NV",
+"country": "us",
+"currency": "USD",
+"turnover": 154900264
+},
+"MRVL": {
+"symbol": "MRVL",
+"name": "Marvell Technology, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 4115376555
 },
 "CB": {
 "symbol": "CB",
 "name": "Chubb Limited",
 "country": "us",
 "currency": "USD",
-"turnover": 619945833
-},
-"STX": {
-"symbol": "STX",
-"name": "Seagate Technology Holdings plc",
-"country": "us",
-"currency": "USD",
-"turnover": 2981627489
-},
-"SPGI": {
-"symbol": "SPGI",
-"name": "S&P Global Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 816225631
-},
-"WDC": {
-"symbol": "WDC",
-"name": "Western Digital Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 2934952573
-},
-"IBN": {
-"symbol": "IBN",
-"name": "ICICI Bank Limited",
-"country": "us",
-"currency": "USD",
-"turnover": 248203160
-},
-"VRTX": {
-"symbol": "VRTX",
-"name": "Vertex Pharmaceuticals Incorporated",
-"country": "us",
-"currency": "USD",
-"turnover": 740078340
+"turnover": 600888659
 },
 "ACN": {
 "symbol": "ACN",
 "name": "Accenture plc",
 "country": "us",
 "currency": "USD",
-"turnover": 1464529696
+"turnover": 1446254861
+},
+"STX": {
+"symbol": "STX",
+"name": "Seagate Technology Holdings plc",
+"country": "us",
+"currency": "USD",
+"turnover": 2956335654
+},
+"BX": {
+"symbol": "BX",
+"name": "Blackstone Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 556644694
+},
+"SPGI": {
+"symbol": "SPGI",
+"name": "S&P Global Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 759235083
 },
 "PGR": {
 "symbol": "PGR",
 "name": "The Progressive Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 615595965
+"turnover": 597977486
 },
-"ETN": {
-"symbol": "ETN",
-"name": "Eaton Corporation plc",
+"IBN": {
+"symbol": "IBN",
+"name": "ICICI Bank Limited",
 "country": "us",
 "currency": "USD",
-"turnover": 951023849
+"turnover": 244054676
 },
-"PLD": {
-"symbol": "PLD",
-"name": "Prologis, Inc.",
+"IBKR": {
+"symbol": "IBKR",
+"name": "Interactive Brokers Group, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 538280948
+"turnover": 358645826
 },
-"MO": {
-"symbol": "MO",
-"name": "Altria Group, Inc.",
+"VRTX": {
+"symbol": "VRTX",
+"name": "Vertex Pharmaceuticals Incorporated",
 "country": "us",
 "currency": "USD",
-"turnover": 620413986
+"turnover": 713930018
 },
-"BA": {
-"symbol": "BA",
-"name": "The Boeing Company",
+"WDC": {
+"symbol": "WDC",
+"name": "Western Digital Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 1433587986
-},
-"PDD": {
-"symbol": "PDD",
-"name": "PDD Holdings Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 625089314
+"turnover": 2757243694
 },
 "SPOT": {
 "symbol": "SPOT",
 "name": "Spotify Technology S.A.",
 "country": "us",
 "currency": "USD",
-"turnover": 935412467
+"turnover": 915780551
+},
+"MO": {
+"symbol": "MO",
+"name": "Altria Group, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 604778492
 },
 "RIO": {
 "symbol": "RIO",
 "name": "Rio Tinto Group",
 "country": "us",
 "currency": "USD",
-"turnover": 210902125
-},
-"BTI": {
-"symbol": "BTI",
-"name": "British American Tobacco p.l.c.",
-"country": "us",
-"currency": "USD",
-"turnover": 260613967
+"turnover": 207172451
 },
 "MCK": {
 "symbol": "MCK",
 "name": "McKesson Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 775269784
+"turnover": 759562862
 },
-"UBER": {
-"symbol": "UBER",
-"name": "Uber Technologies, Inc.",
+"ETN": {
+"symbol": "ETN",
+"name": "Eaton Corporation plc",
 "country": "us",
 "currency": "USD",
-"turnover": 1181250132
+"turnover": 905936817
+},
+"BA": {
+"symbol": "BA",
+"name": "The Boeing Company",
+"country": "us",
+"currency": "USD",
+"turnover": 1340677545
 },
 "ADP": {
 "symbol": "ADP",
 "name": "Automatic Data Processing, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 694888826
-},
-"CRM": {
-"symbol": "CRM",
-"name": "Salesforce, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 1331805873
-},
-"LOW": {
-"symbol": "LOW",
-"name": "Lowe's Companies, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 717929985
+"turnover": 675929857
 },
 "SCCO": {
 "symbol": "SCCO",
 "name": "Southern Copper Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 198927541
+"turnover": 201878277
+},
+"PLD": {
+"symbol": "PLD",
+"name": "Prologis, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 499193851
+},
+"BTI": {
+"symbol": "BTI",
+"name": "British American Tobacco p.l.c.",
+"country": "us",
+"currency": "USD",
+"turnover": 245919727
+},
+"PDD": {
+"symbol": "PDD",
+"name": "PDD Holdings Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 595102434
+},
+"CRM": {
+"symbol": "CRM",
+"name": "Salesforce, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 1248531875
 },
 "SBUX": {
 "symbol": "SBUX",
 "name": "Starbucks Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 909142748
+"turnover": 879352652
+},
+"LOW": {
+"symbol": "LOW",
+"name": "Lowe's Companies, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 669759552
+},
+"UBER": {
+"symbol": "UBER",
+"name": "Uber Technologies, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 1124914111
 },
 "PH": {
 "symbol": "PH",
 "name": "Parker-Hannifin Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 617436345
-},
-"MDT": {
-"symbol": "MDT",
-"name": "Medtronic plc",
-"country": "us",
-"currency": "USD",
-"turnover": 1601171288
-},
-"BMY": {
-"symbol": "BMY",
-"name": "Bristol-Myers Squibb Company",
-"country": "us",
-"currency": "USD",
-"turnover": 741390927
+"turnover": 583511017
 },
 "CME": {
 "symbol": "CME",
 "name": "CME Group Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 646209458
-},
-"SYK": {
-"symbol": "SYK",
-"name": "Stryker Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 848942774
-},
-"BKNG": {
-"symbol": "BKNG",
-"name": "Booking Holdings Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 1087483302
-},
-"NEM": {
-"symbol": "NEM",
-"name": "Newmont Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 721323214
+"turnover": 631395429
 },
 "BP": {
 "symbol": "BP",
 "name": "BP p.l.c.",
 "country": "us",
 "currency": "USD",
-"turnover": 339920045
+"turnover": 340125157
 },
-"ABNB": {
-"symbol": "ABNB",
-"name": "Airbnb, Inc.",
+"MDT": {
+"symbol": "MDT",
+"name": "Medtronic plc",
 "country": "us",
 "currency": "USD",
-"turnover": 828548344
+"turnover": 1475515439
 },
-"SO": {
-"symbol": "SO",
-"name": "The Southern Company",
+"BMY": {
+"symbol": "BMY",
+"name": "Bristol-Myers Squibb Company",
 "country": "us",
 "currency": "USD",
-"turnover": 662571015
-},
-"REGN": {
-"symbol": "REGN",
-"name": "Regeneron Pharmaceuticals, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 905903448
-},
-"HCA": {
-"symbol": "HCA",
-"name": "HCA Healthcare, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 672768641
+"turnover": 702228432
 },
 "SNOW": {
 "symbol": "SNOW",
 "name": "Snowflake Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1568970605
+"turnover": 1597483989
 },
-"EQIX": {
-"symbol": "EQIX",
-"name": "Equinix, Inc.",
+"SYK": {
+"symbol": "SYK",
+"name": "Stryker Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 686683670
+"turnover": 802359871
 },
-"PBR": {
-"symbol": "PBR",
-"name": "Petróleo Brasileiro S.A. - Petrobras",
+"NEM": {
+"symbol": "NEM",
+"name": "Newmont Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 393010987
+"turnover": 688855433
 },
-"MAR": {
-"symbol": "MAR",
-"name": "Marriott International, Inc.",
+"BKNG": {
+"symbol": "BKNG",
+"name": "Booking Holdings Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 630936493
+"turnover": 989161178
 },
-"COF": {
-"symbol": "COF",
-"name": "Capital One Financial Corporation",
+"SO": {
+"symbol": "SO",
+"name": "The Southern Company",
 "country": "us",
 "currency": "USD",
-"turnover": 773014371
+"turnover": 626605917
 },
-"GD": {
-"symbol": "GD",
-"name": "General Dynamics Corporation",
+"ABNB": {
+"symbol": "ABNB",
+"name": "Airbnb, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 466550227
+"turnover": 765633378
 },
-"CVS": {
-"symbol": "CVS",
-"name": "CVS Health Corporation",
+"HCA": {
+"symbol": "HCA",
+"name": "HCA Healthcare, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 883465215
+"turnover": 647139159
+},
+"REGN": {
+"symbol": "REGN",
+"name": "Regeneron Pharmaceuticals, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 860916185
 },
 "VLO": {
 "symbol": "VLO",
 "name": "Valero Energy Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 1031826938
+"turnover": 1036906368
 },
-"MRSH": {
-"symbol": "MRSH",
-"name": "Marsh & McLennan Companies, Inc.",
+"EQIX": {
+"symbol": "EQIX",
+"name": "Equinix, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 519721736
-},
-"ICE": {
-"symbol": "ICE",
-"name": "Intercontinental Exchange, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 593302083
-},
-"MRNA": {
-"symbol": "MRNA",
-"name": "Moderna, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 3413439979
-},
-"PWR": {
-"symbol": "PWR",
-"name": "Quanta Services, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 958824709
-},
-"DUK": {
-"symbol": "DUK",
-"name": "Duke Energy Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 579860572
+"turnover": 652147937
 },
 "MPC": {
 "symbol": "MPC",
 "name": "Marathon Petroleum Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 901892908
+"turnover": 908265366
 },
-"GSK": {
-"symbol": "GSK",
-"name": "GSK plc",
+"MRNA": {
+"symbol": "MRNA",
+"name": "Moderna, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 213477605
+"turnover": 3336715066
 },
-"SNDK": {
-"symbol": "SNDK",
-"name": "Sandisk Corporation",
+"MAR": {
+"symbol": "MAR",
+"name": "Marriott International, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 8290172036
+"turnover": 608097017
 },
-"HWM": {
-"symbol": "HWM",
-"name": "Howmet Aerospace Inc.",
+"GD": {
+"symbol": "GD",
+"name": "General Dynamics Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 823117000
+"turnover": 447252206
+},
+"CVS": {
+"symbol": "CVS",
+"name": "CVS Health Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 852368996
 },
 "PSX": {
 "symbol": "PSX",
 "name": "Phillips 66",
 "country": "us",
 "currency": "USD",
-"turnover": 796899063
+"turnover": 793951084
 },
-"CEG": {
-"symbol": "CEG",
-"name": "Constellation Energy Corporation",
+"MRSH": {
+"symbol": "MRSH",
+"name": "Marsh & McLennan Companies, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1138847191
+"turnover": 484980209
+},
+"ICE": {
+"symbol": "ICE",
+"name": "Intercontinental Exchange, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 575224233
+},
+"COF": {
+"symbol": "COF",
+"name": "Capital One Financial Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 737044414
+},
+"PWR": {
+"symbol": "PWR",
+"name": "Quanta Services, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 932530402
+},
+"DUK": {
+"symbol": "DUK",
+"name": "Duke Energy Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 555029525
+},
+"GSK": {
+"symbol": "GSK",
+"name": "GSK plc",
+"country": "us",
+"currency": "USD",
+"turnover": 202890012
 },
 "UPS": {
 "symbol": "UPS",
 "name": "United Parcel Service, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 596790944
+"turnover": 576815630
 },
 "CMCSA": {
 "symbol": "CMCSA",
 "name": "Comcast Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 842334947
+"turnover": 813285759
 },
 "MMM": {
 "symbol": "MMM",
 "name": "3M Company",
 "country": "us",
 "currency": "USD",
-"turnover": 635304949
+"turnover": 611266040
 },
 "WM": {
 "symbol": "WM",
 "name": "Waste Management, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 525954450
+"turnover": 508690315
 },
-"BNY": {
-"symbol": "BNY",
-"name": "The Bank of New York Mellon Corporation",
+"SNDK": {
+"symbol": "SNDK",
+"name": "Sandisk Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 479727191
+"turnover": 8016129814
 },
-"BN": {
-"symbol": "BN",
-"name": "Brookfield Corporation Ltd.",
+"HWM": {
+"symbol": "HWM",
+"name": "Howmet Aerospace Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 202818045
+"turnover": 772004603
 },
-"AMT": {
-"symbol": "AMT",
-"name": "American Tower Corporation",
+"CEG": {
+"symbol": "CEG",
+"name": "Constellation Energy Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 619657784
-},
-"MSI": {
-"symbol": "MSI",
-"name": "Motorola Solutions, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 605098324
-},
-"WMB": {
-"symbol": "WMB",
-"name": "The Williams Companies, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 630669392
-},
-"GLW": {
-"symbol": "GLW",
-"name": "Corning Incorporated",
-"country": "us",
-"currency": "USD",
-"turnover": 938494779
-},
-"CSX": {
-"symbol": "CSX",
-"name": "CSX Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 545119953
+"turnover": 1075228298
 },
 "EQNR": {
 "symbol": "EQNR",
 "name": "Equinor ASA",
 "country": "us",
 "currency": "USD",
-"turnover": 163187504
+"turnover": 162074239
+},
+"MSI": {
+"symbol": "MSI",
+"name": "Motorola Solutions, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 591841860
+},
+"BNY": {
+"symbol": "BNY",
+"name": "The Bank of New York Mellon Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 444496027
+},
+"BN": {
+"symbol": "BN",
+"name": "Brookfield Corporation Ltd.",
+"country": "us",
+"currency": "USD",
+"turnover": 186743126
+},
+"WMB": {
+"symbol": "WMB",
+"name": "The Williams Companies, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 599513394
+},
+"AMT": {
+"symbol": "AMT",
+"name": "American Tower Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 579329188
+},
+"CSX": {
+"symbol": "CSX",
+"name": "CSX Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 527254708
 },
 "CTAS": {
 "symbol": "CTAS",
 "name": "Cintas Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 468209203
+"turnover": 447945487
+},
+"GLW": {
+"symbol": "GLW",
+"name": "Corning Incorporated",
+"country": "us",
+"currency": "USD",
+"turnover": 876505221
 },
 "EMR": {
 "symbol": "EMR",
 "name": "Emerson Electric Co.",
 "country": "us",
 "currency": "USD",
-"turnover": 491520592
-},
-"CVNA": {
-"symbol": "CVNA",
-"name": "Carvana Co.",
-"country": "us",
-"currency": "USD",
-"turnover": 737626821
+"turnover": 459406702
 },
 "MNST": {
 "symbol": "MNST",
 "name": "Monster Beverage Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 476793217
+"turnover": 451469821
 },
-"TT": {
-"symbol": "TT",
-"name": "Trane Technologies plc",
+"CVNA": {
+"symbol": "CVNA",
+"name": "Carvana Co.",
 "country": "us",
 "currency": "USD",
-"turnover": 595591381
-},
-"AEM": {
-"symbol": "AEM",
-"name": "Agnico Eagle Mines Limited",
-"country": "us",
-"currency": "USD",
-"turnover": 353297347
-},
-"KKR": {
-"symbol": "KKR",
-"name": "KKR & Co. Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 501029790
-},
-"ECL": {
-"symbol": "ECL",
-"name": "Ecolab Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 438690177
-},
-"JCI": {
-"symbol": "JCI",
-"name": "Johnson Controls International plc",
-"country": "us",
-"currency": "USD",
-"turnover": 622926528
-},
-"SPG": {
-"symbol": "SPG",
-"name": "Simon Property Group, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 306558869
-},
-"SHW": {
-"symbol": "SHW",
-"name": "The Sherwin-Williams Company",
-"country": "us",
-"currency": "USD",
-"turnover": 635100339
-},
-"MCO": {
-"symbol": "MCO",
-"name": "Moody's Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 426037728
-},
-"ELV": {
-"symbol": "ELV",
-"name": "Elevance Health, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 585152535
-},
-"BAM": {
-"symbol": "BAM",
-"name": "Brookfield Asset Management Ltd.",
-"country": "us",
-"currency": "USD",
-"turnover": 163820639
-},
-"USB": {
-"symbol": "USB",
-"name": "U.S. Bancorp",
-"country": "us",
-"currency": "USD",
-"turnover": 415702396
+"turnover": 687919168
 },
 "NOW": {
 "symbol": "NOW",
 "name": "ServiceNow, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1381545783
+"turnover": 1412353444
 },
-"RCL": {
-"symbol": "RCL",
-"name": "Royal Caribbean Cruises Ltd.",
+"ELV": {
+"symbol": "ELV",
+"name": "Elevance Health, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 667534188
+"turnover": 580101115
+},
+"ECL": {
+"symbol": "ECL",
+"name": "Ecolab Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 415843201
+},
+"AEM": {
+"symbol": "AEM",
+"name": "Agnico Eagle Mines Limited",
+"country": "us",
+"currency": "USD",
+"turnover": 336483666
+},
+"JCI": {
+"symbol": "JCI",
+"name": "Johnson Controls International plc",
+"country": "us",
+"currency": "USD",
+"turnover": 598964334
 },
 "NOC": {
 "symbol": "NOC",
 "name": "Northrop Grumman Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 539196949
+"turnover": 526831810
+},
+"TT": {
+"symbol": "TT",
+"name": "Trane Technologies plc",
+"country": "us",
+"currency": "USD",
+"turnover": 553211034
+},
+"SPG": {
+"symbol": "SPG",
+"name": "Simon Property Group, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 292990152
+},
+"KKR": {
+"symbol": "KKR",
+"name": "KKR & Co. Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 465843420
+},
+"MCO": {
+"symbol": "MCO",
+"name": "Moody's Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 409241073
 },
 "EPD": {
 "symbol": "EPD",
 "name": "Enterprise Products Partners L.P.",
 "country": "us",
 "currency": "USD",
-"turnover": 140087030
+"turnover": 131749560
 },
-"ADBE": {
-"symbol": "ADBE",
-"name": "Adobe Inc.",
+"BAM": {
+"symbol": "BAM",
+"name": "Brookfield Asset Management Ltd.",
 "country": "us",
 "currency": "USD",
-"turnover": 975604439
-},
-"CP": {
-"symbol": "CP",
-"name": "Canadian Pacific Kansas City Limited",
-"country": "us",
-"currency": "USD",
-"turnover": 198684714
-},
-"SNPS": {
-"symbol": "SNPS",
-"name": "Synopsys, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 954792760
-},
-"MDLZ": {
-"symbol": "MDLZ",
-"name": "Mondelez International, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 550414778
-},
-"PNC": {
-"symbol": "PNC",
-"name": "The PNC Financial Services Group, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 409998031
-},
-"ITW": {
-"symbol": "ITW",
-"name": "Illinois Tool Works Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 368372809
-},
-"HLT": {
-"symbol": "HLT",
-"name": "Hilton Worldwide Holdings Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 755166658
-},
-"TRV": {
-"symbol": "TRV",
-"name": "The Travelers Companies, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 573903186
-},
-"MELI": {
-"symbol": "MELI",
-"name": "MercadoLibre, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 916570491
-},
-"GM": {
-"symbol": "GM",
-"name": "General Motors Company",
-"country": "us",
-"currency": "USD",
-"turnover": 796291088
-},
-"DASH": {
-"symbol": "DASH",
-"name": "DoorDash, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 841364980
-},
-"CDNS": {
-"symbol": "CDNS",
-"name": "Cadence Design Systems, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 654111431
-},
-"EOG": {
-"symbol": "EOG",
-"name": "EOG Resources, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 506086262
-},
-"CL": {
-"symbol": "CL",
-"name": "Colgate-Palmolive Company",
-"country": "us",
-"currency": "USD",
-"turnover": 511957793
-},
-"AMX": {
-"symbol": "AMX",
-"name": "América Móvil, S.A.B. de C.V.",
-"country": "us",
-"currency": "USD",
-"turnover": 60738111
-},
-"KMI": {
-"symbol": "KMI",
-"name": "Kinder Morgan, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 458745796
-},
-"RSG": {
-"symbol": "RSG",
-"name": "Republic Services, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 343076338
-},
-"INTU": {
-"symbol": "INTU",
-"name": "Intuit Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 1019416451
-},
-"E": {
-"symbol": "E",
-"name": "Eni S.p.A.",
-"country": "us",
-"currency": "USD",
-"turnover": 19284304
-},
-"NSC": {
-"symbol": "NSC",
-"name": "Norfolk Southern Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 327601188
-},
-"HON": {
-"symbol": "HON",
-"name": "Honeywell International Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 618605136
-},
-"AJG": {
-"symbol": "AJG",
-"name": "Arthur J. Gallagher & Co.",
-"country": "us",
-"currency": "USD",
-"turnover": 453569037
+"turnover": 148741322
 },
 "FCX": {
 "symbol": "FCX",
 "name": "Freeport-McMoRan Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 695648911
+"turnover": 748958675
 },
-"FDX": {
-"symbol": "FDX",
-"name": "FedEx Corporation",
+"USB": {
+"symbol": "USB",
+"name": "U.S. Bancorp",
 "country": "us",
 "currency": "USD",
-"turnover": 426045811
+"turnover": 394228025
 },
-"RACE": {
-"symbol": "RACE",
-"name": "Ferrari N.V.",
+"SHW": {
+"symbol": "SHW",
+"name": "The Sherwin-Williams Company",
 "country": "us",
 "currency": "USD",
-"turnover": 186087797
+"turnover": 589276936
 },
-"ARGX": {
-"symbol": "ARGX",
-"name": "argenx SE",
+"CP": {
+"symbol": "CP",
+"name": "Canadian Pacific Kansas City Limited",
 "country": "us",
 "currency": "USD",
-"turnover": 474305687
+"turnover": 186975518
 },
-"ORLY": {
-"symbol": "ORLY",
-"name": "O'Reilly Automotive, Inc.",
+"MDLZ": {
+"symbol": "MDLZ",
+"name": "Mondelez International, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 555016859
+"turnover": 528167315
 },
-"TGT": {
-"symbol": "TGT",
-"name": "Target Corporation",
+"RCL": {
+"symbol": "RCL",
+"name": "Royal Caribbean Cruises Ltd.",
 "country": "us",
 "currency": "USD",
-"turnover": 664774028
+"turnover": 595466573
 },
-"VRT": {
-"symbol": "VRT",
-"name": "Vertiv Holdings Co",
+"PNC": {
+"symbol": "PNC",
+"name": "The PNC Financial Services Group, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 1220939958
+"turnover": 395632030
+},
+"ADBE": {
+"symbol": "ADBE",
+"name": "Adobe Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 925317548
+},
+"TRV": {
+"symbol": "TRV",
+"name": "The Travelers Companies, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 561612902
+},
+"HLT": {
+"symbol": "HLT",
+"name": "Hilton Worldwide Holdings Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 728517415
+},
+"ITW": {
+"symbol": "ITW",
+"name": "Illinois Tool Works Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 339161127
+},
+"EOG": {
+"symbol": "EOG",
+"name": "EOG Resources, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 500380246
+},
+"SNPS": {
+"symbol": "SNPS",
+"name": "Synopsys, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 877836299
+},
+"GM": {
+"symbol": "GM",
+"name": "General Motors Company",
+"country": "us",
+"currency": "USD",
+"turnover": 759224791
+},
+"RSG": {
+"symbol": "RSG",
+"name": "Republic Services, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 345751136
+},
+"E": {
+"symbol": "E",
+"name": "Eni S.p.A.",
+"country": "us",
+"currency": "USD",
+"turnover": 19217742
+},
+"DASH": {
+"symbol": "DASH",
+"name": "DoorDash, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 787015753
+},
+"AMX": {
+"symbol": "AMX",
+"name": "América Móvil, S.A.B. de C.V.",
+"country": "us",
+"currency": "USD",
+"turnover": 57648122
+},
+"MELI": {
+"symbol": "MELI",
+"name": "MercadoLibre, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 854393757
+},
+"CL": {
+"symbol": "CL",
+"name": "Colgate-Palmolive Company",
+"country": "us",
+"currency": "USD",
+"turnover": 488114306
+},
+"KMI": {
+"symbol": "KMI",
+"name": "Kinder Morgan, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 440487370
+},
+"NSC": {
+"symbol": "NSC",
+"name": "Norfolk Southern Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 321090623
+},
+"CDNS": {
+"symbol": "CDNS",
+"name": "Cadence Design Systems, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 611125358
+},
+"AJG": {
+"symbol": "AJG",
+"name": "Arthur J. Gallagher & Co.",
+"country": "us",
+"currency": "USD",
+"turnover": 430152152
 },
 "DDOG": {
 "symbol": "DDOG",
 "name": "Datadog, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 900074066
+"turnover": 898923338
 },
-"TDG": {
-"symbol": "TDG",
-"name": "TransDigm Group Incorporated",
+"INTU": {
+"symbol": "INTU",
+"name": "Intuit Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 482303112
+"turnover": 954114654
 },
-"URI": {
-"symbol": "URI",
-"name": "United Rentals, Inc.",
+"ARGX": {
+"symbol": "ARGX",
+"name": "argenx SE",
 "country": "us",
 "currency": "USD",
-"turnover": 636698522
+"turnover": 460276600
 },
-"MPWR": {
-"symbol": "MPWR",
-"name": "Monolithic Power Systems, Inc.",
+"FDX": {
+"symbol": "FDX",
+"name": "FedEx Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 1303513649
+"turnover": 403125296
 },
-"AON": {
-"symbol": "AON",
-"name": "Aon plc",
+"HON": {
+"symbol": "HON",
+"name": "Honeywell International Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 458844391
+"turnover": 586773186
+},
+"RACE": {
+"symbol": "RACE",
+"name": "Ferrari N.V.",
+"country": "us",
+"currency": "USD",
+"turnover": 171881550
+},
+"ORLY": {
+"symbol": "ORLY",
+"name": "O'Reilly Automotive, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 543009139
+},
+"TGT": {
+"symbol": "TGT",
+"name": "Target Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 654052870
 },
 "CI": {
 "symbol": "CI",
 "name": "The Cigna Group",
 "country": "us",
 "currency": "USD",
-"turnover": 528646708
-},
-"SLB": {
-"symbol": "SLB",
-"name": "SLB N.V.",
-"country": "us",
-"currency": "USD",
-"turnover": 545895646
+"turnover": 505564894
 },
 "COR": {
 "symbol": "COR",
 "name": "Cencora, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 502944145
+"turnover": 484219011
 },
-"HOOD": {
-"symbol": "HOOD",
-"name": "Robinhood Markets, Inc.",
+"TDG": {
+"symbol": "TDG",
+"name": "TransDigm Group Incorporated",
 "country": "us",
 "currency": "USD",
-"turnover": 1489439081
+"turnover": 456593288
+},
+"AON": {
+"symbol": "AON",
+"name": "Aon plc",
+"country": "us",
+"currency": "USD",
+"turnover": 422979798
+},
+"SLB": {
+"symbol": "SLB",
+"name": "SLB N.V.",
+"country": "us",
+"currency": "USD",
+"turnover": 510832288
+},
+"VRT": {
+"symbol": "VRT",
+"name": "Vertiv Holdings Co",
+"country": "us",
+"currency": "USD",
+"turnover": 1142190721
+},
+"URI": {
+"symbol": "URI",
+"name": "United Rentals, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 577656338
+},
+"MPWR": {
+"symbol": "MPWR",
+"name": "Monolithic Power Systems, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 1245273798
 },
 "AEP": {
 "symbol": "AEP",
 "name": "American Electric Power Company, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 471372235
-},
-"APO": {
-"symbol": "APO",
-"name": "Apollo Global Management, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 436906339
-},
-"BSX": {
-"symbol": "BSX",
-"name": "Boston Scientific Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 797780838
+"turnover": 464168319
 },
 "TRGP": {
 "symbol": "TRGP",
 "name": "Targa Resources Corp.",
 "country": "us",
 "currency": "USD",
-"turnover": 414042812
+"turnover": 400007511
+},
+"APO": {
+"symbol": "APO",
+"name": "Apollo Global Management, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 413780323
+},
+"BSX": {
+"symbol": "BSX",
+"name": "Boston Scientific Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 749905066
 },
 "NXPI": {
 "symbol": "NXPI",
 "name": "NXP Semiconductors N.V.",
 "country": "us",
 "currency": "USD",
-"turnover": 1266469375
-},
-"DLR": {
-"symbol": "DLR",
-"name": "Digital Realty Trust, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 431514314
+"turnover": 1223480662
 },
 "GWW": {
 "symbol": "GWW",
 "name": "W.W. Grainger, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 415084517
-},
-"HPE": {
-"symbol": "HPE",
-"name": "Hewlett Packard Enterprise Company",
-"country": "us",
-"currency": "USD",
-"turnover": 964963115
-},
-"APD": {
-"symbol": "APD",
-"name": "Air Products and Chemicals, Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 304862097
-},
-"ALL": {
-"symbol": "ALL",
-"name": "The Allstate Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 484606175
-},
-"NU": {
-"symbol": "NU",
-"name": "Nu Holdings Ltd.",
-"country": "us",
-"currency": "USD",
-"turnover": 1025956543
+"turnover": 389375069
 },
 "CAH": {
 "symbol": "CAH",
 "name": "Cardinal Health, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 511920504
+"turnover": 503321297
+},
+"ALL": {
+"symbol": "ALL",
+"name": "The Allstate Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 452125955
+},
+"DLR": {
+"symbol": "DLR",
+"name": "Digital Realty Trust, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 406637528
+},
+"APD": {
+"symbol": "APD",
+"name": "Air Products and Chemicals, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 288078627
+},
+"HPE": {
+"symbol": "HPE",
+"name": "Hewlett Packard Enterprise Company",
+"country": "us",
+"currency": "USD",
+"turnover": 889711883
 },
 "LNG": {
 "symbol": "LNG",
 "name": "Cheniere Energy, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 940175039
+"turnover": 920049373
 },
 "NDAQ": {
 "symbol": "NDAQ",
 "name": "Nasdaq, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 402129648
+"turnover": 390399880
 },
-"KMB": {
-"symbol": "KMB",
-"name": "Kimberly-Clark Corporation",
+"HOOD": {
+"symbol": "HOOD",
+"name": "Robinhood Markets, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 752941646
-},
-"TEL": {
-"symbol": "TEL",
-"name": "TE Connectivity plc",
-"country": "us",
-"currency": "USD",
-"turnover": 437166039
-},
-"BE": {
-"symbol": "BE",
-"name": "Bloom Energy Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 3368016223
-},
-"CMI": {
-"symbol": "CMI",
-"name": "Cummins Inc.",
-"country": "us",
-"currency": "USD",
-"turnover": 643765908
-},
-"WPM": {
-"symbol": "WPM",
-"name": "Wheaton Precious Metals Corp.",
-"country": "us",
-"currency": "USD",
-"turnover": 247777760
-},
-"NUE": {
-"symbol": "NUE",
-"name": "Nucor Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 403940948
+"turnover": 1332606895
 },
 "ROST": {
 "symbol": "ROST",
 "name": "Ross Stores, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 493436987
+"turnover": 496472855
 },
-"PSA": {
-"symbol": "PSA",
-"name": "Public Storage",
+"NUE": {
+"symbol": "NUE",
+"name": "Nucor Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 299580383
+"turnover": 390722316
+},
+"NU": {
+"symbol": "NU",
+"name": "Nu Holdings Ltd.",
+"country": "us",
+"currency": "USD",
+"turnover": 918461798
+},
+"WPM": {
+"symbol": "WPM",
+"name": "Wheaton Precious Metals Corp.",
+"country": "us",
+"currency": "USD",
+"turnover": 227816378
+},
+"KMB": {
+"symbol": "KMB",
+"name": "Kimberly-Clark Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 725989368
+},
+"BE": {
+"symbol": "BE",
+"name": "Bloom Energy Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 3102294970
+},
+"CMI": {
+"symbol": "CMI",
+"name": "Cummins Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 619481675
+},
+"TEL": {
+"symbol": "TEL",
+"name": "TE Connectivity plc",
+"country": "us",
+"currency": "USD",
+"turnover": 406252450
 },
 "EW": {
 "symbol": "EW",
 "name": "Edwards Lifesciences Corporation",
 "country": "us",
 "currency": "USD",
-"turnover": 442320608
+"turnover": 418076582
 },
-"FAST": {
-"symbol": "FAST",
-"name": "Fastenal Company",
+"PSA": {
+"symbol": "PSA",
+"name": "Public Storage",
 "country": "us",
 "currency": "USD",
-"turnover": 390690848
+"turnover": 280212264
 },
 "MPLX": {
 "symbol": "MPLX",
 "name": "MPLX LP",
 "country": "us",
 "currency": "USD",
-"turnover": 101485982
+"turnover": 96285109
 },
 "OKE": {
 "symbol": "OKE",
 "name": "ONEOK, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 311625536
+"turnover": 295028143
 },
-"D": {
-"symbol": "D",
-"name": "Dominion Energy, Inc.",
+"FAST": {
+"symbol": "FAST",
+"name": "Fastenal Company",
 "country": "us",
 "currency": "USD",
-"turnover": 330243551
-},
-"CRH": {
-"symbol": "CRH",
-"name": "CRH plc",
-"country": "us",
-"currency": "USD",
-"turnover": 463297062
-},
-"B": {
-"symbol": "B",
-"name": "Barrick Mining Corporation",
-"country": "us",
-"currency": "USD",
-"turnover": 345131794
+"turnover": 363726468
 },
 "MET": {
 "symbol": "MET",
 "name": "MetLife, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 327804616
+"turnover": 319543886
+},
+"D": {
+"symbol": "D",
+"name": "Dominion Energy, Inc.",
+"country": "us",
+"currency": "USD",
+"turnover": 315823899
+},
+"AFL": {
+"symbol": "AFL",
+"name": "Aflac Incorporated",
+"country": "us",
+"currency": "USD",
+"turnover": 225329207
 },
 "BDX": {
 "symbol": "BDX",
 "name": "Becton, Dickinson and Company",
 "country": "us",
 "currency": "USD",
-"turnover": 383391760
+"turnover": 370797293
 },
 "IDXX": {
 "symbol": "IDXX",
 "name": "IDEXX Laboratories, Inc.",
 "country": "us",
 "currency": "USD",
-"turnover": 422053817
+"turnover": 402411763
+},
+"B": {
+"symbol": "B",
+"name": "Barrick Mining Corporation",
+"country": "us",
+"currency": "USD",
+"turnover": 331878491
+},
+"CRH": {
+"symbol": "CRH",
+"name": "CRH plc",
+"country": "us",
+"currency": "USD",
+"turnover": 415574260
 },
 "RELIANCE.NS": {
 "symbol": "RELIANCE.NS",
 "name": "Reliance Industries Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 228137349
+"turnover": 222039952
 },
 "HDFCBANK.NS": {
 "symbol": "HDFCBANK.NS",
 "name": "HDFC Bank Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 307303266
+"turnover": 293526002
 },
 "JPL.NS": {
 "symbol": "JPL.NS",
 "name": "Jio Platforms Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 159252345
+"turnover": 146580520
 },
 "BHARTIARTL.NS": {
 "symbol": "BHARTIARTL.NS",
 "name": "Bharti Airtel Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 160569620
+"turnover": 157724108
 },
 "SBIN.NS": {
 "symbol": "SBIN.NS",
 "name": "State Bank of India",
 "country": "in",
 "currency": "INR",
-"turnover": 146952748
+"turnover": 140169212
 },
 "TCS.NS": {
 "symbol": "TCS.NS",
 "name": "Tata Consultancy Services Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 115572044
+"turnover": 113792882
 },
 "BAJFINANCE.NS": {
 "symbol": "BAJFINANCE.NS",
 "name": "Bajaj Finance Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 94244343
+"turnover": 94685003
 },
 "LT.NS": {
 "symbol": "LT.NS",
 "name": "Larsen & Toubro Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 89198078
-},
-"SUNPHARMA.NS": {
-"symbol": "SUNPHARMA.NS",
-"name": "Sun Pharmaceutical Industries Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 51703532
+"turnover": 86202016
 },
 "KOTAKBANK.NS": {
 "symbol": "KOTAKBANK.NS",
 "name": "Kotak Mahindra Bank Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 113868794
+"turnover": 110818515
+},
+"SUNPHARMA.NS": {
+"symbol": "SUNPHARMA.NS",
+"name": "Sun Pharmaceutical Industries Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 52404969
 },
 "HINDUNILVR.NS": {
 "symbol": "HINDUNILVR.NS",
 "name": "Hindustan Unilever Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 39754785
+"turnover": 38852722
 },
 "AXISBANK.NS": {
 "symbol": "AXISBANK.NS",
 "name": "Axis Bank Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 105037769
-},
-"TITAN.NS": {
-"symbol": "TITAN.NS",
-"name": "Titan Company Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 51753230
-},
-"MARUTI.NS": {
-"symbol": "MARUTI.NS",
-"name": "Maruti Suzuki India Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 74236958
+"turnover": 102213342
 },
 "ADANIPORTS.NS": {
 "symbol": "ADANIPORTS.NS",
 "name": "Adani Ports and Special Economic Zone Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 54745148
+"turnover": 55242746
+},
+"TITAN.NS": {
+"symbol": "TITAN.NS",
+"name": "Titan Company Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 49730573
 },
 "M&M.NS": {
 "symbol": "M&M.NS",
 "name": "Mahindra & Mahindra Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 93632245
+"turnover": 91373145
 },
-"HAL.NS": {
-"symbol": "HAL.NS",
-"name": "Hindustan Aeronautics Limited",
+"MARUTI.NS": {
+"symbol": "MARUTI.NS",
+"name": "Maruti Suzuki India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 55861873
+"turnover": 70882871
 },
 "HCLTECH.NS": {
 "symbol": "HCLTECH.NS",
 "name": "HCL Technologies Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 56963535
+"turnover": 56194001
 },
 "ETERNAL.NS": {
 "symbol": "ETERNAL.NS",
 "name": "Eternal Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 108221389
+"turnover": 107858619
 },
 "ITC.NS": {
 "symbol": "ITC.NS",
 "name": "ITC Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 62177173
+"turnover": 62855492
+},
+"HAL.NS": {
+"symbol": "HAL.NS",
+"name": "Hindustan Aeronautics Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 53411545
 },
 "ADANIPOWER.NS": {
 "symbol": "ADANIPOWER.NS",
 "name": "Adani Power Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 48865904
-},
-"ULTRACEMCO.NS": {
-"symbol": "ULTRACEMCO.NS",
-"name": "UltraTech Cement Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 33889606
+"turnover": 48058051
 },
 "DIVISLAB.NS": {
 "symbol": "DIVISLAB.NS",
 "name": "Divi's Laboratories Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 91794825
+"turnover": 96087107
+},
+"ULTRACEMCO.NS": {
+"symbol": "ULTRACEMCO.NS",
+"name": "UltraTech Cement Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 32006293
 },
 "JSWSTEEL.NS": {
 "symbol": "JSWSTEEL.NS",
 "name": "JSW Steel Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 27331585
-},
-"ADANIENT.NS": {
-"symbol": "ADANIENT.NS",
-"name": "Adani Enterprises Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 69774607
+"turnover": 26601894
 },
 "NTPC.NS": {
 "symbol": "NTPC.NS",
 "name": "NTPC Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 31506742
+"turnover": 31441178
 },
-"BEL.NS": {
-"symbol": "BEL.NS",
-"name": "Bharat Electronics Limited",
+"ADANIENT.NS": {
+"symbol": "ADANIENT.NS",
+"name": "Adani Enterprises Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 48246853
-},
-"BAJAJFINSV.NS": {
-"symbol": "BAJAJFINSV.NS",
-"name": "Bajaj Finserv Ltd.",
-"country": "in",
-"currency": "INR",
-"turnover": 21843732
+"turnover": 67552211
 },
 "BAJAJ-AUTO.NS": {
 "symbol": "BAJAJ-AUTO.NS",
 "name": "Bajaj Auto Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 41487977
+"turnover": 43163270
+},
+"BEL.NS": {
+"symbol": "BEL.NS",
+"name": "Bharat Electronics Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 48513198
+},
+"BAJAJFINSV.NS": {
+"symbol": "BAJAJFINSV.NS",
+"name": "Bajaj Finserv Ltd.",
+"country": "in",
+"currency": "INR",
+"turnover": 21564492
 },
 "ONGC.NS": {
 "symbol": "ONGC.NS",
 "name": "Oil and Natural Gas Corporation Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 26286302
-},
-"LICI.NS": {
-"symbol": "LICI.NS",
-"name": "Life Insurance Corporation of India",
-"country": "in",
-"currency": "INR",
-"turnover": 41248063
+"turnover": 25703537
 },
 "POWERGRID.NS": {
 "symbol": "POWERGRID.NS",
 "name": "Power Grid Corporation of India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 30034770
+"turnover": 29244263
 },
 "NESTLEIND.NS": {
 "symbol": "NESTLEIND.NS",
 "name": "Nestlé India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 21557174
+"turnover": 21353158
 },
-"ASIANPAINT.NS": {
-"symbol": "ASIANPAINT.NS",
-"name": "Asian Paints Limited",
+"LICI.NS": {
+"symbol": "LICI.NS",
+"name": "Life Insurance Corporation of India",
 "country": "in",
 "currency": "INR",
-"turnover": 23206270
+"turnover": 38525891
 },
 "COALINDIA.NS": {
 "symbol": "COALINDIA.NS",
 "name": "Coal India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 31826438
+"turnover": 31920041
+},
+"ASIANPAINT.NS": {
+"symbol": "ASIANPAINT.NS",
+"name": "Asian Paints Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 22669641
 },
 "EICHERMOT.NS": {
 "symbol": "EICHERMOT.NS",
 "name": "Eicher Motors Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 44074745
-},
-"HINDZINC.NS": {
-"symbol": "HINDZINC.NS",
-"name": "Hindustan Zinc Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 20500420
+"turnover": 43533420
 },
 "DMART.NS": {
 "symbol": "DMART.NS",
 "name": "Avenue Supermarts Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 19557100
+"turnover": 19472352
+},
+"HINDZINC.NS": {
+"symbol": "HINDZINC.NS",
+"name": "Hindustan Zinc Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 19244514
 },
 "GRASIM.NS": {
 "symbol": "GRASIM.NS",
 "name": "Grasim Industries Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 20639668
-},
-"IOC.NS": {
-"symbol": "IOC.NS",
-"name": "Indian Oil Corporation Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 17343311
-},
-"SHRIRAMFIN.NS": {
-"symbol": "SHRIRAMFIN.NS",
-"name": "Shriram Finance Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 67900077
+"turnover": 20499711
 },
 "INDIGO.NS": {
 "symbol": "INDIGO.NS",
 "name": "InterGlobe Aviation Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 47410410
+"turnover": 49591843
 },
-"HINDALCO.NS": {
-"symbol": "HINDALCO.NS",
-"name": "Hindalco Industries Limited",
+"IOC.NS": {
+"symbol": "IOC.NS",
+"name": "Indian Oil Corporation Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 57182245
+"turnover": 17823340
 },
 "TVSMOTOR.NS": {
 "symbol": "TVSMOTOR.NS",
 "name": "TVS Motor Company Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 36300468
+"turnover": 37200633
 },
-"TATASTEEL.NS": {
-"symbol": "TATASTEEL.NS",
-"name": "Tata Steel Limited",
+"HINDALCO.NS": {
+"symbol": "HINDALCO.NS",
+"name": "Hindalco Industries Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 49369855
+"turnover": 56963356
+},
+"SHRIRAMFIN.NS": {
+"symbol": "SHRIRAMFIN.NS",
+"name": "Shriram Finance Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 65260138
 },
 "TORNTPHARM.NS": {
 "symbol": "TORNTPHARM.NS",
 "name": "Torrent Pharmaceuticals Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 19761079
+"turnover": 19333230
+},
+"TATASTEEL.NS": {
+"symbol": "TATASTEEL.NS",
+"name": "Tata Steel Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 48122290
 },
 "DLF.NS": {
 "symbol": "DLF.NS",
 "name": "DLF Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 24047301
+"turnover": 22843751
 },
 "WIPRO.NS": {
 "symbol": "WIPRO.NS",
 "name": "Wipro Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 34171638
-},
-"ADANIGREEN.NS": {
-"symbol": "ADANIGREEN.NS",
-"name": "Adani Green Energy Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 32738870
+"turnover": 28599784
 },
 "SOLARINDS.NS": {
 "symbol": "SOLARINDS.NS",
 "name": "Solar Industries India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 28006818
-},
-"SBILIFE.NS": {
-"symbol": "SBILIFE.NS",
-"name": "SBI Life Insurance Company Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 21457349
-},
-"MOTHERSON.NS": {
-"symbol": "MOTHERSON.NS",
-"name": "Samvardhana Motherson International Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 30841781
-},
-"BSE.NS": {
-"symbol": "BSE.NS",
-"name": "BSE Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 201031211
+"turnover": 27198565
 },
 "TRENT.NS": {
 "symbol": "TRENT.NS",
 "name": "Trent Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 41674370
+"turnover": 43430391
 },
-"BOSCHLTD.NS": {
-"symbol": "BOSCHLTD.NS",
-"name": "Bosch Limited",
+"MOTHERSON.NS": {
+"symbol": "MOTHERSON.NS",
+"name": "Samvardhana Motherson International Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 27433674
+"turnover": 30327276
+},
+"ADANIGREEN.NS": {
+"symbol": "ADANIGREEN.NS",
+"name": "Adani Green Energy Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 33165743
+},
+"SBILIFE.NS": {
+"symbol": "SBILIFE.NS",
+"name": "SBI Life Insurance Company Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 19960707
 },
 "TECHM.NS": {
 "symbol": "TECHM.NS",
 "name": "Tech Mahindra Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 57420676
+"turnover": 59148438
+},
+"BSE.NS": {
+"symbol": "BSE.NS",
+"name": "BSE Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 170157017
+},
+"BOSCHLTD.NS": {
+"symbol": "BOSCHLTD.NS",
+"name": "Bosch Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 33270591
 },
 "PNB.NS": {
 "symbol": "PNB.NS",
 "name": "Punjab National Bank",
 "country": "in",
 "currency": "INR",
-"turnover": 41478054
+"turnover": 41873283
 },
 "PIDILITIND.NS": {
 "symbol": "PIDILITIND.NS",
 "name": "Pidilite Industries Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 13990914
+"turnover": 13509403
 },
 "ABB.NS": {
 "symbol": "ABB.NS",
 "name": "ABB India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 22997788
-},
-"LAURUSLABS.NS": {
-"symbol": "LAURUSLABS.NS",
-"name": "Laurus Labs Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 72739539
+"turnover": 22897674
 },
 "BHEL.NS": {
 "symbol": "BHEL.NS",
 "name": "Bharat Heavy Electricals Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 48611189
-},
-"ADANIENSOL.NS": {
-"symbol": "ADANIENSOL.NS",
-"name": "Adani Energy Solutions Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 26600736
-},
-"BANKBARODA.NS": {
-"symbol": "BANKBARODA.NS",
-"name": "Bank of Baroda Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 35621970
-},
-"UNIONBANK.NS": {
-"symbol": "UNIONBANK.NS",
-"name": "Union Bank of India",
-"country": "in",
-"currency": "INR",
-"turnover": 32636378
-},
-"CHOLAFIN.NS": {
-"symbol": "CHOLAFIN.NS",
-"name": "Cholamandalam Investment and Finance Company Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 31448019
+"turnover": 48313228
 },
 "GROWW.NS": {
 "symbol": "GROWW.NS",
 "name": "Billionbrains Garage Ventures Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 85069892
+"turnover": 87159479
+},
+"CHOLAFIN.NS": {
+"symbol": "CHOLAFIN.NS",
+"name": "Cholamandalam Investment and Finance Company Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 30134591
+},
+"ADANIENSOL.NS": {
+"symbol": "ADANIENSOL.NS",
+"name": "Adani Energy Solutions Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 27133124
+},
+"UNIONBANK.NS": {
+"symbol": "UNIONBANK.NS",
+"name": "Union Bank of India",
+"country": "in",
+"currency": "INR",
+"turnover": 32209696
+},
+"BANKBARODA.NS": {
+"symbol": "BANKBARODA.NS",
+"name": "Bank of Baroda Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 34191139
 },
 "HYUNDAI.NS": {
 "symbol": "HYUNDAI.NS",
 "name": "Hyundai Motor India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 15518684
-},
-"TMCV.NS": {
-"symbol": "TMCV.NS",
-"name": "Tata Motors Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 30253453
+"turnover": 14828333
 },
 "ICICIAMC.NS": {
 "symbol": "ICICIAMC.NS",
 "name": "ICICI Prudential Asset Management Company Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 9990155
+"turnover": 9644970
+},
+"LAURUSLABS.NS": {
+"symbol": "LAURUSLABS.NS",
+"name": "Laurus Labs Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 69784683
 },
 "TATACAP.NS": {
 "symbol": "TATACAP.NS",
 "name": "Tata Capital Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 6515023
+"turnover": 6374597
+},
+"TMCV.NS": {
+"symbol": "TMCV.NS",
+"name": "Tata Motors Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 28342757
 },
 "VBL.NS": {
 "symbol": "VBL.NS",
 "name": "Varun Beverages Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 21406958
-},
-"JIOFIN.NS": {
-"symbol": "JIOFIN.NS",
-"name": "Jio Financial Services Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 27981087
-},
-"POWERINDIA.NS": {
-"symbol": "POWERINDIA.NS",
-"name": "Hitachi Energy India Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 47706754
-},
-"VAML.NS": {
-"symbol": "VAML.NS",
-"name": "Vedanta Aluminium Metal Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 34432544
+"turnover": 19851345
 },
 "APOLLOHOSP.NS": {
 "symbol": "APOLLOHOSP.NS",
 "name": "Apollo Hospitals Enterprise Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 55668094
+"turnover": 51525814
 },
-"ZYDUSLIFE.NS": {
-"symbol": "ZYDUSLIFE.NS",
-"name": "Zydus Lifesciences Limited",
+"JIOFIN.NS": {
+"symbol": "JIOFIN.NS",
+"name": "Jio Financial Services Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 21485476
+"turnover": 27160385
 },
-"HDFCLIFE.NS": {
-"symbol": "HDFCLIFE.NS",
-"name": "HDFC Life Insurance Company Limited",
+"POWERINDIA.NS": {
+"symbol": "POWERINDIA.NS",
+"name": "Hitachi Energy India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 18334739
+"turnover": 45835285
 },
-"BAJAJHLDNG.NS": {
-"symbol": "BAJAJHLDNG.NS",
-"name": "Bajaj Holdings & Investment Limited",
+"VAML.NS": {
+"symbol": "VAML.NS",
+"name": "Vedanta Aluminium Metal Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 5966373
-},
-"BPCL.NS": {
-"symbol": "BPCL.NS",
-"name": "Bharat Petroleum Corporation Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 16494906
+"turnover": 30230589
 },
 "INDHOTEL.NS": {
 "symbol": "INDHOTEL.NS",
 "name": "The Indian Hotels Company Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 43880494
+"turnover": 44052828
 },
-"CIPLA.NS": {
-"symbol": "CIPLA.NS",
-"name": "Cipla Limited",
+"BAJAJHLDNG.NS": {
+"symbol": "BAJAJHLDNG.NS",
+"name": "Bajaj Holdings & Investment Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 25357102
+"turnover": 5937669
+},
+"ZYDUSLIFE.NS": {
+"symbol": "ZYDUSLIFE.NS",
+"name": "Zydus Lifesciences Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 19507477
 },
 "MEESHO.NS": {
 "symbol": "MEESHO.NS",
 "name": "Meesho Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 59037343
+"turnover": 57569575
 },
-"LENSKART.NS": {
-"symbol": "LENSKART.NS",
-"name": "Lenskart Solutions Limited",
+"BPCL.NS": {
+"symbol": "BPCL.NS",
+"name": "Bharat Petroleum Corporation Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 39971096
-},
-"MARICO.NS": {
-"symbol": "MARICO.NS",
-"name": "Marico Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 21664834
-},
-"CGPOWER.NS": {
-"symbol": "CGPOWER.NS",
-"name": "CG Power and Industrial Solutions Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 25998730
-},
-"LTM.NS": {
-"symbol": "LTM.NS",
-"name": "LTM Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 18651356
-},
-"GAIL.NS": {
-"symbol": "GAIL.NS",
-"name": "GAIL (India) Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 20110687
+"turnover": 16761509
 },
 "LODHA.NS": {
 "symbol": "LODHA.NS",
 "name": "Lodha Developers Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 20796111
+"turnover": 20931386
+},
+"HDFCLIFE.NS": {
+"symbol": "HDFCLIFE.NS",
+"name": "HDFC Life Insurance Company Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 16678586
+},
+"LENSKART.NS": {
+"symbol": "LENSKART.NS",
+"name": "Lenskart Solutions Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 40739162
+},
+"CIPLA.NS": {
+"symbol": "CIPLA.NS",
+"name": "Cipla Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 25285975
+},
+"LTM.NS": {
+"symbol": "LTM.NS",
+"name": "LTM Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 17503091
+},
+"MARICO.NS": {
+"symbol": "MARICO.NS",
+"name": "Marico Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 21127335
+},
+"CGPOWER.NS": {
+"symbol": "CGPOWER.NS",
+"name": "CG Power and Industrial Solutions Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 25560225
+},
+"GAIL.NS": {
+"symbol": "GAIL.NS",
+"name": "GAIL (India) Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 19484743
 },
 "ENRIN.NS": {
 "symbol": "ENRIN.NS",
 "name": "Siemens Energy India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 22154457
-},
-"INDIANB.NS": {
-"symbol": "INDIANB.NS",
-"name": "Indian Bank",
-"country": "in",
-"currency": "INR",
-"turnover": 14922261
-},
-"IDEA.NS": {
-"symbol": "IDEA.NS",
-"name": "Vodafone Idea Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 37369943
-},
-"CUMMINSIND.NS": {
-"symbol": "CUMMINSIND.NS",
-"name": "Cummins India Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 31103371
+"turnover": 21331739
 },
 "MANKIND.NS": {
 "symbol": "MANKIND.NS",
 "name": "Mankind Pharma Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 17523820
+"turnover": 16209208
 },
-"BRITANNIA.NS": {
-"symbol": "BRITANNIA.NS",
-"name": "Britannia Industries Limited",
+"CUMMINSIND.NS": {
+"symbol": "CUMMINSIND.NS",
+"name": "Cummins India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 15308412
-},
-"TATACONSUM.NS": {
-"symbol": "TATACONSUM.NS",
-"name": "Tata Consumer Products Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 18175635
-},
-"LGEINDIA.NS": {
-"symbol": "LGEINDIA.NS",
-"name": "LG Electronics India Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 16617071
+"turnover": 31234953
 },
 "HDFCAMC.NS": {
 "symbol": "HDFCAMC.NS",
 "name": "HDFC Asset Management Company Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 22668121
+"turnover": 22541124
 },
-"CANBK.NS": {
-"symbol": "CANBK.NS",
-"name": "Canara Bank",
+"INDIANB.NS": {
+"symbol": "INDIANB.NS",
+"name": "Indian Bank",
 "country": "in",
 "currency": "INR",
-"turnover": 33759683
+"turnover": 14604958
 },
-"AUROPHARMA.NS": {
-"symbol": "AUROPHARMA.NS",
-"name": "Aurobindo Pharma Limited",
+"LGEINDIA.NS": {
+"symbol": "LGEINDIA.NS",
+"name": "LG Electronics India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 23488197
-},
-"DRREDDY.NS": {
-"symbol": "DRREDDY.NS",
-"name": "Dr. Reddy's Laboratories Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 31807027
-},
-"JINDALSTEL.NS": {
-"symbol": "JINDALSTEL.NS",
-"name": "Jindal Steel Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 11887346
+"turnover": 16349970
 },
 "ABCAPITAL.NS": {
 "symbol": "ABCAPITAL.NS",
 "name": "Aditya Birla Capital Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 13216785
+"turnover": 13113043
+},
+"JINDALSTEL.NS": {
+"symbol": "JINDALSTEL.NS",
+"name": "Jindal Steel Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 11498229
+},
+"BRITANNIA.NS": {
+"symbol": "BRITANNIA.NS",
+"name": "Britannia Industries Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 14615414
+},
+"AUROPHARMA.NS": {
+"symbol": "AUROPHARMA.NS",
+"name": "Aurobindo Pharma Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 24276451
 },
 "NYKAA.NS": {
 "symbol": "NYKAA.NS",
 "name": "FSN E-Commerce Ventures Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 20888663
+"turnover": 22327590
+},
+"IDEA.NS": {
+"symbol": "IDEA.NS",
+"name": "Vodafone Idea Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 35471381
 },
 "POLYCAB.NS": {
 "symbol": "POLYCAB.NS",
 "name": "Polycab India Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 32256223
+"turnover": 32104439
 },
-"MAXHEALTH.NS": {
-"symbol": "MAXHEALTH.NS",
-"name": "Max Healthcare Institute Limited",
+"DRREDDY.NS": {
+"symbol": "DRREDDY.NS",
+"name": "Dr. Reddy's Laboratories Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 39478073
+"turnover": 31308439
 },
-"MANIPALHOS.NS": {
-"symbol": "MANIPALHOS.NS",
-"name": "Manipal Health Enterprises Limited",
+"CANBK.NS": {
+"symbol": "CANBK.NS",
+"name": "Canara Bank",
 "country": "in",
 "currency": "INR",
-"turnover": 7986786
-},
-"HEROMOTOCO.NS": {
-"symbol": "HEROMOTOCO.NS",
-"name": "Hero MotoCorp Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 35993174
-},
-"GVT&D.NS": {
-"symbol": "GVT&D.NS",
-"name": "GE Vernova T&D India Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 30981566
+"turnover": 33038984
 },
 "PAYTM.NS": {
 "symbol": "PAYTM.NS",
 "name": "One97 Communications Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 68482189
+"turnover": 72740814
 },
-"SBIFUNDS.NS": {
-"symbol": "SBIFUNDS.NS",
-"name": "SBI Funds Management Limited",
+"MAXHEALTH.NS": {
+"symbol": "MAXHEALTH.NS",
+"name": "Max Healthcare Institute Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 7617342
+"turnover": 37149934
+},
+"TATACONSUM.NS": {
+"symbol": "TATACONSUM.NS",
+"name": "Tata Consumer Products Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 17588628
+},
+"HEROMOTOCO.NS": {
+"symbol": "HEROMOTOCO.NS",
+"name": "Hero MotoCorp Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 35707207
+},
+"MANIPALHOS.NS": {
+"symbol": "MANIPALHOS.NS",
+"name": "Manipal Health Enterprises Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 7460191
 },
 "TATAPOWER.NS": {
 "symbol": "TATAPOWER.NS",
 "name": "The Tata Power Company Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 19500286
-},
-"IRFC.NS": {
-"symbol": "IRFC.NS",
-"name": "Indian Railway Finance Corporation Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 9902470
+"turnover": 19367357
 },
 "PFC.NS": {
 "symbol": "PFC.NS",
 "name": "Power Finance Corporation Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 25305941
+"turnover": 24543115
 },
-"MCX.NS": {
-"symbol": "MCX.NS",
-"name": "Multi Commodity Exchange of India Limited",
+"SBIFUNDS.NS": {
+"symbol": "SBIFUNDS.NS",
+"name": "SBI Funds Management Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 91725041
-},
-"PERSISTENT.NS": {
-"symbol": "PERSISTENT.NS",
-"name": "Persistent Systems Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 37095026
-},
-"MUTHOOTFIN.NS": {
-"symbol": "MUTHOOTFIN.NS",
-"name": "Muthoot Finance Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 23536687
-},
-"GMRAIRPORT.NS": {
-"symbol": "GMRAIRPORT.NS",
-"name": "GMR Airports Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 20661135
-},
-"LUPIN.NS": {
-"symbol": "LUPIN.NS",
-"name": "Lupin Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 18319329
+"turnover": 7410964
 },
 "COFORGE.NS": {
 "symbol": "COFORGE.NS",
 "name": "Coforge Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 73470650
+"turnover": 76621931
 },
-"INDUSTOWER.NS": {
-"symbol": "INDUSTOWER.NS",
-"name": "Indus Towers Limited",
+"PERSISTENT.NS": {
+"symbol": "PERSISTENT.NS",
+"name": "Persistent Systems Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 15218145
+"turnover": 37333586
+},
+"GVT&D.NS": {
+"symbol": "GVT&D.NS",
+"name": "GE Vernova T&D India Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 30397985
+},
+"MCX.NS": {
+"symbol": "MCX.NS",
+"name": "Multi Commodity Exchange of India Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 89510048
+},
+"MUTHOOTFIN.NS": {
+"symbol": "MUTHOOTFIN.NS",
+"name": "Muthoot Finance Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 23468367
+},
+"GMRAIRPORT.NS": {
+"symbol": "GMRAIRPORT.NS",
+"name": "GMR Airports Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 20721111
+},
+"IRFC.NS": {
+"symbol": "IRFC.NS",
+"name": "Indian Railway Finance Corporation Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 9364009
+},
+"LUPIN.NS": {
+"symbol": "LUPIN.NS",
+"name": "Lupin Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 18388953
 },
 "UNITDSPR.NS": {
 "symbol": "UNITDSPR.NS",
 "name": "United Spirits Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 12776563
+"turnover": 11701180
 },
 "GLENMARK.NS": {
 "symbol": "GLENMARK.NS",
 "name": "Glenmark Pharmaceuticals Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 31345290
+"turnover": 31306697
+},
+"INDUSTOWER.NS": {
+"symbol": "INDUSTOWER.NS",
+"name": "Indus Towers Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 14440649
 },
 "TMPV.NS": {
 "symbol": "TMPV.NS",
 "name": "Tata Motors Passenger Vehicles Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 28949147
-},
-"BHARATFORG.NS": {
-"symbol": "BHARATFORG.NS",
-"name": "Bharat Forge Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 26024202
-},
-"LLOYDSME.NS": {
-"symbol": "LLOYDSME.NS",
-"name": "Lloyds Metals and Energy Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 7274906
-},
-"JSWENERGY.NS": {
-"symbol": "JSWENERGY.NS",
-"name": "JSW Energy Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 12130857
-},
-"GODREJCP.NS": {
-"symbol": "GODREJCP.NS",
-"name": "Godrej Consumer Products Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 12262918
+"turnover": 26830583
 },
 "VEDL.NS": {
 "symbol": "VEDL.NS",
 "name": "Vedanta Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 24286879
+"turnover": 24982805
 },
-"ATHERENERG.NS": {
-"symbol": "ATHERENERG.NS",
-"name": "Ather Energy Limited",
+"BHARATFORG.NS": {
+"symbol": "BHARATFORG.NS",
+"name": "Bharat Forge Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 62770215
+"turnover": 26599241
 },
-"FEDERALBNK.NS": {
-"symbol": "FEDERALBNK.NS",
-"name": "The Federal Bank Limited",
+"JSWENERGY.NS": {
+"symbol": "JSWENERGY.NS",
+"name": "JSW Energy Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 29078830
-},
-"HINDPETRO.NS": {
-"symbol": "HINDPETRO.NS",
-"name": "Hindustan Petroleum Corporation Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 20333764
+"turnover": 12435866
 },
 "ICICIGI.NS": {
 "symbol": "ICICIGI.NS",
 "name": "ICICI Lombard General Insurance Company Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 12848587
-},
-"ASHOKLEY.NS": {
-"symbol": "ASHOKLEY.NS",
-"name": "Ashok Leyland Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 30019065
+"turnover": 12609287
 },
 "PHOENIXLTD.NS": {
 "symbol": "PHOENIXLTD.NS",
 "name": "The Phoenix Mills Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 14543288
+"turnover": 17266066
 },
-"OFSS.NS": {
-"symbol": "OFSS.NS",
-"name": "Oracle Financial Services Software Limited",
+"GODREJCP.NS": {
+"symbol": "GODREJCP.NS",
+"name": "Godrej Consumer Products Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 18316842
+"turnover": 11856275
 },
-"AMBUJACEM.NS": {
-"symbol": "AMBUJACEM.NS",
-"name": "Ambuja Cements Limited",
+"FEDERALBNK.NS": {
+"symbol": "FEDERALBNK.NS",
+"name": "The Federal Bank Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 11761255
+"turnover": 28482673
 },
-"SHREECEM.NS": {
-"symbol": "SHREECEM.NS",
-"name": "Shree Cement Limited",
+"HINDPETRO.NS": {
+"symbol": "HINDPETRO.NS",
+"name": "Hindustan Petroleum Corporation Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 7506928
+"turnover": 20137243
 },
-"INDUSINDBK.NS": {
-"symbol": "INDUSINDBK.NS",
-"name": "IndusInd Bank Limited",
+"LLOYDSME.NS": {
+"symbol": "LLOYDSME.NS",
+"name": "Lloyds Metals and Energy Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 33827582
+"turnover": 7760989
 },
-"IDBI.NS": {
-"symbol": "IDBI.NS",
-"name": "IDBI Bank Limited",
+"ATHERENERG.NS": {
+"symbol": "ATHERENERG.NS",
+"name": "Ather Energy Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 7403589
-},
-"MOTILALOFS.NS": {
-"symbol": "MOTILALOFS.NS",
-"name": "Motilal Oswal Financial Services Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 18384287
-},
-"INDOMIM.NS": {
-"symbol": "INDOMIM.NS",
-"name": "INDO-MIM Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 18691240
-},
-"AUBANK.NS": {
-"symbol": "AUBANK.NS",
-"name": "AU Small Finance Bank Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 22992645
+"turnover": 57122708
 },
 "UNOMINDA.NS": {
 "symbol": "UNOMINDA.NS",
 "name": "Uno Minda Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 13114458
+"turnover": 14605987
 },
-"NAUKRI.NS": {
-"symbol": "NAUKRI.NS",
-"name": "Info Edge (India) Limited",
+"MOTILALOFS.NS": {
+"symbol": "MOTILALOFS.NS",
+"name": "Motilal Oswal Financial Services Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 16422880
+"turnover": 19582514
+},
+"OFSS.NS": {
+"symbol": "OFSS.NS",
+"name": "Oracle Financial Services Software Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 16735905
+},
+"AMBUJACEM.NS": {
+"symbol": "AMBUJACEM.NS",
+"name": "Ambuja Cements Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 12825049
+},
+"SHREECEM.NS": {
+"symbol": "SHREECEM.NS",
+"name": "Shree Cement Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 5937429
+},
+"INDUSINDBK.NS": {
+"symbol": "INDUSINDBK.NS",
+"name": "IndusInd Bank Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 33777863
+},
+"AUBANK.NS": {
+"symbol": "AUBANK.NS",
+"name": "AU Small Finance Bank Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 23632574
+},
+"ASHOKLEY.NS": {
+"symbol": "ASHOKLEY.NS",
+"name": "Ashok Leyland Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 29192155
 },
 "NHPC.NS": {
 "symbol": "NHPC.NS",
 "name": "NHPC Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 8845691
-},
-"ASTERDM.NS": {
-"symbol": "ASTERDM.NS",
-"name": "Aster DM Quality Care Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 12106999
-},
-"DIXON.NS": {
-"symbol": "DIXON.NS",
-"name": "Dixon Technologies (India) Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 44920432
-},
-"MAZDOCK.NS": {
-"symbol": "MAZDOCK.NS",
-"name": "Mazagon Dock Shipbuilders Limited",
-"country": "in",
-"currency": "INR",
-"turnover": 17170218
+"turnover": 8769039
 },
 "JSWINFRA.NS": {
 "symbol": "JSWINFRA.NS",
 "name": "JSW Infrastructure Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 8490373
+"turnover": 8585090
 },
-"KALYANKJIL.NS": {
-"symbol": "KALYANKJIL.NS",
-"name": "Kalyan Jewellers India Limited",
+"IDBI.NS": {
+"symbol": "IDBI.NS",
+"name": "IDBI Bank Limited",
 "country": "in",
 "currency": "INR",
-"turnover": 83730977
+"turnover": 6691964
+},
+"MAZDOCK.NS": {
+"symbol": "MAZDOCK.NS",
+"name": "Mazagon Dock Shipbuilders Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 16848086
+},
+"ASTERDM.NS": {
+"symbol": "ASTERDM.NS",
+"name": "Aster DM Quality Care Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 11159852
+},
+"INDOMIM.NS": {
+"symbol": "INDOMIM.NS",
+"name": "INDO-MIM Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 17016257
+},
+"NAUKRI.NS": {
+"symbol": "NAUKRI.NS",
+"name": "Info Edge (India) Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 15587269
+},
+"SRF.NS": {
+"symbol": "SRF.NS",
+"name": "SRF Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 8412866
+},
+"RECLTD.NS": {
+"symbol": "RECLTD.NS",
+"name": "REC Limited",
+"country": "in",
+"currency": "INR",
+"turnover": 12537759
 },
 "BVA.L": {
 "symbol": "BVA.L",
 "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
 "country": "gb",
 "currency": "EUR",
-"turnover": 78173291
+"turnover": 77112115
 },
 "HSBA.L": {
 "symbol": "HSBA.L",
 "name": "HSBC Holdings plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 356039715
+"turnover": 346862748
 },
 "RR.L": {
 "symbol": "RR.L",
 "name": "Rolls-Royce Holdings plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 375312046
+"turnover": 357534817
 },
 "ULVR.L": {
 "symbol": "ULVR.L",
 "name": "Unilever PLC",
 "country": "gb",
 "currency": "GBp",
-"turnover": 241723520
-},
-"NG.L": {
-"symbol": "NG.L",
-"name": "National Grid plc",
-"country": "gb",
-"currency": "GBp",
-"turnover": 163535168
+"turnover": 236824559
 },
 "BA.L": {
 "symbol": "BA.L",
 "name": "BAE Systems plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 133655240
+"turnover": 131196989
 },
-"REL.L": {
-"symbol": "REL.L",
-"name": "RELX PLC",
+"NG.L": {
+"symbol": "NG.L",
+"name": "National Grid plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 164552663
+"turnover": 157303452
 },
 "GLEN.L": {
 "symbol": "GLEN.L",
 "name": "Glencore plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 196887356
+"turnover": 208731933
+},
+"REL.L": {
+"symbol": "REL.L",
+"name": "RELX PLC",
+"country": "gb",
+"currency": "GBp",
+"turnover": 160481711
 },
 "BARC.L": {
 "symbol": "BARC.L",
 "name": "Barclays PLC",
 "country": "gb",
 "currency": "GBp",
-"turnover": 217434132
+"turnover": 209130831
 },
 "LLOY.L": {
 "symbol": "LLOY.L",
 "name": "Lloyds Banking Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 188020497
+"turnover": 184790536
 },
 "LSEG.L": {
 "symbol": "LSEG.L",
 "name": "London Stock Exchange Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 212016656
+"turnover": 206939569
 },
 "NWG.L": {
 "symbol": "NWG.L",
 "name": "NatWest Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 154037555
+"turnover": 149560452
 },
 "DGE.L": {
 "symbol": "DGE.L",
 "name": "Diageo plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 132353682
+"turnover": 127086256
 },
 "STAN.L": {
 "symbol": "STAN.L",
 "name": "Standard Chartered PLC",
 "country": "gb",
 "currency": "GBp",
-"turnover": 121865179
+"turnover": 118090262
 },
 "AAL.L": {
 "symbol": "AAL.L",
 "name": "Anglo American plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 171737181
-},
-"TSCO.L": {
-"symbol": "TSCO.L",
-"name": "Tesco PLC",
-"country": "gb",
-"currency": "GBp",
-"turnover": 87663620
+"turnover": 178267660
 },
 "SSE.L": {
 "symbol": "SSE.L",
 "name": "SSE plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 80736734
+"turnover": 74971499
+},
+"TSCO.L": {
+"symbol": "TSCO.L",
+"name": "Tesco PLC",
+"country": "gb",
+"currency": "GBp",
+"turnover": 83894097
 },
 "RKT.L": {
 "symbol": "RKT.L",
 "name": "Reckitt Benckiser Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 97719942
-},
-"VOD.L": {
-"symbol": "VOD.L",
-"name": "Vodafone Group Public Limited Company",
-"country": "gb",
-"currency": "GBp",
-"turnover": 100737308
-},
-"IMB.L": {
-"symbol": "IMB.L",
-"name": "Imperial Brands PLC",
-"country": "gb",
-"currency": "GBp",
-"turnover": 173265933
+"turnover": 94792226
 },
 "ANTO.L": {
 "symbol": "ANTO.L",
 "name": "Antofagasta plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 47322957
+"turnover": 48136698
+},
+"VOD.L": {
+"symbol": "VOD.L",
+"name": "Vodafone Group Public Limited Company",
+"country": "gb",
+"currency": "GBp",
+"turnover": 98025572
+},
+"IMB.L": {
+"symbol": "IMB.L",
+"name": "Imperial Brands PLC",
+"country": "gb",
+"currency": "GBp",
+"turnover": 177856719
 },
 "EXPN.L": {
 "symbol": "EXPN.L",
 "name": "Experian plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 97466245
+"turnover": 90894673
 },
 "III.L": {
 "symbol": "III.L",
 "name": "3i Group Ord",
 "country": "gb",
 "currency": "GBp",
-"turnover": 77947117
+"turnover": 75681524
 },
 "PRU.L": {
 "symbol": "PRU.L",
 "name": "Prudential plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 108127685
+"turnover": 103358421
 },
 "AV.L": {
 "symbol": "AV.L",
 "name": "Aviva plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 53301768
+"turnover": 52802211
 },
 "BT-A.L": {
 "symbol": "BT-A.L",
 "name": "BT Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 59030696
+"turnover": 54948718
 },
 "IAG.L": {
 "symbol": "IAG.L",
 "name": "International Consolidated Airlines Group S.A.",
 "country": "gb",
 "currency": "GBp",
-"turnover": 86531645
+"turnover": 81115930
 },
 "AIBG.L": {
 "symbol": "AIBG.L",
 "name": "AIB Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 6459136
+"turnover": 6388176
 },
 "CCH.L": {
 "symbol": "CCH.L",
 "name": "Coca-Cola HBC AG",
 "country": "gb",
 "currency": "GBp",
-"turnover": 40750355
+"turnover": 38791326
 },
 "NXT.L": {
 "symbol": "NXT.L",
 "name": "NEXT plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 56665681
+"turnover": 54771403
+},
+"FRES.L": {
+"symbol": "FRES.L",
+"name": "Fresnillo plc",
+"country": "gb",
+"currency": "GBp",
+"turnover": 22186363
 },
 "SMT.L": {
 "symbol": "SMT.L",
 "name": "Scottish Mortgage Ord",
 "country": "gb",
 "currency": "GBp",
-"turnover": 36068306
+"turnover": 35133136
 },
 "LGEN.L": {
 "symbol": "LGEN.L",
 "name": "Legal & General Group Plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 74214873
+"turnover": 71055922
+},
+"HLMA.L": {
+"symbol": "HLMA.L",
+"name": "Halma plc",
+"country": "gb",
+"currency": "GBp",
+"turnover": 41765845
 },
 "SGRO.L": {
 "symbol": "SGRO.L",
 "name": "SEGRO Plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 42180758
+"turnover": 39887746
 },
 "ABF.L": {
 "symbol": "ABF.L",
 "name": "Associated British Foods plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 15655924
-},
-"INF.L": {
-"symbol": "INF.L",
-"name": "Informa plc",
-"country": "gb",
-"currency": "GBp",
-"turnover": 52600628
+"turnover": 14977755
 },
 "ADM.L": {
 "symbol": "ADM.L",
 "name": "Admiral Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 34566974
+"turnover": 31034360
+},
+"INF.L": {
+"symbol": "INF.L",
+"name": "Informa plc",
+"country": "gb",
+"currency": "GBp",
+"turnover": 50108789
 },
 "UU.L": {
 "symbol": "UU.L",
 "name": "United Utilities Group PLC",
 "country": "gb",
 "currency": "GBp",
-"turnover": 34221929
+"turnover": 31455787
 },
 "AAF.L": {
 "symbol": "AAF.L",
 "name": "Airtel Africa Plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 21660226
-},
-"SN.L": {
-"symbol": "SN.L",
-"name": "Smith & Nephew plc",
-"country": "gb",
-"currency": "GBp",
-"turnover": 55387617
+"turnover": 21549453
 },
 "SGE.L": {
 "symbol": "SGE.L",
 "name": "The Sage Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 42923041
+"turnover": 42452737
+},
+"SN.L": {
+"symbol": "SN.L",
+"name": "Smith & Nephew plc",
+"country": "gb",
+"currency": "GBp",
+"turnover": 53921753
 },
 "DPLM.L": {
 "symbol": "DPLM.L",
 "name": "Diploma PLC",
 "country": "gb",
 "currency": "GBp",
-"turnover": 42335893
-},
-"SVT.L": {
-"symbol": "SVT.L",
-"name": "Severn Trent PLC",
-"country": "gb",
-"currency": "GBp",
-"turnover": 27404393
+"turnover": 40206656
 },
 "RTO.L": {
 "symbol": "RTO.L",
 "name": "Rentokil Initial plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 40482872
+"turnover": 36408126
+},
+"SVT.L": {
+"symbol": "SVT.L",
+"name": "Severn Trent PLC",
+"country": "gb",
+"currency": "GBp",
+"turnover": 25561925
 },
 "WISE.L": {
 "symbol": "WISE.L",
 "name": "Wise Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 21632792
+"turnover": 20651832
 },
 "BNZL.L": {
 "symbol": "BNZL.L",
 "name": "Bunzl plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 40349764
+"turnover": 37007949
 },
-"MKS.L": {
-"symbol": "MKS.L",
-"name": "Marks and Spencer Group plc",
+"ITRK.L": {
+"symbol": "ITRK.L",
+"name": "Intertek Group plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 43115078
+"turnover": 64209921
 },
 "SDLF.L": {
 "symbol": "SDLF.L",
 "name": "Standard Life plc",
 "country": "gb",
 "currency": "GBp",
-"turnover": 32779415
-},
-"EDV.L": {
-"symbol": "EDV.L",
-"name": "Endeavour Mining plc",
-"country": "gb",
-"currency": "GBp",
-"turnover": 29618649
+"turnover": 30960130
 },
 "MRO.L": {
 "symbol": "MRO.L",
 "name": "Melrose Industries PLC",
 "country": "gb",
 "currency": "GBp",
-"turnover": 57538879
+"turnover": 57540014
 },
-"PSON.L": {
-"symbol": "PSON.L",
-"name": "Pearson plc",
-"country": "gb",
-"currency": "GBp",
-"turnover": 30214372
+"1ANT.DE": {
+"symbol": "1ANT.DE",
+"name": "Anthropic PBC                 R",
+"country": "de",
+"currency": "EUR",
+"turnover": 19605376
 },
 "SAP.DE": {
 "symbol": "SAP.DE",
 "name": "SAP SE",
 "country": "de",
 "currency": "EUR",
-"turnover": 438736170
+"turnover": 441417713
 },
 "SIE.DE": {
 "symbol": "SIE.DE",
 "name": "Siemens Aktiengesellschaft",
 "country": "de",
 "currency": "EUR",
-"turnover": 292422779
+"turnover": 288325885
 },
 "ALV.DE": {
 "symbol": "ALV.DE",
 "name": "Allianz SE",
 "country": "de",
 "currency": "EUR",
-"turnover": 264593974
+"turnover": 259633938
 },
 "DTE.DE": {
 "symbol": "DTE.DE",
 "name": "Deutsche Telekom AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 219296101
+"turnover": 214176188
 },
 "ENR.DE": {
 "symbol": "ENR.DE",
 "name": "Siemens Energy AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 372056757
+"turnover": 373147308
 },
 "MUV2.DE": {
 "symbol": "MUV2.DE",
 "name": "Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München",
 "country": "de",
 "currency": "EUR",
-"turnover": 162971802
+"turnover": 160299472
 },
 "DHL.DE": {
 "symbol": "DHL.DE",
 "name": "DHL AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 96170597
+"turnover": 94904287
 },
 "IFX.DE": {
 "symbol": "IFX.DE",
 "name": "Infineon Technologies AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 241542132
+"turnover": 237507653
 },
 "DB1.DE": {
 "symbol": "DB1.DE",
 "name": "Deutsche Börse AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 129700162
+"turnover": 127835323
 },
 "DBK.DE": {
 "symbol": "DBK.DE",
 "name": "Deutsche Bank Aktiengesellschaft",
 "country": "de",
 "currency": "EUR",
-"turnover": 179469842
+"turnover": 178113041
 },
 "BAYN.DE": {
 "symbol": "BAYN.DE",
 "name": "Bayer Aktiengesellschaft",
 "country": "de",
 "currency": "EUR",
-"turnover": 157769488
+"turnover": 150941070
 },
 "SHL.DE": {
 "symbol": "SHL.DE",
 "name": "Siemens Healthineers AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 46596625
+"turnover": 45522584
 },
 "EOAN.DE": {
 "symbol": "EOAN.DE",
 "name": "E.ON SE",
 "country": "de",
 "currency": "EUR",
-"turnover": 76161276
+"turnover": 73933914
 },
 "RWE.DE": {
 "symbol": "RWE.DE",
 "name": "RWE Aktiengesellschaft",
 "country": "de",
 "currency": "EUR",
-"turnover": 77194739
+"turnover": 74636927
 },
 "BAS.DE": {
 "symbol": "BAS.DE",
 "name": "BASF SE",
 "country": "de",
 "currency": "EUR",
-"turnover": 100748424
+"turnover": 96983635
 },
 "P911.DE": {
 "symbol": "P911.DE",
 "name": "Dr. Ing. h.c. F. Porsche AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 26455942
+"turnover": 25447337
 },
 "RHM.DE": {
 "symbol": "RHM.DE",
 "name": "Rheinmetall AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 207294598
+"turnover": 214449071
 },
 "MBG.DE": {
 "symbol": "MBG.DE",
 "name": "Mercedes-Benz Group AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 111871605
-},
-"TLX.DE": {
-"symbol": "TLX.DE",
-"name": "Talanx SE",
-"country": "de",
-"currency": "EUR",
-"turnover": 16808555
-},
-"DTG.DE": {
-"symbol": "DTG.DE",
-"name": "Daimler Truck Holding AG",
-"country": "de",
-"currency": "EUR",
-"turnover": 62827410
+"turnover": 109051752
 },
 "CBK.DE": {
 "symbol": "CBK.DE",
 "name": "Commerzbank AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 113857999
+"turnover": 116293969
+},
+"TLX.DE": {
+"symbol": "TLX.DE",
+"name": "Talanx SE",
+"country": "de",
+"currency": "EUR",
+"turnover": 16535684
+},
+"DTG.DE": {
+"symbol": "DTG.DE",
+"name": "Daimler Truck Holding AG",
+"country": "de",
+"currency": "EUR",
+"turnover": 61260104
 },
 "HNR1.DE": {
 "symbol": "HNR1.DE",
 "name": "Hannover Rück SE",
 "country": "de",
 "currency": "EUR",
-"turnover": 45585563
-},
-"BMW.DE": {
-"symbol": "BMW.DE",
-"name": "Bayerische Motoren Werke Aktiengesellschaft",
-"country": "de",
-"currency": "EUR",
-"turnover": 104357219
-},
-"HEN3.DE": {
-"symbol": "HEN3.DE",
-"name": "Henkel AG & Co. KGaA",
-"country": "de",
-"currency": "EUR",
-"turnover": 39947434
+"turnover": 45090832
 },
 "VOW3.DE": {
 "symbol": "VOW3.DE",
 "name": "Volkswagen AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 72783228
+"turnover": 71506612
+},
+"HEN3.DE": {
+"symbol": "HEN3.DE",
+"name": "Henkel AG & Co. KGaA",
+"country": "de",
+"currency": "EUR",
+"turnover": 39363804
+},
+"BMW.DE": {
+"symbol": "BMW.DE",
+"name": "Bayerische Motoren Werke Aktiengesellschaft",
+"country": "de",
+"currency": "EUR",
+"turnover": 98067142
 },
 "HEI.DE": {
 "symbol": "HEI.DE",
 "name": "Heidelberg Materials AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 79981931
+"turnover": 76732308
 },
 "FRE.DE": {
 "symbol": "FRE.DE",
 "name": "Fresenius SE & Co. KGaA",
 "country": "de",
 "currency": "EUR",
-"turnover": 54615052
+"turnover": 51289361
 },
 "ADS.DE": {
 "symbol": "ADS.DE",
 "name": "adidas AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 95187373
+"turnover": 94853868
 },
 "HOT.DE": {
 "symbol": "HOT.DE",
 "name": "HOCHTIEF Aktiengesellschaft",
 "country": "de",
 "currency": "EUR",
-"turnover": 23544783
+"turnover": 22963925
 },
 "SRT3.DE": {
 "symbol": "SRT3.DE",
 "name": "Sartorius Aktiengesellschaft",
 "country": "de",
 "currency": "EUR",
-"turnover": 31364487
+"turnover": 29755712
 },
 "8TRA.DE": {
 "symbol": "8TRA.DE",
 "name": "Traton SE",
 "country": "de",
 "currency": "EUR",
-"turnover": 5192750
+"turnover": 5109883
 },
 "MTX.DE": {
 "symbol": "MTX.DE",
 "name": "MTU Aero Engines AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 59224254
+"turnover": 58196603
 },
 "KBX.DE": {
 "symbol": "KBX.DE",
 "name": "Knorr-Bremse AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 19957576
+"turnover": 19549066
 },
 "BEI.DE": {
 "symbol": "BEI.DE",
 "name": "Beiersdorf Aktiengesellschaft",
 "country": "de",
 "currency": "EUR",
-"turnover": 30144353
+"turnover": 29018782
 },
 "CON.DE": {
 "symbol": "CON.DE",
 "name": "Continental Aktiengesellschaft",
 "country": "de",
 "currency": "EUR",
-"turnover": 38082721
+"turnover": 37252856
 },
 "VNA.DE": {
 "symbol": "VNA.DE",
 "name": "Vonovia SE",
 "country": "de",
 "currency": "EUR",
-"turnover": 73404551
+"turnover": 70829117
 },
 "DWS.DE": {
 "symbol": "DWS.DE",
 "name": "DWS Group GmbH & Co. KGaA",
 "country": "de",
 "currency": "EUR",
-"turnover": 6187561
+"turnover": 6162017
 },
 "SY1.DE": {
 "symbol": "SY1.DE",
 "name": "Symrise AG",
 "country": "de",
 "currency": "EUR",
-"turnover": 40229995
+"turnover": 39689625
 },
 "DHER.DE": {
 "symbol": "DHER.DE",
 "name": "Delivery Hero SE",
 "country": "de",
 "currency": "EUR",
-"turnover": 13972938
+"turnover": 13309841
+},
+"G1A.DE": {
+"symbol": "G1A.DE",
+"name": "GEA Group Aktiengesellschaft",
+"country": "de",
+"currency": "EUR",
+"turnover": 29298540
+},
+"HAG.DE": {
+"symbol": "HAG.DE",
+"name": "Hensoldt AG",
+"country": "de",
+"currency": "EUR",
+"turnover": 27177296
 },
 "OR.PA": {
 "symbol": "OR.PA",
 "name": "L'Oréal S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 183423497
+"turnover": 174521667
 },
 "MC.PA": {
 "symbol": "MC.PA",
 "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
 "country": "fr",
 "currency": "EUR",
-"turnover": 242783530
+"turnover": 229693919
 },
 "TTE.PA": {
 "symbol": "TTE.PA",
 "name": "TotalEnergies SE",
 "country": "fr",
 "currency": "EUR",
-"turnover": 313995070
+"turnover": 306636279
 },
 "AIR.PA": {
 "symbol": "AIR.PA",
 "name": "Airbus SE",
 "country": "fr",
 "currency": "EUR",
-"turnover": 250046588
+"turnover": 235427211
 },
 "SU.PA": {
 "symbol": "SU.PA",
 "name": "Schneider Electric S.E.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 312544986
+"turnover": 307962142
 },
 "SAF.PA": {
 "symbol": "SAF.PA",
 "name": "Safran SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 220352691
+"turnover": 209139790
 },
 "RMS.PA": {
 "symbol": "RMS.PA",
 "name": "Hermès International Société en commandite par actions",
 "country": "fr",
 "currency": "EUR",
-"turnover": 124784981
+"turnover": 118320475
 },
 "SAN.PA": {
 "symbol": "SAN.PA",
 "name": "Sanofi",
 "country": "fr",
 "currency": "EUR",
-"turnover": 302524645
+"turnover": 291254888
 },
 "AI.PA": {
 "symbol": "AI.PA",
 "name": "L'Air Liquide S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 189823236
+"turnover": 182211227
 },
 "BNP.PA": {
 "symbol": "BNP.PA",
 "name": "BNP Paribas SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 245302012
+"turnover": 236582887
 },
 "CS.PA": {
 "symbol": "CS.PA",
 "name": "AXA SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 161667764
+"turnover": 153352104
 },
 "EL.PA": {
 "symbol": "EL.PA",
 "name": "EssilorLuxottica Société anonyme",
 "country": "fr",
 "currency": "EUR",
-"turnover": 139116646
+"turnover": 130971451
 },
 "ENGI.PA": {
 "symbol": "ENGI.PA",
 "name": "Engie SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 120973961
+"turnover": 115000457
 },
 "DG.PA": {
 "symbol": "DG.PA",
 "name": "Vinci SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 115808767
+"turnover": 108593500
 },
 "HO.PA": {
 "symbol": "HO.PA",
 "name": "Thales S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 85681280
+"turnover": 84362259
 },
 "GLE.PA": {
 "symbol": "GLE.PA",
 "name": "Société Générale Société anonyme",
 "country": "fr",
 "currency": "EUR",
-"turnover": 154570792
+"turnover": 150390186
 },
 "ACA.PA": {
 "symbol": "ACA.PA",
 "name": "Crédit Agricole S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 94165687
+"turnover": 92326386
 },
 "ORA.PA": {
 "symbol": "ORA.PA",
 "name": "Orange S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 95599639
+"turnover": 90175524
 },
 "BN.PA": {
 "symbol": "BN.PA",
 "name": "Danone S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 108595888
+"turnover": 102731400
 },
 "LR.PA": {
 "symbol": "LR.PA",
 "name": "Legrand SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 97595766
+"turnover": 92424268
 },
 "SGO.PA": {
 "symbol": "SGO.PA",
 "name": "Compagnie de Saint-Gobain S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 88432806
+"turnover": 83518843
 },
 "DSY.PA": {
 "symbol": "DSY.PA",
 "name": "Dassault Systèmes SE",
 "country": "fr",
 "currency": "EUR",
-"turnover": 57134091
+"turnover": 55500971
 },
 "AM.PA": {
 "symbol": "AM.PA",
 "name": "Dassault Aviation société anonyme",
 "country": "fr",
 "currency": "EUR",
-"turnover": 22373131
+"turnover": 21387388
 },
 "PUB.PA": {
 "symbol": "PUB.PA",
 "name": "Publicis Groupe S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 56247697
+"turnover": 52957432
 },
 "VIE.PA": {
 "symbol": "VIE.PA",
 "name": "Veolia Environnement SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 64598323
+"turnover": 60607734
 },
 "DIM.PA": {
 "symbol": "DIM.PA",
 "name": "Sartorius Stedim Biotech S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 21754782
+"turnover": 20261980
 },
 "ML.PA": {
 "symbol": "ML.PA",
 "name": "Compagnie Générale des Établissements Michelin Société en commandite par actions",
 "country": "fr",
 "currency": "EUR",
-"turnover": 55859899
+"turnover": 53343786
 },
 "CAP.PA": {
 "symbol": "CAP.PA",
 "name": "Capgemini SE",
 "country": "fr",
 "currency": "EUR",
-"turnover": 80153228
+"turnover": 78167221
 },
 "AMUN.PA": {
 "symbol": "AMUN.PA",
 "name": "Amundi S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 16458111
+"turnover": 15818889
 },
 "EN.PA": {
 "symbol": "EN.PA",
 "name": "Bouygues SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 37854959
-},
-"KER.PA": {
-"symbol": "KER.PA",
-"name": "Kering SA",
-"country": "fr",
-"currency": "EUR",
-"turnover": 70865461
+"turnover": 35929612
 },
 "ENX.PA": {
 "symbol": "ENX.PA",
 "name": "Euronext N.V.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 52284156
+"turnover": 51183214
+},
+"KER.PA": {
+"symbol": "KER.PA",
+"name": "Kering SA",
+"country": "fr",
+"currency": "EUR",
+"turnover": 67985948
 },
 "RI.PA": {
 "symbol": "RI.PA",
 "name": "Pernod Ricard SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 58249833
+"turnover": 55252807
 },
 "ERF.PA": {
 "symbol": "ERF.PA",
 "name": "Eurofins Scientific SE",
 "country": "fr",
 "currency": "EUR",
-"turnover": 30713505
-},
-"IPN.PA": {
-"symbol": "IPN.PA",
-"name": "Ipsen S.A.",
-"country": "fr",
-"currency": "EUR",
-"turnover": 21325625
+"turnover": 28990049
 },
 "BVI.PA": {
 "symbol": "BVI.PA",
 "name": "Bureau Veritas SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 40575608
+"turnover": 39226864
+},
+"IPN.PA": {
+"symbol": "IPN.PA",
+"name": "Ipsen S.A.",
+"country": "fr",
+"currency": "EUR",
+"turnover": 19936035
 },
 "URW.PA": {
 "symbol": "URW.PA",
 "name": "Unibail-Rodamco-Westfield SE",
 "country": "fr",
 "currency": "EUR",
-"turnover": 32020438
+"turnover": 30220313
 },
 "ADP.PA": {
 "symbol": "ADP.PA",
 "name": "Aeroports de Paris SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 19141218
-},
-"LI.PA": {
-"symbol": "LI.PA",
-"name": "Klépierre SA",
-"country": "fr",
-"currency": "EUR",
-"turnover": 25023509
-},
-"AC.PA": {
-"symbol": "AC.PA",
-"name": "Accor SA",
-"country": "fr",
-"currency": "EUR",
-"turnover": 43151750
-},
-"GET.PA": {
-"symbol": "GET.PA",
-"name": "Getlink SE",
-"country": "fr",
-"currency": "EUR",
-"turnover": 16782003
+"turnover": 17650048
 },
 "BIM.PA": {
 "symbol": "BIM.PA",
 "name": "bioMérieux S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 17757387
+"turnover": 17154072
+},
+"LI.PA": {
+"symbol": "LI.PA",
+"name": "Klépierre SA",
+"country": "fr",
+"currency": "EUR",
+"turnover": 23463015
 },
 "BOL.PA": {
 "symbol": "BOL.PA",
 "name": "Bolloré SE",
 "country": "fr",
 "currency": "EUR",
-"turnover": 6484333
+"turnover": 5744695
+},
+"GET.PA": {
+"symbol": "GET.PA",
+"name": "Getlink SE",
+"country": "fr",
+"currency": "EUR",
+"turnover": 15589594
+},
+"AC.PA": {
+"symbol": "AC.PA",
+"name": "Accor SA",
+"country": "fr",
+"currency": "EUR",
+"turnover": 41352168
 },
 "FGR.PA": {
 "symbol": "FGR.PA",
 "name": "Eiffage SA",
 "country": "fr",
 "currency": "EUR",
-"turnover": 32364845
+"turnover": 30286588
 },
 "RXL.PA": {
 "symbol": "RXL.PA",
 "name": "Rexel S.A.",
 "country": "fr",
 "currency": "EUR",
-"turnover": 27232024
+"turnover": 26112358
 },
 "INGA.AS": {
 "symbol": "INGA.AS",
 "name": "ING Groep N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 202231471
+"turnover": 198304029
 },
 "PRX.AS": {
 "symbol": "PRX.AS",
 "name": "Prosus N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 134083815
+"turnover": 127941145
 },
 "HEIA.AS": {
 "symbol": "HEIA.AS",
 "name": "Heineken N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 62051513
+"turnover": 58949023
 },
 "MT.AS": {
 "symbol": "MT.AS",
 "name": "ArcelorMittal S.A.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 95898135
+"turnover": 90834785
 },
 "UMG.AS": {
 "symbol": "UMG.AS",
 "name": "Universal Music Group N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 49192631
+"turnover": 46979903
 },
 "AD.AS": {
 "symbol": "AD.AS",
 "name": "Koninklijke Ahold Delhaize N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 92058851
+"turnover": 86622191
 },
 "ABN.AS": {
 "symbol": "ABN.AS",
 "name": "ABN AMRO Bank N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 83021452
+"turnover": 80597179
 },
 "ASM.AS": {
 "symbol": "ASM.AS",
 "name": "ASM International NV",
 "country": "nl",
 "currency": "EUR",
-"turnover": 131681889
+"turnover": 129401126
 },
 "DSFIR.AS": {
 "symbol": "DSFIR.AS",
 "name": "DSM-Firmenich AG",
 "country": "nl",
 "currency": "EUR",
-"turnover": 73587093
+"turnover": 69593955
 },
 "ADYEN.AS": {
 "symbol": "ADYEN.AS",
 "name": "Adyen N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 116727763
+"turnover": 112927241
 },
 "PHIA.AS": {
 "symbol": "PHIA.AS",
 "name": "Koninklijke Philips N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 57405240
+"turnover": 55012100
 },
 "EXO.AS": {
 "symbol": "EXO.AS",
 "name": "Exor N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 21830641
+"turnover": 20898739
 },
 "NN.AS": {
 "symbol": "NN.AS",
 "name": "NN Group N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 54443316
+"turnover": 53495187
 },
 "WKL.AS": {
 "symbol": "WKL.AS",
 "name": "Wolters Kluwer N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 103966206
+"turnover": 99197688
 },
 "KPN.AS": {
 "symbol": "KPN.AS",
 "name": "Koninklijke KPN N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 63188626
+"turnover": 61005404
 },
 "ASRNL.AS": {
 "symbol": "ASRNL.AS",
 "name": "ASR Nederland N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 40172589
+"turnover": 39078877
 },
 "CVC.AS": {
 "symbol": "CVC.AS",
 "name": "CVC Capital Partners plc",
 "country": "nl",
 "currency": "EUR",
-"turnover": 15167012
+"turnover": 14508689
 },
 "AGN.AS": {
 "symbol": "AGN.AS",
 "name": "Aegon Ltd.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 40537402
+"turnover": 39551110
 },
 "AKZA.AS": {
 "symbol": "AKZA.AS",
 "name": "Akzo Nobel N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 42616879
+"turnover": 40950843
 },
 "MICC.AS": {
 "symbol": "MICC.AS",
 "name": "The Magnum Ice Cream Company N.V.",
 "country": "nl",
 "currency": "EUR",
-"turnover": 21197398
+"turnover": 19889123
 },
 "ROP.SW": {
 "symbol": "ROP.SW",
 "name": "Roche Holding AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 496569193
+"turnover": 482019064
 },
 "NOVN.SW": {
 "symbol": "NOVN.SW",
 "name": "Novartis AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 491265796
+"turnover": 475522276
 },
 "NESN.SW": {
 "symbol": "NESN.SW",
 "name": "Nestlé S.A.",
 "country": "ch",
 "currency": "CHF",
-"turnover": 351648335
+"turnover": 342564763
 },
 "ABBN.SW": {
 "symbol": "ABBN.SW",
 "name": "ABB Ltd",
 "country": "ch",
 "currency": "CHF",
-"turnover": 240433867
+"turnover": 240212845
 },
 "UBSG.SW": {
 "symbol": "UBSG.SW",
 "name": "UBS Group AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 231314371
+"turnover": 226202029
 },
 "ZURN.SW": {
 "symbol": "ZURN.SW",
 "name": "Zurich Insurance Group AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 222841600
+"turnover": 218781448
 },
 "CFR.SW": {
 "symbol": "CFR.SW",
 "name": "Compagnie Financière Richemont SA",
 "country": "ch",
 "currency": "CHF",
-"turnover": 167543292
+"turnover": 164110193
 },
 "LONN.SW": {
 "symbol": "LONN.SW",
 "name": "Lonza Group AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 112742885
+"turnover": 112393869
 },
 "SREN.SW": {
 "symbol": "SREN.SW",
 "name": "Swiss Re AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 136324442
+"turnover": 136086942
 },
 "GALD.SW": {
 "symbol": "GALD.SW",
 "name": "Galderma Group AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 103477782
+"turnover": 97801499
 },
 "HOLN.SW": {
 "symbol": "HOLN.SW",
 "name": "Holcim AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 100873732
+"turnover": 95747587
 },
 "GIVN.SW": {
 "symbol": "GIVN.SW",
 "name": "Givaudan SA",
 "country": "ch",
 "currency": "CHF",
-"turnover": 83991097
+"turnover": 83606433
 },
 "SCMN.SW": {
 "symbol": "SCMN.SW",
 "name": "Swisscom AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 54007603
+"turnover": 51950796
 },
 "SDZ.SW": {
 "symbol": "SDZ.SW",
 "name": "Sandoz Group AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 94785686
+"turnover": 89283115
 },
 "SCHP.SW": {
 "symbol": "SCHP.SW",
 "name": "Schindler Holding AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 33067254
+"turnover": 32200563
 },
 "SIKA.SW": {
 "symbol": "SIKA.SW",
 "name": "Sika AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 78212457
+"turnover": 76525987
 },
 "SLHN.SW": {
 "symbol": "SLHN.SW",
 "name": "Swiss Life Holding AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 61482261
+"turnover": 60860623
 },
 "KNIN.SW": {
 "symbol": "KNIN.SW",
 "name": "Kuehne + Nagel International AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 43484607
+"turnover": 42079312
 },
 "HBAN.SW": {
 "symbol": "HBAN.SW",
 "name": "Helvetia Baloise Holding AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 32404137
+"turnover": 31447460
 },
 "SGSN.SW": {
 "symbol": "SGSN.SW",
 "name": "SGS SA",
 "country": "ch",
 "currency": "CHF",
-"turnover": 43921209
+"turnover": 43040009
 },
 "AMRZ.SW": {
 "symbol": "AMRZ.SW",
 "name": "Amrize AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 63110560
-},
-"LISP.SW": {
-"symbol": "LISP.SW",
-"name": "Chocoladefabriken Lindt & Sprüngli AG",
-"country": "ch",
-"currency": "CHF",
-"turnover": 38419278
+"turnover": 61409342
 },
 "STMN.SW": {
 "symbol": "STMN.SW",
 "name": "Straumann Holding AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 53316050
+"turnover": 51473510
+},
+"LISP.SW": {
+"symbol": "LISP.SW",
+"name": "Chocoladefabriken Lindt & Sprüngli AG",
+"country": "ch",
+"currency": "CHF",
+"turnover": 34695766
 },
 "SOON.SW": {
 "symbol": "SOON.SW",
 "name": "Sonova Holding AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 51341811
+"turnover": 50024286
 },
 "GEBN.SW": {
 "symbol": "GEBN.SW",
 "name": "Geberit AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 47603230
+"turnover": 46275547
 },
 "EMSN.SW": {
 "symbol": "EMSN.SW",
 "name": "EMS-CHEMIE HOLDING AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 13937381
+"turnover": 13454800
 },
 "PGHN.SW": {
 "symbol": "PGHN.SW",
 "name": "Partners Group Holding AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 83377348
+"turnover": 80166390
 },
 "VACN.SW": {
 "symbol": "VACN.SW",
 "name": "VAT Group AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 49622675
+"turnover": 49456375
 },
 "BAER.SW": {
 "symbol": "BAER.SW",
 "name": "Julius Bär Gruppe AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 42004687
+"turnover": 40689093
 },
 "LOGN.SW": {
 "symbol": "LOGN.SW",
 "name": "Logitech International S.A.",
 "country": "ch",
 "currency": "CHF",
-"turnover": 68471897
+"turnover": 69023673
 },
 "UHR.SW": {
 "symbol": "UHR.SW",
 "name": "The Swatch Group AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 25366194
+"turnover": 24279582
 },
 "BCVN.SW": {
 "symbol": "BCVN.SW",
 "name": "Banque Cantonale Vaudoise",
 "country": "ch",
 "currency": "CHF",
-"turnover": 6866383
+"turnover": 6691001
 },
 "SPSN.SW": {
 "symbol": "SPSN.SW",
 "name": "Swiss Prime Site AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 20162754
+"turnover": 19420172
 },
 "BEAN.SW": {
 "symbol": "BEAN.SW",
 "name": "BELIMO Holding AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 18063210
+"turnover": 17618395
 },
 "BARN.SW": {
 "symbol": "BARN.SW",
 "name": "Barry Callebaut AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 18880007
-},
-"VZN.SW": {
-"symbol": "VZN.SW",
-"name": "VZ Holding AG",
-"country": "ch",
-"currency": "CHF",
-"turnover": 5125060
-},
-"PSPN.SW": {
-"symbol": "PSPN.SW",
-"name": "PSP Swiss Property AG",
-"country": "ch",
-"currency": "CHF",
-"turnover": 12247107
+"turnover": 18427958
 },
 "ACLN.SW": {
 "symbol": "ACLN.SW",
 "name": "Accelleron Industries AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 20229258
+"turnover": 19871305
+},
+"PSPN.SW": {
+"symbol": "PSPN.SW",
+"name": "PSP Swiss Property AG",
+"country": "ch",
+"currency": "CHF",
+"turnover": 12072457
 },
 "AVOL.SW": {
 "symbol": "AVOL.SW",
 "name": "Avolta AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 12341914
+"turnover": 11894983
 },
 "YPSN.SW": {
 "symbol": "YPSN.SW",
 "name": "Ypsomed Holding AG",
 "country": "ch",
 "currency": "CHF",
-"turnover": 9838243
+"turnover": 9750763
+},
+"SUN.SW": {
+"symbol": "SUN.SW",
+"name": "Sulzer AG",
+"country": "ch",
+"currency": "CHF",
+"turnover": 9324077
 },
 "7203.T": {
 "symbol": "7203.T",
 "name": "Toyota Motor Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 525144067
+"turnover": 508426418
 },
 "8306.T": {
 "symbol": "8306.T",
 "name": "Mitsubishi UFJ Financial Group, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 693092672
+"turnover": 663457219
 },
 "6501.T": {
 "symbol": "6501.T",
 "name": "Hitachi, Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 446642250
+"turnover": 436162804
 },
 "9984.T": {
 "symbol": "9984.T",
 "name": "SoftBank Group Corp.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 2036009900
+"turnover": 1989335084
 },
 "6758.T": {
 "symbol": "6758.T",
 "name": "Sony Group Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 455622809
+"turnover": 437261620
 },
 "9983.T": {
 "symbol": "9983.T",
 "name": "Fast Retailing Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 576834102
+"turnover": 556152022
 },
 "6098.T": {
 "symbol": "6098.T",
 "name": "Recruit Holdings Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 436423120
+"turnover": 423689784
 },
 "8316.T": {
 "symbol": "8316.T",
 "name": "Sumitomo Mitsui Financial Group, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 408525712
+"turnover": 389258564
 },
 "6857.T": {
 "symbol": "6857.T",
 "name": "Advantest Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 3278741059
-},
-"6861.T": {
-"symbol": "6861.T",
-"name": "Keyence Corporation",
-"country": "jp",
-"currency": "JPY",
-"turnover": 293541732
+"turnover": 3234745355
 },
 "8058.T": {
 "symbol": "8058.T",
 "name": "Mitsubishi Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 288784419
+"turnover": 289267977
 },
-"8035.T": {
-"symbol": "8035.T",
-"name": "Tokyo Electron Limited",
+"6861.T": {
+"symbol": "6861.T",
+"name": "Keyence Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 961599664
+"turnover": 276510300
 },
 "8411.T": {
 "symbol": "8411.T",
 "name": "Mizuho Financial Group, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 445908730
+"turnover": 423253484
+},
+"8035.T": {
+"symbol": "8035.T",
+"name": "Tokyo Electron Limited",
+"country": "jp",
+"currency": "JPY",
+"turnover": 930935503
 },
 "8766.T": {
 "symbol": "8766.T",
 "name": "Tokio Marine Holdings, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 313556275
+"turnover": 306187590
 },
 "8001.T": {
 "symbol": "8001.T",
 "name": "ITOCHU Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 222404253
+"turnover": 211736775
 },
 "9432.T": {
 "symbol": "9432.T",
 "name": "NTT, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 215673080
+"turnover": 215388017
 },
 "285A.T": {
 "symbol": "285A.T",
 "name": "Kioxia Holdings Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 6154533609
+"turnover": 6445652047
 },
 "8031.T": {
 "symbol": "8031.T",
 "name": "Mitsui & Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 188577939
-},
-"4519.T": {
-"symbol": "4519.T",
-"name": "Chugai Pharmaceutical Co., Ltd.",
-"country": "jp",
-"currency": "JPY",
-"turnover": 136540466
+"turnover": 187935825
 },
 "7011.T": {
 "symbol": "7011.T",
 "name": "Mitsubishi Heavy Industries, Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 484267377
+"turnover": 488595179
+},
+"4519.T": {
+"symbol": "4519.T",
+"name": "Chugai Pharmaceutical Co., Ltd.",
+"country": "jp",
+"currency": "JPY",
+"turnover": 119996085
 },
 "4502.T": {
 "symbol": "4502.T",
 "name": "Takeda Pharmaceutical Company Limited",
 "country": "jp",
 "currency": "JPY",
-"turnover": 217222313
-},
-"6503.T": {
-"symbol": "6503.T",
-"name": "Mitsubishi Electric Corporation",
-"country": "jp",
-"currency": "JPY",
-"turnover": 237286622
+"turnover": 209423070
 },
 "7974.T": {
 "symbol": "7974.T",
 "name": "Nintendo Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 531004606
+"turnover": 544116578
 },
 "2914.T": {
 "symbol": "2914.T",
 "name": "Japan Tobacco Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 298570819
+"turnover": 300129189
+},
+"6503.T": {
+"symbol": "6503.T",
+"name": "Mitsubishi Electric Corporation",
+"country": "jp",
+"currency": "JPY",
+"turnover": 230161487
 },
 "9433.T": {
 "symbol": "9433.T",
 "name": "KDDI Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 178911466
+"turnover": 171907014
 },
 "7182.T": {
 "symbol": "7182.T",
 "name": "JAPAN POST BANK Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 111516473
+"turnover": 106499599
 },
 "4063.T": {
 "symbol": "4063.T",
 "name": "Shin-Etsu Chemical Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 212954914
+"turnover": 202744466
 },
 "6981.T": {
 "symbol": "6981.T",
 "name": "Murata Manufacturing Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 735783092
-},
-"7741.T": {
-"symbol": "7741.T",
-"name": "HOYA Corporation",
-"country": "jp",
-"currency": "JPY",
-"turnover": 179605256
-},
-"8053.T": {
-"symbol": "8053.T",
-"name": "Sumitomo Corporation",
-"country": "jp",
-"currency": "JPY",
-"turnover": 105759066
+"turnover": 693403794
 },
 "6701.T": {
 "symbol": "6701.T",
 "name": "NEC Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 264861408
+"turnover": 279186223
+},
+"7741.T": {
+"symbol": "7741.T",
+"name": "HOYA Corporation",
+"country": "jp",
+"currency": "JPY",
+"turnover": 165830061
+},
+"8053.T": {
+"symbol": "8053.T",
+"name": "Sumitomo Corporation",
+"country": "jp",
+"currency": "JPY",
+"turnover": 105616888
 },
 "8002.T": {
 "symbol": "8002.T",
 "name": "Marubeni Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 125235871
+"turnover": 118489904
 },
 "8725.T": {
 "symbol": "8725.T",
 "name": "MS&AD Insurance Group Holdings, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 149562732
+"turnover": 146697145
 },
 "7267.T": {
 "symbol": "7267.T",
 "name": "Honda Motor Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 168138556
+"turnover": 170422782
 },
 "6702.T": {
 "symbol": "6702.T",
 "name": "Fujitsu Limited",
 "country": "jp",
 "currency": "JPY",
-"turnover": 210836231
+"turnover": 213124507
 },
 "6752.T": {
 "symbol": "6752.T",
 "name": "Panasonic Holdings Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 214401143
-},
-"4578.T": {
-"symbol": "4578.T",
-"name": "Otsuka Holdings Co., Ltd.",
-"country": "jp",
-"currency": "JPY",
-"turnover": 91433792
-},
-"6367.T": {
-"symbol": "6367.T",
-"name": "Daikin Industries,Ltd.",
-"country": "jp",
-"currency": "JPY",
-"turnover": 159921876
+"turnover": 214705616
 },
 "8750.T": {
 "symbol": "8750.T",
 "name": "Daiichi Life Group, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 102021097
+"turnover": 98508634
 },
 "8630.T": {
 "symbol": "8630.T",
 "name": "Sompo Holdings, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 121016019
+"turnover": 126727160
+},
+"4578.T": {
+"symbol": "4578.T",
+"name": "Otsuka Holdings Co., Ltd.",
+"country": "jp",
+"currency": "JPY",
+"turnover": 85510300
+},
+"6367.T": {
+"symbol": "6367.T",
+"name": "Daikin Industries,Ltd.",
+"country": "jp",
+"currency": "JPY",
+"turnover": 152910743
 },
 "6178.T": {
 "symbol": "6178.T",
 "name": "Japan Post Holdings Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 65443889
+"turnover": 62947488
 },
 "8015.T": {
 "symbol": "8015.T",
 "name": "Toyota Tsusho Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 89392905
-},
-"6954.T": {
-"symbol": "6954.T",
-"name": "Fanuc Corporation",
-"country": "jp",
-"currency": "JPY",
-"turnover": 225345337
+"turnover": 86871634
 },
 "8591.T": {
 "symbol": "8591.T",
 "name": "ORIX Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 124638938
+"turnover": 123888430
+},
+"6954.T": {
+"symbol": "6954.T",
+"name": "Fanuc Corporation",
+"country": "jp",
+"currency": "JPY",
+"turnover": 222704255
 },
 "4661.T": {
 "symbol": "4661.T",
 "name": "Oriental Land Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 115691672
+"turnover": 108978740
 },
 "4568.T": {
 "symbol": "4568.T",
 "name": "Daiichi Sankyo Company, Limited",
 "country": "jp",
 "currency": "JPY",
-"turnover": 139166395
+"turnover": 132296313
 },
 "6301.T": {
 "symbol": "6301.T",
 "name": "Komatsu Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 125122530
+"turnover": 118364365
 },
 "5108.T": {
 "symbol": "5108.T",
 "name": "Bridgestone Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 102746764
+"turnover": 96275812
 },
 "6902.T": {
 "symbol": "6902.T",
 "name": "DENSO Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 118063923
-},
-"8802.T": {
-"symbol": "8802.T",
-"name": "Mitsubishi Estate Co., Ltd.",
-"country": "jp",
-"currency": "JPY",
-"turnover": 129397942
+"turnover": 122163398
 },
 "3382.T": {
 "symbol": "3382.T",
 "name": "Seven & i Holdings Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 124096294
+"turnover": 120508418
 },
-"4901.T": {
-"symbol": "4901.T",
-"name": "FUJIFILM Holdings Corporation",
+"8802.T": {
+"symbol": "8802.T",
+"name": "Mitsubishi Estate Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 105741015
+"turnover": 126839451
 },
 "6762.T": {
 "symbol": "6762.T",
 "name": "TDK Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 208917633
+"turnover": 209815894
+},
+"4901.T": {
+"symbol": "4901.T",
+"name": "FUJIFILM Holdings Corporation",
+"country": "jp",
+"currency": "JPY",
+"turnover": 102918458
 },
 "6146.T": {
 "symbol": "6146.T",
 "name": "Disco Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 611278538
+"turnover": 611662197
 },
 "5802.T": {
 "symbol": "5802.T",
 "name": "Sumitomo Electric Industries, Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 247580630
+"turnover": 243256546
 },
 "4503.T": {
 "symbol": "4503.T",
 "name": "Astellas Pharma Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 109100714
-},
-"6723.T": {
-"symbol": "6723.T",
-"name": "Renesas Electronics Corporation",
-"country": "jp",
-"currency": "JPY",
-"turnover": 221720577
+"turnover": 104194614
 },
 "7832.T": {
 "symbol": "7832.T",
 "name": "BANDAI NAMCO Holdings Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 122973252
+"turnover": 118712096
 },
 "9020.T": {
 "symbol": "9020.T",
 "name": "East Japan Railway Company",
 "country": "jp",
 "currency": "JPY",
-"turnover": 81558284
+"turnover": 77839853
+},
+"6723.T": {
+"symbol": "6723.T",
+"name": "Renesas Electronics Corporation",
+"country": "jp",
+"currency": "JPY",
+"turnover": 215565243
 },
 "8309.T": {
 "symbol": "8309.T",
 "name": "Sumitomo Mitsui Trust Group, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 103828554
+"turnover": 99074833
 },
 "8801.T": {
 "symbol": "8801.T",
 "name": "Mitsui Fudosan Co., Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 102683403
+"turnover": 99468441
 },
 "9766.T": {
 "symbol": "9766.T",
 "name": "Konami Group Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 140920101
+"turnover": 140253463
 },
 "8308.T": {
 "symbol": "8308.T",
 "name": "Resona Holdings, Inc.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 124106069
+"turnover": 120823849
 },
 "7269.T": {
 "symbol": "7269.T",
 "name": "Suzuki Motor Corporation",
 "country": "jp",
 "currency": "JPY",
-"turnover": 108630766
-},
-"9022.T": {
-"symbol": "9022.T",
-"name": "Central Japan Railway Company",
-"country": "jp",
-"currency": "JPY",
-"turnover": 75412004
-},
-"7751.T": {
-"symbol": "7751.T",
-"name": "Canon Inc.",
-"country": "jp",
-"currency": "JPY",
-"turnover": 106112474
-},
-"8604.T": {
-"symbol": "8604.T",
-"name": "Nomura Holdings, Inc.",
-"country": "jp",
-"currency": "JPY",
-"turnover": 87198952
+"turnover": 103425958
 },
 "4307.T": {
 "symbol": "4307.T",
 "name": "Nomura Research Institute, Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 130280492
+"turnover": 133430813
 },
-"6273.T": {
-"symbol": "6273.T",
-"name": "SMC Corporation",
+"9022.T": {
+"symbol": "9022.T",
+"name": "Central Japan Railway Company",
 "country": "jp",
 "currency": "JPY",
-"turnover": 139276302
+"turnover": 72158721
 },
-"4543.T": {
-"symbol": "4543.T",
-"name": "Terumo Corporation",
+"5803.T": {
+"symbol": "5803.T",
+"name": "Fujikura Ltd.",
 "country": "jp",
 "currency": "JPY",
-"turnover": 106201736
+"turnover": 764120237
+},
+"8604.T": {
+"symbol": "8604.T",
+"name": "Nomura Holdings, Inc.",
+"country": "jp",
+"currency": "JPY",
+"turnover": 83002547
+},
+"7751.T": {
+"symbol": "7751.T",
+"name": "Canon Inc.",
+"country": "jp",
+"currency": "JPY",
+"turnover": 102785768
+},
+"2802.T": {
+"symbol": "2802.T",
+"name": "Ajinomoto Co., Inc.",
+"country": "jp",
+"currency": "JPY",
+"turnover": 97775425
 },
 "601398.SS": {
 "symbol": "601398.SS",
 "name": "Industrial and Commercial Bank of China Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 528784610
+"turnover": 531608416
 },
 "601288.SS": {
 "symbol": "601288.SS",
 "name": "Agricultural Bank of China Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 412515956
+"turnover": 424642998
 },
 "688825.SS": {
 "symbol": "688825.SS",
 "name": "CXMT Corporation",
 "country": "cn",
 "currency": "CNY",
-"turnover": 1680195598
+"turnover": 1578156044
 },
 "601857.SS": {
 "symbol": "601857.SS",
 "name": "PetroChina Company Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 297344217
+"turnover": 296408362
 },
 "600941.SS": {
 "symbol": "600941.SS",
 "name": "China Mobile Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 203791026
+"turnover": 209275816
 },
 "601988.SS": {
 "symbol": "601988.SS",
 "name": "Bank of China Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 300414130
+"turnover": 301862814
 },
 "600519.SS": {
 "symbol": "600519.SS",
 "name": "Kweichow Moutai Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 916771657
+"turnover": 923955214
 },
 "600938.SS": {
 "symbol": "600938.SS",
 "name": "CNOOC Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 211123822
+"turnover": 215579742
 },
 "601088.SS": {
 "symbol": "601088.SS",
 "name": "China Shenhua Energy Company Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 266554364
+"turnover": 267567172
 },
 "600036.SS": {
 "symbol": "600036.SS",
 "name": "China Merchants Bank Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 598411803
+"turnover": 621664485
 },
 "601318.SS": {
 "symbol": "601318.SS",
 "name": "Ping An Insurance (Group) Company of China, Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 523932526
-},
-"688981.SS": {
-"symbol": "688981.SS",
-"name": "Semiconductor Manufacturing International Corporation",
-"country": "cn",
-"currency": "CNY",
-"turnover": 741555066
+"turnover": 537461051
 },
 "300750.SZ": {
 "symbol": "300750.SZ",
 "name": "Contemporary Amperex Technology Co., Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 1483311025
+"turnover": 1537247651
+},
+"688981.SS": {
+"symbol": "688981.SS",
+"name": "Semiconductor Manufacturing International Corporation",
+"country": "cn",
+"currency": "CNY",
+"turnover": 723613604
 },
 "601328.SS": {
 "symbol": "601328.SS",
 "name": "Bank of Communications Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 288292079
+"turnover": 287234591
 },
 "600900.SS": {
 "symbol": "600900.SS",
 "name": "China Yangtze Power Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 547306283
-},
-"601138.SS": {
-"symbol": "601138.SS",
-"name": "Foxconn Industrial Internet Co., Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 659454900
-},
-"000333.SZ": {
-"symbol": "000333.SZ",
-"name": "Midea Group Co., Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 429799947
+"turnover": 541508949
 },
 "600028.SS": {
 "symbol": "600028.SS",
 "name": "China Petroleum & Chemical Corporation",
 "country": "cn",
 "currency": "CNY",
-"turnover": 205069492
-},
-"601658.SS": {
-"symbol": "601658.SS",
-"name": "Postal Savings Bank of China Co., Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 153402558
-},
-"002594.SZ": {
-"symbol": "002594.SZ",
-"name": "BYD Company Limited",
-"country": "cn",
-"currency": "CNY",
-"turnover": 310230260
+"turnover": 207734846
 },
 "601899.SS": {
 "symbol": "601899.SS",
 "name": "Zijin Mining Group Company Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 764479360
+"turnover": 836444187
+},
+"002594.SZ": {
+"symbol": "002594.SZ",
+"name": "BYD Company Limited",
+"country": "cn",
+"currency": "CNY",
+"turnover": 333441723
+},
+"601138.SS": {
+"symbol": "601138.SS",
+"name": "Foxconn Industrial Internet Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 632918837
+},
+"000333.SZ": {
+"symbol": "000333.SZ",
+"name": "Midea Group Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 420925819
+},
+"601658.SS": {
+"symbol": "601658.SS",
+"name": "Postal Savings Bank of China Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 152212554
 },
 "601728.SS": {
 "symbol": "601728.SS",
 "name": "China Telecom Corporation Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 125775636
-},
-"688256.SS": {
-"symbol": "688256.SS",
-"name": "Cambricon Technologies Corporation Limited",
-"country": "cn",
-"currency": "CNY",
-"turnover": 1446658110
+"turnover": 126882995
 },
 "601998.SS": {
 "symbol": "601998.SS",
 "name": "China CITIC Bank Corporation Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 70048193
+"turnover": 70400440
+},
+"688256.SS": {
+"symbol": "688256.SS",
+"name": "Cambricon Technologies Corporation Limited",
+"country": "cn",
+"currency": "CNY",
+"turnover": 1331787608
 },
 "603259.SS": {
 "symbol": "603259.SS",
 "name": "WuXi AppTec Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 859941406
-},
-"300308.SZ": {
-"symbol": "300308.SZ",
-"name": "Zhongji Innolight Co., Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 2267050732
+"turnover": 854401977
 },
 "688041.SS": {
 "symbol": "688041.SS",
 "name": "Hygon Information Technology Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 672510833
+"turnover": 702334817
 },
 "601166.SS": {
 "symbol": "601166.SS",
 "name": "Industrial Bank Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 307407157
+"turnover": 314918601
+},
+"300308.SZ": {
+"symbol": "300308.SZ",
+"name": "Zhongji Innolight Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 2195806851
 },
 "600030.SS": {
 "symbol": "600030.SS",
 "name": "CITIC Securities Company Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 334600234
-},
-"002475.SZ": {
-"symbol": "002475.SZ",
-"name": "Luxshare Precision Industry Co., Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 587985902
-},
-"002371.SZ": {
-"symbol": "002371.SZ",
-"name": "NAURA Technology Group Co., Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 780353281
+"turnover": 340005164
 },
 "600000.SS": {
 "symbol": "600000.SS",
 "name": "Shanghai Pudong Development Bank Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 117841007
+"turnover": 122529702
 },
-"002415.SZ": {
-"symbol": "002415.SZ",
-"name": "Hangzhou Hikvision Digital Technology Co., Ltd.",
+"002475.SZ": {
+"symbol": "002475.SZ",
+"name": "Luxshare Precision Industry Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 277250234
+"turnover": 594057143
 },
-"688347.SS": {
-"symbol": "688347.SS",
-"name": "Hua Hong Grace Semiconductor Limited",
+"002371.SZ": {
+"symbol": "002371.SZ",
+"name": "NAURA Technology Group Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 606762937
+"turnover": 791008256
 },
 "601319.SS": {
 "symbol": "601319.SS",
 "name": "The People's Insurance Company (Group) of China Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 62664078
+"turnover": 68185203
+},
+"002415.SZ": {
+"symbol": "002415.SZ",
+"name": "Hangzhou Hikvision Digital Technology Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 288449741
+},
+"688347.SS": {
+"symbol": "688347.SS",
+"name": "Hua Hong Grace Semiconductor Limited",
+"country": "cn",
+"currency": "CNY",
+"turnover": 576681944
 },
 "601601.SS": {
 "symbol": "601601.SS",
 "name": "China Pacific Insurance (Group) Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 158002101
+"turnover": 164636916
 },
 "000858.SZ": {
 "symbol": "000858.SZ",
 "name": "Wuliangye Yibin Co.,Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 308299841
-},
-"688836.SS": {
-"symbol": "688836.SS",
-"name": "Yushu Technology Co., Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 525651872
+"turnover": 310745573
 },
 "600276.SS": {
 "symbol": "600276.SS",
 "name": "Jiangsu Hengrui Pharmaceuticals Co.,Ltd",
 "country": "cn",
 "currency": "CNY",
-"turnover": 348339514
-},
-"300059.SZ": {
-"symbol": "300059.SZ",
-"name": "East Money Information Co.,Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 495205891
-},
-"601225.SS": {
-"symbol": "601225.SS",
-"name": "Shaanxi Coal Industry Company Limited",
-"country": "cn",
-"currency": "CNY",
-"turnover": 151103894
+"turnover": 337917752
 },
 "600150.SS": {
 "symbol": "600150.SS",
 "name": "China CSSC Holdings Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 386746523
+"turnover": 399576500
 },
-"601816.SS": {
-"symbol": "601816.SS",
-"name": "Beijing-Shanghai High-Speed Railway Co., Ltd.",
+"601225.SS": {
+"symbol": "601225.SS",
+"name": "Shaanxi Coal Industry Company Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 135746781
+"turnover": 156653088
 },
 "603993.SS": {
 "symbol": "603993.SS",
 "name": "CMOC Group Limited",
 "country": "cn",
 "currency": "CNY",
-"turnover": 301989610
+"turnover": 329634260
+},
+"300059.SZ": {
+"symbol": "300059.SZ",
+"name": "East Money Information Co.,Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 489197705
+},
+"601816.SS": {
+"symbol": "601816.SS",
+"name": "Beijing-Shanghai High-Speed Railway Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 137938076
+},
+"688836.SS": {
+"symbol": "688836.SS",
+"name": "Yushu Technology Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 487532796
 },
 "601211.SS": {
 "symbol": "601211.SS",
 "name": "Guotai Haitong Securities Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 163009340
-},
-"600919.SS": {
-"symbol": "600919.SS",
-"name": "Bank of Jiangsu Co., Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 216506629
-},
-"688820.SS": {
-"symbol": "688820.SS",
-"name": "SJ Semiconductor Corporation",
-"country": "cn",
-"currency": "CNY",
-"turnover": 375204416
-},
-"002714.SZ": {
-"symbol": "002714.SZ",
-"name": "Muyuan Foods Group Co., Ltd.",
-"country": "cn",
-"currency": "CNY",
-"turnover": 242816920
-},
-"688012.SS": {
-"symbol": "688012.SS",
-"name": "Advanced Micro-Fabrication Equipment Inc. China",
-"country": "cn",
-"currency": "CNY",
-"turnover": 811985985
+"turnover": 168081716
 },
 "003816.SZ": {
 "symbol": "003816.SZ",
 "name": "CGN Power Co., Ltd.",
 "country": "cn",
 "currency": "CNY",
-"turnover": 133847843
+"turnover": 143175744
+},
+"600919.SS": {
+"symbol": "600919.SS",
+"name": "Bank of Jiangsu Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 220373276
+},
+"002714.SZ": {
+"symbol": "002714.SZ",
+"name": "Muyuan Foods Group Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 237452048
+},
+"002142.SZ": {
+"symbol": "002142.SZ",
+"name": "Bank of Ningbo Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 184008511
+},
+"000001.SZ": {
+"symbol": "000001.SZ",
+"name": "Ping An Bank Co., Ltd.",
+"country": "cn",
+"currency": "CNY",
+"turnover": 258286443
 },
 "0700.HK": {
 "symbol": "0700.HK",
 "name": "Tencent Holdings Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 1082408502
+"turnover": 1026486383
 },
 "0939.HK": {
 "symbol": "0939.HK",
 "name": "China Construction Bank Corporation",
 "country": "hk",
 "currency": "HKD",
-"turnover": 308139672
+"turnover": 306469201
 },
 "1299.HK": {
 "symbol": "1299.HK",
 "name": "AIA Group Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 254688402
-},
-"1810.HK": {
-"symbol": "1810.HK",
-"name": "Xiaomi Corporation",
-"country": "hk",
-"currency": "HKD",
-"turnover": 496091496
+"turnover": 238186084
 },
 "2628.HK": {
 "symbol": "2628.HK",
 "name": "China Life Insurance Company Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 134062142
+"turnover": 130532184
+},
+"1810.HK": {
+"symbol": "1810.HK",
+"name": "Xiaomi Corporation",
+"country": "hk",
+"currency": "HKD",
+"turnover": 465569621
 },
 "9999.HK": {
 "symbol": "9999.HK",
 "name": "NetEase, Inc.",
 "country": "hk",
 "currency": "HKD",
-"turnover": 184696466
+"turnover": 173963750
 },
 "9633.HK": {
 "symbol": "9633.HK",
 "name": "Nongfu Spring Co., Ltd.",
 "country": "hk",
 "currency": "HKD",
-"turnover": 37998800
+"turnover": 37050067
 },
 "2388.HK": {
 "symbol": "2388.HK",
 "name": "BOC Hong Kong (Holdings) Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 79641182
+"turnover": 78520822
 },
 "0388.HK": {
 "symbol": "0388.HK",
 "name": "Hong Kong Exchanges and Clearing Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 157973459
+"turnover": 152837374
 },
 "3690.HK": {
 "symbol": "3690.HK",
 "name": "Meituan",
 "country": "hk",
 "currency": "HKD",
-"turnover": 325292513
+"turnover": 309182483
 },
 "0267.HK": {
 "symbol": "0267.HK",
 "name": "CITIC Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 24786895
-},
-"0019.HK": {
-"symbol": "0019.HK",
-"name": "Swire Pacific Limited",
-"country": "hk",
-"currency": "HKD",
-"turnover": 14027088
+"turnover": 24893969
 },
 "2328.HK": {
 "symbol": "2328.HK",
 "name": "PICC Property and Casualty Company Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 66944952
+"turnover": 68508090
+},
+"0019.HK": {
+"symbol": "0019.HK",
+"name": "Swire Pacific Limited",
+"country": "hk",
+"currency": "HKD",
+"turnover": 13311859
 },
 "0016.HK": {
 "symbol": "0016.HK",
 "name": "Sun Hung Kai Properties Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 58666974
+"turnover": 54536380
 },
 "2259.HK": {
 "symbol": "2259.HK",
 "name": "Zijin Gold International Company Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 80874461
+"turnover": 76083893
 },
 "0669.HK": {
 "symbol": "0669.HK",
 "name": "Techtronic Industries Company Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 95839845
-},
-"0001.HK": {
-"symbol": "0001.HK",
-"name": "CK Hutchison Holdings Limited",
-"country": "hk",
-"currency": "HKD",
-"turnover": 49621538
+"turnover": 91145748
 },
 "0992.HK": {
 "symbol": "0992.HK",
 "name": "Lenovo Group Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 278091844
+"turnover": 279927138
 },
-"2513.HK": {
-"symbol": "2513.HK",
-"name": "Z.AI Co., Ltd.",
+"0001.HK": {
+"symbol": "0001.HK",
+"name": "CK Hutchison Holdings Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 549783926
-},
-"2020.HK": {
-"symbol": "2020.HK",
-"name": "ANTA Sports Products Limited",
-"country": "hk",
-"currency": "HKD",
-"turnover": 87519608
+"turnover": 47520919
 },
 "2269.HK": {
 "symbol": "2269.HK",
 "name": "WuXi Biologics (Cayman) Inc.",
 "country": "hk",
 "currency": "HKD",
-"turnover": 217361173
+"turnover": 219874463
+},
+"2020.HK": {
+"symbol": "2020.HK",
+"name": "ANTA Sports Products Limited",
+"country": "hk",
+"currency": "HKD",
+"turnover": 82677328
 },
 "9961.HK": {
 "symbol": "9961.HK",
 "name": "Trip.com Group Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 116876175
+"turnover": 107586958
 },
 "3692.HK": {
 "symbol": "3692.HK",
 "name": "Hansoh Pharmaceutical Group Company Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 45951813
+"turnover": 43650211
 },
 "0002.HK": {
 "symbol": "0002.HK",
 "name": "CLP Holdings Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 40001065
+"turnover": 38178310
 },
 "0066.HK": {
 "symbol": "0066.HK",
 "name": "MTR Corporation Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 19538542
+"turnover": 18810507
 },
 "1109.HK": {
 "symbol": "1109.HK",
 "name": "China Resources Land Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 69588673
+"turnover": 61402204
 },
 "9992.HK": {
 "symbol": "9992.HK",
 "name": "Pop Mart International Group Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 124628273
+"turnover": 124634881
 },
 "1038.HK": {
 "symbol": "1038.HK",
 "name": "CK Infrastructure Holdings Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 16509333
+"turnover": 16106940
 },
 "1113.HK": {
 "symbol": "1113.HK",
 "name": "CK Asset Holdings Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 32632823
+"turnover": 30517827
 },
-"9888.HK": {
-"symbol": "9888.HK",
-"name": "Baidu, Inc.",
+"2513.HK": {
+"symbol": "2513.HK",
+"name": "Z.AI Co., Ltd.",
 "country": "hk",
 "currency": "HKD",
-"turnover": 115600072
-},
-"1378.HK": {
-"symbol": "1378.HK",
-"name": "China Hongqiao Group Limited",
-"country": "hk",
-"currency": "HKD",
-"turnover": 68724459
-},
-"2423.HK": {
-"symbol": "2423.HK",
-"name": "KE Holdings Inc.",
-"country": "hk",
-"currency": "HKD",
-"turnover": 66005591
-},
-"0175.HK": {
-"symbol": "0175.HK",
-"name": "Geely Automobile Holdings Limited",
-"country": "hk",
-"currency": "HKD",
-"turnover": 81209514
+"turnover": 412501620
 },
 "0762.HK": {
 "symbol": "0762.HK",
 "name": "China Unicom (Hong Kong) Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 29317005
+"turnover": 30046428
+},
+"1378.HK": {
+"symbol": "1378.HK",
+"name": "China Hongqiao Group Limited",
+"country": "hk",
+"currency": "HKD",
+"turnover": 66157571
+},
+"2423.HK": {
+"symbol": "2423.HK",
+"name": "KE Holdings Inc.",
+"country": "hk",
+"currency": "HKD",
+"turnover": 59135763
+},
+"0175.HK": {
+"symbol": "0175.HK",
+"name": "Geely Automobile Holdings Limited",
+"country": "hk",
+"currency": "HKD",
+"turnover": 75442405
 },
 "0788.HK": {
 "symbol": "0788.HK",
 "name": "China Tower Corporation Limited",
 "country": "hk",
 "currency": "HKD",
-"turnover": 17085764
+"turnover": 16171929
+},
+"9888.HK": {
+"symbol": "9888.HK",
+"name": "Baidu, Inc.",
+"country": "hk",
+"currency": "HKD",
+"turnover": 103282102
 },
 "1801.HK": {
 "symbol": "1801.HK",
 "name": "Innovent Biologics, Inc.",
 "country": "hk",
 "currency": "HKD",
-"turnover": 110744665
-},
-"1972.HK": {
-"symbol": "1972.HK",
-"name": "Swire Properties Limited",
-"country": "hk",
-"currency": "HKD",
-"turnover": 10778658
-},
-"0012.HK": {
-"symbol": "0012.HK",
-"name": "Henderson Land Development Company Limited",
-"country": "hk",
-"currency": "HKD",
-"turnover": 25600530
-},
-"0006.HK": {
-"symbol": "0006.HK",
-"name": "Power Assets Holdings Limited",
-"country": "hk",
-"currency": "HKD",
-"turnover": 26686043
+"turnover": 104578684
 },
 "9987.HK": {
 "symbol": "9987.HK",
 "name": "Yum China Holdings, Inc.",
 "country": "hk",
 "currency": "HKD",
-"turnover": 45245336
+"turnover": 45373912
+},
+"1972.HK": {
+"symbol": "1972.HK",
+"name": "Swire Properties Limited",
+"country": "hk",
+"currency": "HKD",
+"turnover": 10450747
+},
+"0012.HK": {
+"symbol": "0012.HK",
+"name": "Henderson Land Development Company Limited",
+"country": "hk",
+"currency": "HKD",
+"turnover": 24063990
+},
+"0006.HK": {
+"symbol": "0006.HK",
+"name": "Power Assets Holdings Limited",
+"country": "hk",
+"currency": "HKD",
+"turnover": 25579896
 },
 "005930.KS": {
 "symbol": "005930.KS",
 "name": "Samsung Electronics Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 2480186804
+"turnover": 2346182044
 },
 "000660.KS": {
 "symbol": "000660.KS",
 "name": "SK hynix Inc.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 3183093149
+"turnover": 2971077405
 },
 "402340.KS": {
 "symbol": "402340.KS",
 "name": "SK Square Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 340312335
-},
-"005380.KS": {
-"symbol": "005380.KS",
-"name": "Hyundai Motor Company",
-"country": "kr",
-"currency": "KRW",
-"turnover": 140378578
+"turnover": 316940537
 },
 "373220.KS": {
 "symbol": "373220.KS",
 "name": "LG Energy Solution, Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 125701960
+"turnover": 134699495
 },
-"009150.KS": {
-"symbol": "009150.KS",
-"name": "Samsung Electro-Mechanics Co., Ltd.",
+"005380.KS": {
+"symbol": "005380.KS",
+"name": "Hyundai Motor Company",
 "country": "kr",
 "currency": "KRW",
-"turnover": 556970490
+"turnover": 141505948
 },
 "207940.KS": {
 "symbol": "207940.KS",
 "name": "Samsung Biologics Co.,Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 74245640
+"turnover": 83676000
 },
-"028260.KS": {
-"symbol": "028260.KS",
-"name": "Samsung C&T Corporation",
+"009150.KS": {
+"symbol": "009150.KS",
+"name": "Samsung Electro-Mechanics Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 77389104
-},
-"032830.KS": {
-"symbol": "032830.KS",
-"name": "Samsung Life Insurance Co., Ltd.",
-"country": "kr",
-"currency": "KRW",
-"turnover": 58271657
-},
-"105560.KS": {
-"symbol": "105560.KS",
-"name": "KB Financial Group Inc.",
-"country": "kr",
-"currency": "KRW",
-"turnover": 98664474
+"turnover": 517442570
 },
 "068270.KS": {
 "symbol": "068270.KS",
 "name": "Celltrion, Inc.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 85416384
+"turnover": 95805810
+},
+"105560.KS": {
+"symbol": "105560.KS",
+"name": "KB Financial Group Inc.",
+"country": "kr",
+"currency": "KRW",
+"turnover": 94783490
+},
+"028260.KS": {
+"symbol": "028260.KS",
+"name": "Samsung C&T Corporation",
+"country": "kr",
+"currency": "KRW",
+"turnover": 71041788
+},
+"032830.KS": {
+"symbol": "032830.KS",
+"name": "Samsung Life Insurance Co., Ltd.",
+"country": "kr",
+"currency": "KRW",
+"turnover": 55430164
 },
 "000270.KS": {
 "symbol": "000270.KS",
 "name": "Kia Corporation",
 "country": "kr",
 "currency": "KRW",
-"turnover": 79957044
+"turnover": 75951600
 },
 "012330.KS": {
 "symbol": "012330.KS",
 "name": "Hyundai Mobis Co.,Ltd",
 "country": "kr",
 "currency": "KRW",
-"turnover": 104967359
+"turnover": 105134383
 },
 "055550.KS": {
 "symbol": "055550.KS",
 "name": "Shinhan Financial Group Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 66500621
+"turnover": 64267605
 },
 "012450.KS": {
 "symbol": "012450.KS",
 "name": "Hanwha Aerospace Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 89632496
-},
-"034020.KS": {
-"symbol": "034020.KS",
-"name": "Doosan Enerbility Co., Ltd.",
-"country": "kr",
-"currency": "KRW",
-"turnover": 106449816
+"turnover": 91019175
 },
 "006400.KS": {
 "symbol": "006400.KS",
 "name": "Samsung SDI Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 191731742
+"turnover": 214982516
 },
-"066570.KS": {
-"symbol": "066570.KS",
-"name": "LG Electronics Inc.",
+"034020.KS": {
+"symbol": "034020.KS",
+"name": "Doosan Enerbility Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 98644224
+"turnover": 107552733
 },
 "086790.KS": {
 "symbol": "086790.KS",
 "name": "Hana Financial Group Inc.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 65479119
+"turnover": 63374247
+},
+"066570.KS": {
+"symbol": "066570.KS",
+"name": "LG Electronics Inc.",
+"country": "kr",
+"currency": "KRW",
+"turnover": 93315239
 },
 "329180.KS": {
 "symbol": "329180.KS",
 "name": "HD Hyundai Heavy Industries Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 56101628
+"turnover": 55930297
 },
 "034730.KS": {
 "symbol": "034730.KS",
 "name": "SK Inc.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 77347758
+"turnover": 74909697
 },
 "000810.KS": {
 "symbol": "000810.KS",
 "name": "Samsung Fire & Marine Insurance Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 49590498
+"turnover": 49316484
 },
 "035420.KS": {
 "symbol": "035420.KS",
 "name": "NAVER Corporation",
 "country": "kr",
 "currency": "KRW",
-"turnover": 89547091
-},
-"018260.KS": {
-"symbol": "018260.KS",
-"name": "Samsung SDS Co., Ltd.",
-"country": "kr",
-"currency": "KRW",
-"turnover": 81400360
+"turnover": 87391497
 },
 "010120.KS": {
 "symbol": "010120.KS",
 "name": "LS ELECTRIC Co., Ltd.",
 "country": "kr",
 "currency": "KRW",
-"turnover": 77274111
+"turnover": 77482014
+},
+"011200.KS": {
+"symbol": "011200.KS",
+"name": "HMM Co.,Ltd",
+"country": "kr",
+"currency": "KRW",
+"turnover": 25715219
 },
 "2454.TW": {
 "symbol": "2454.TW",
 "name": "MediaTek Inc.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 1056505757
+"turnover": 1073813686
 },
 "2317.TW": {
 "symbol": "2317.TW",
 "name": "Hon Hai Precision Industry Co., Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 277662756
+"turnover": 267483771
 },
 "2308.TW": {
 "symbol": "2308.TW",
 "name": "Delta Electronics, Inc.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 472659310
+"turnover": 493020225
 },
 "3711.TW": {
 "symbol": "3711.TW",
 "name": "ASE Technology Holding Co., Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 315784687
+"turnover": 307628033
 },
 "2881.TW": {
 "symbol": "2881.TW",
 "name": "Fubon Financial Holding Co., Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 82843354
+"turnover": 85325793
 },
 "1303.TW": {
 "symbol": "1303.TW",
 "name": "Nan Ya Plastics Corporation",
 "country": "tw",
 "currency": "TWD",
-"turnover": 505164969
+"turnover": 486952603
 },
 "2882.TW": {
 "symbol": "2882.TW",
 "name": "Cathay Financial Holding Co., Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 90074752
+"turnover": 86145396
 },
 "2412.TW": {
 "symbol": "2412.TW",
 "name": "Chunghwa Telecom Co., Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 93235974
-},
-"2382.TW": {
-"symbol": "2382.TW",
-"name": "Quanta Computer Inc.",
-"country": "tw",
-"currency": "TWD",
-"turnover": 123639884
+"turnover": 93550550
 },
 "2383.TW": {
 "symbol": "2383.TW",
 "name": "Elite Material Co., Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 386014230
+"turnover": 395572843
+},
+"2382.TW": {
+"symbol": "2382.TW",
+"name": "Quanta Computer Inc.",
+"country": "tw",
+"currency": "TWD",
+"turnover": 117451510
 },
 "2891.TW": {
 "symbol": "2891.TW",
 "name": "CTBC Financial Holding Co., Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 114955434
-},
-"2303.TW": {
-"symbol": "2303.TW",
-"name": "United Microelectronics Corporation",
-"country": "tw",
-"currency": "TWD",
-"turnover": 324025011
-},
-"6669.TW": {
-"symbol": "6669.TW",
-"name": "Wiwynn Corporation",
-"country": "tw",
-"currency": "TWD",
-"turnover": 223642931
-},
-"2408.TW": {
-"symbol": "2408.TW",
-"name": "Nanya Technology Corporation",
-"country": "tw",
-"currency": "TWD",
-"turnover": 367730316
-},
-"3037.TW": {
-"symbol": "3037.TW",
-"name": "Unimicron Technology Corp.",
-"country": "tw",
-"currency": "TWD",
-"turnover": 428684780
-},
-"3017.TW": {
-"symbol": "3017.TW",
-"name": "Asia Vital Components Co., Ltd.",
-"country": "tw",
-"currency": "TWD",
-"turnover": 228416845
+"turnover": 124832279
 },
 "2345.TW": {
 "symbol": "2345.TW",
 "name": "Accton Technology Corporation",
 "country": "tw",
 "currency": "TWD",
-"turnover": 249867774
+"turnover": 288728328
+},
+"2303.TW": {
+"symbol": "2303.TW",
+"name": "United Microelectronics Corporation",
+"country": "tw",
+"currency": "TWD",
+"turnover": 311673968
+},
+"3037.TW": {
+"symbol": "3037.TW",
+"name": "Unimicron Technology Corp.",
+"country": "tw",
+"currency": "TWD",
+"turnover": 492433631
+},
+"3017.TW": {
+"symbol": "3017.TW",
+"name": "Asia Vital Components Co., Ltd.",
+"country": "tw",
+"currency": "TWD",
+"turnover": 231794162
+},
+"2408.TW": {
+"symbol": "2408.TW",
+"name": "Nanya Technology Corporation",
+"country": "tw",
+"currency": "TWD",
+"turnover": 364120621
+},
+"6669.TW": {
+"symbol": "6669.TW",
+"name": "Wiwynn Corporation",
+"country": "tw",
+"currency": "TWD",
+"turnover": 209244736
 },
 "3443.TW": {
 "symbol": "3443.TW",
 "name": "Global Unichip Corp.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 423437809
-},
-"2887.TW": {
-"symbol": "2887.TW",
-"name": "TS Financial Holding Co., Ltd.",
-"country": "tw",
-"currency": "TWD",
-"turnover": 63372368
+"turnover": 443387083
 },
 "2885.TW": {
 "symbol": "2885.TW",
 "name": "Yuanta Financial Holding Co., Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 46624190
-},
-"6505.TW": {
-"symbol": "6505.TW",
-"name": "Formosa Petrochemical Corporation",
-"country": "tw",
-"currency": "TWD",
-"turnover": 70134250
+"turnover": 45817296
 },
 "3653.TW": {
 "symbol": "3653.TW",
 "name": "Jentech Precision Industrial Co., Ltd",
 "country": "tw",
 "currency": "TWD",
-"turnover": 249662659
+"turnover": 270805221
+},
+"2887.TW": {
+"symbol": "2887.TW",
+"name": "TS Financial Holding Co., Ltd.",
+"country": "tw",
+"currency": "TWD",
+"turnover": 61657183
+},
+"6505.TW": {
+"symbol": "6505.TW",
+"name": "Formosa Petrochemical Corporation",
+"country": "tw",
+"currency": "TWD",
+"turnover": 69547561
 },
 "2395.TW": {
 "symbol": "2395.TW",
 "name": "Advantech Co., Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 76661578
+"turnover": 76540425
 },
 "2327.TW": {
 "symbol": "2327.TW",
 "name": "Yageo Corporation",
 "country": "tw",
 "currency": "TWD",
-"turnover": 404507367
+"turnover": 399537242
 },
 "2884.TW": {
 "symbol": "2884.TW",
 "name": "E.SUN Financial Holding Company, Ltd.",
 "country": "tw",
 "currency": "TWD",
-"turnover": 39422260
+"turnover": 38870097
 },
 "BHP.AX": {
 "symbol": "BHP.AX",
 "name": "BHP Group Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 335146185
+"turnover": 329263972
 },
 "CBA.AX": {
 "symbol": "CBA.AX",
 "name": "Commonwealth Bank of Australia",
 "country": "au",
 "currency": "AUD",
-"turnover": 235078438
+"turnover": 228083880
 },
 "WBC.AX": {
 "symbol": "WBC.AX",
 "name": "Westpac Banking Corporation",
 "country": "au",
 "currency": "AUD",
-"turnover": 125793138
+"turnover": 121235281
 },
 "ANZ.AX": {
 "symbol": "ANZ.AX",
 "name": "ANZ Group Holdings Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 133438882
+"turnover": 128725296
 },
 "NAB.AX": {
 "symbol": "NAB.AX",
 "name": "National Australia Bank Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 138702778
+"turnover": 135064665
 },
 "CSL.AX": {
 "symbol": "CSL.AX",
 "name": "CSL Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 146592634
+"turnover": 143820642
 },
 "MQG.AX": {
 "symbol": "MQG.AX",
 "name": "Macquarie Group Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 113140880
+"turnover": 110192537
 },
 "WES.AX": {
 "symbol": "WES.AX",
 "name": "Wesfarmers Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 87511393
+"turnover": 84200925
 },
 "WDS.AX": {
 "symbol": "WDS.AX",
 "name": "Woodside Energy Group Ltd",
 "country": "au",
 "currency": "AUD",
-"turnover": 98030626
+"turnover": 96166670
 },
 "GMG.AX": {
 "symbol": "GMG.AX",
 "name": "Goodman Group",
 "country": "au",
 "currency": "AUD",
-"turnover": 78737873
+"turnover": 75022407
 },
 "TLS.AX": {
 "symbol": "TLS.AX",
 "name": "Telstra Group Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 93931360
+"turnover": 90112828
 },
 "TCL.AX": {
 "symbol": "TCL.AX",
 "name": "Transurban Group",
 "country": "au",
 "currency": "AUD",
-"turnover": 53061650
+"turnover": 49271917
 },
 "WOW.AX": {
 "symbol": "WOW.AX",
 "name": "Woolworths Group Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 65456279
-},
-"FMG.AX": {
-"symbol": "FMG.AX",
-"name": "Fortescue Ltd",
-"country": "au",
-"currency": "AUD",
-"turnover": 77812523
+"turnover": 65111362
 },
 "QBE.AX": {
 "symbol": "QBE.AX",
 "name": "QBE Insurance Group Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 71942519
+"turnover": 68988684
+},
+"FMG.AX": {
+"symbol": "FMG.AX",
+"name": "Fortescue Ltd",
+"country": "au",
+"currency": "AUD",
+"turnover": 74470131
 },
 "ALL.AX": {
 "symbol": "ALL.AX",
 "name": "Aristocrat Leisure Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 69639324
+"turnover": 68191494
 },
 "SGH.AX": {
 "symbol": "SGH.AX",
 "name": "SGH Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 15694033
+"turnover": 14948568
 },
 "NST.AX": {
 "symbol": "NST.AX",
 "name": "Northern Star Resources Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 94521236
+"turnover": 89190838
 },
 "COL.AX": {
 "symbol": "COL.AX",
 "name": "Coles Group Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 55668628
+"turnover": 55420199
 },
 "BXB.AX": {
 "symbol": "BXB.AX",
 "name": "Brambles Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 61087455
+"turnover": 58410707
 },
 "SIG.AX": {
 "symbol": "SIG.AX",
 "name": "Sigma Healthcare Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 38536855
+"turnover": 37723702
 },
 "STO.AX": {
 "symbol": "STO.AX",
 "name": "Santos Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 108921149
+"turnover": 105813890
 },
 "CPU.AX": {
 "symbol": "CPU.AX",
 "name": "Computershare Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 53534562
+"turnover": 52840354
 },
 "AMC.AX": {
 "symbol": "AMC.AX",
 "name": "Amcor plc",
 "country": "au",
 "currency": "AUD",
-"turnover": 22177594
+"turnover": 21113559
 },
 "PME.AX": {
 "symbol": "PME.AX",
 "name": "Pro Medicus Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 47847538
+"turnover": 48363198
 },
 "EVN.AX": {
 "symbol": "EVN.AX",
 "name": "Evolution Mining Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 74418067
+"turnover": 69182450
 },
 "NWS.AX": {
 "symbol": "NWS.AX",
 "name": "News Corporation",
 "country": "au",
 "currency": "AUD",
-"turnover": 7236759
+"turnover": 6889626
 },
 "FPH.AX": {
 "symbol": "FPH.AX",
 "name": "Fisher & Paykel Healthcare Corporation Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 12930783
+"turnover": 12226925
 },
 "SUN.AX": {
 "symbol": "SUN.AX",
 "name": "Suncorp Group Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 42125069
+"turnover": 39162003
 },
 "IAG.AX": {
 "symbol": "IAG.AX",
 "name": "Insurance Australia Group Limited",
 "country": "au",
 "currency": "AUD",
-"turnover": 34055728
+"turnover": 32684321
 },
 "D05.SI": {
 "symbol": "D05.SI",
 "name": "DBS Group Holdings Ltd",
 "country": "sg",
 "currency": "SGD",
-"turnover": 282713070
+"turnover": 276349880
 },
 "O39.SI": {
 "symbol": "O39.SI",
 "name": "Oversea-Chinese Banking Corporation Limited",
 "country": "sg",
 "currency": "SGD",
-"turnover": 141647024
+"turnover": 137195235
 },
 "Z74.SI": {
 "symbol": "Z74.SI",
 "name": "Singapore Telecommunications Limited",
 "country": "sg",
 "currency": "SGD",
-"turnover": 88556049
+"turnover": 85061965
 },
 "U11.SI": {
 "symbol": "U11.SI",
 "name": "United Overseas Bank Limited",
 "country": "sg",
 "currency": "SGD",
-"turnover": 99772640
+"turnover": 93247963
 },
 "S63.SI": {
 "symbol": "S63.SI",
 "name": "Singapore Technologies Engineering Ltd",
 "country": "sg",
 "currency": "SGD",
-"turnover": 36059899
+"turnover": 34848734
 },
 "H78.SI": {
 "symbol": "H78.SI",
 "name": "Hongkong Land Holdings Limited",
 "country": "sg",
 "currency": "USD",
-"turnover": 16836144
+"turnover": 15289530
 },
 "J36.SI": {
 "symbol": "J36.SI",
 "name": "Jardine Matheson Holdings Limited",
 "country": "sg",
 "currency": "USD",
-"turnover": 25379391
+"turnover": 23256484
 },
 "S68.SI": {
 "symbol": "S68.SI",
 "name": "Singapore Exchange Limited",
 "country": "sg",
 "currency": "SGD",
-"turnover": 46435568
+"turnover": 44597589
 },
 "C6L.SI": {
 "symbol": "C6L.SI",
 "name": "Singapore Airlines Limited",
 "country": "sg",
 "currency": "SGD",
-"turnover": 31207108
+"turnover": 30036646
 },
-"C38U.SI": {
-"symbol": "C38U.SI",
-"name": "CapitaLand Integrated Commercial Trust",
+"BS6.SI": {
+"symbol": "BS6.SI",
+"name": "Yangzijiang Shipbuilding (Holdings) Ltd.",
 "country": "sg",
 "currency": "SGD",
-"turnover": 59756307
+"turnover": 47687081
 },
 "RY.TO": {
 "symbol": "RY.TO",
 "name": "Royal Bank of Canada",
 "country": "ca",
 "currency": "CAD",
-"turnover": 606104620
+"turnover": 589496555
 },
 "TD.TO": {
 "symbol": "TD.TO",
 "name": "The Toronto-Dominion Bank",
 "country": "ca",
 "currency": "CAD",
-"turnover": 629819229
+"turnover": 629196512
 },
 "ENB.TO": {
 "symbol": "ENB.TO",
 "name": "Enbridge Inc.",
 "country": "ca",
 "currency": "CAD",
-"turnover": 442670531
+"turnover": 436352789
 },
 "BMO.TO": {
 "symbol": "BMO.TO",
 "name": "Bank of Montreal",
 "country": "ca",
 "currency": "CAD",
-"turnover": 323463560
+"turnover": 324128157
 },
 "BNS.TO": {
 "symbol": "BNS.TO",
 "name": "The Bank of Nova Scotia",
 "country": "ca",
 "currency": "CAD",
-"turnover": 303918932
-},
-"CM.TO": {
-"symbol": "CM.TO",
-"name": "Canadian Imperial Bank of Commerce",
-"country": "ca",
-"currency": "CAD",
-"turnover": 252229908
+"turnover": 306790438
 },
 "CNQ.TO": {
 "symbol": "CNQ.TO",
 "name": "Canadian Natural Resources Limited",
 "country": "ca",
 "currency": "CAD",
-"turnover": 728895987
+"turnover": 734926288
+},
+"CM.TO": {
+"symbol": "CM.TO",
+"name": "Canadian Imperial Bank of Commerce",
+"country": "ca",
+"currency": "CAD",
+"turnover": 246520163
 },
 "SU.TO": {
 "symbol": "SU.TO",
 "name": "Suncor Energy Inc.",
 "country": "ca",
 "currency": "CAD",
-"turnover": 372362796
+"turnover": 380527186
 },
 "CNR.TO": {
 "symbol": "CNR.TO",
 "name": "Canadian National Railway Company",
 "country": "ca",
 "currency": "CAD",
-"turnover": 158969634
+"turnover": 157781514
 },
 "TRP.TO": {
 "symbol": "TRP.TO",
 "name": "TC Energy Corporation",
 "country": "ca",
 "currency": "CAD",
-"turnover": 358103509
+"turnover": 343864473
 },
 "MFC.TO": {
 "symbol": "MFC.TO",
 "name": "Manulife Financial Corporation",
 "country": "ca",
 "currency": "CAD",
-"turnover": 202381424
+"turnover": 199560020
 },
 "GWO.TO": {
 "symbol": "GWO.TO",
 "name": "Great-West Lifeco Inc.",
 "country": "ca",
 "currency": "CAD",
-"turnover": 72854811
-},
-"L.TO": {
-"symbol": "L.TO",
-"name": "Loblaw Companies Limited",
-"country": "ca",
-"currency": "CAD",
-"turnover": 63927737
-},
-"ATD.TO": {
-"symbol": "ATD.TO",
-"name": "Alimentation Couche-Tard Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 91255153
-},
-"NA.TO": {
-"symbol": "NA.TO",
-"name": "National Bank of Canada",
-"country": "ca",
-"currency": "CAD",
-"turnover": 222298500
+"turnover": 68772390
 },
 "IMO.TO": {
 "symbol": "IMO.TO",
 "name": "Imperial Oil Limited",
 "country": "ca",
 "currency": "CAD",
-"turnover": 99214172
+"turnover": 98068975
+},
+"ATD.TO": {
+"symbol": "ATD.TO",
+"name": "Alimentation Couche-Tard Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 90798528
+},
+"L.TO": {
+"symbol": "L.TO",
+"name": "Loblaw Companies Limited",
+"country": "ca",
+"currency": "CAD",
+"turnover": 62483733
+},
+"NA.TO": {
+"symbol": "NA.TO",
+"name": "National Bank of Canada",
+"country": "ca",
+"currency": "CAD",
+"turnover": 210226142
 },
 "FFH.TO": {
 "symbol": "FFH.TO",
 "name": "Fairfax Financial Holdings Limited",
 "country": "ca",
 "currency": "CAD",
-"turnover": 138384677
+"turnover": 141437728
 },
 "POW.TO": {
 "symbol": "POW.TO",
 "name": "Power Corporation of Canada",
 "country": "ca",
 "currency": "CAD",
-"turnover": 118209923
-},
-"CSU.TO": {
-"symbol": "CSU.TO",
-"name": "Constellation Software Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 136155422
+"turnover": 115329390
 },
 "DOL.TO": {
 "symbol": "DOL.TO",
 "name": "Dollarama Inc.",
 "country": "ca",
 "currency": "CAD",
-"turnover": 96280938
+"turnover": 91984726
+},
+"CSU.TO": {
+"symbol": "CSU.TO",
+"name": "Constellation Software Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 131498236
 },
 "SLF.TO": {
 "symbol": "SLF.TO",
 "name": "Sun Life Financial Inc.",
 "country": "ca",
 "currency": "CAD",
-"turnover": 116598195
+"turnover": 114475868
 },
 "QSR.TO": {
 "symbol": "QSR.TO",
 "name": "Restaurant Brands International Inc.",
 "country": "ca",
 "currency": "CAD",
-"turnover": 93656662
+"turnover": 96625141
 },
 "IFC.TO": {
 "symbol": "IFC.TO",
 "name": "Intact Financial Corporation",
 "country": "ca",
 "currency": "CAD",
-"turnover": 89126082
-},
-"WN.TO": {
-"symbol": "WN.TO",
-"name": "George Weston Limited",
-"country": "ca",
-"currency": "CAD",
-"turnover": 28742795
-},
-"FTS.TO": {
-"symbol": "FTS.TO",
-"name": "Fortis Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 112539017
+"turnover": 82545808
 },
 "PPL.TO": {
 "symbol": "PPL.TO",
 "name": "Pembina Pipeline Corporation",
 "country": "ca",
 "currency": "CAD",
-"turnover": 133263866
+"turnover": 133541259
+},
+"WN.TO": {
+"symbol": "WN.TO",
+"name": "George Weston Limited",
+"country": "ca",
+"currency": "CAD",
+"turnover": 28056048
+},
+"FTS.TO": {
+"symbol": "FTS.TO",
+"name": "Fortis Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 111146045
 },
 "CLS.TO": {
 "symbol": "CLS.TO",
 "name": "Celestica Inc.",
 "country": "ca",
 "currency": "CAD",
-"turnover": 127181260
+"turnover": 124943722
+},
+"BEP.TO": {
+"symbol": "BEP.TO",
+"name": "Brookfield Renewable Partners Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 21688556
+},
+"TECK-B.TO": {
+"symbol": "TECK-B.TO",
+"name": "Teck Resources Limited",
+"country": "ca",
+"currency": "CAD",
+"turnover": 58706292
+},
+"H.TO": {
+"symbol": "H.TO",
+"name": "Hydro One Limited",
+"country": "ca",
+"currency": "CAD",
+"turnover": 71617967
+},
+"BBD-B.TO": {
+"symbol": "BBD-B.TO",
+"name": "Bombardier Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 60813315
+},
+"K.TO": {
+"symbol": "K.TO",
+"name": "Kinross Gold Corporation",
+"country": "ca",
+"currency": "CAD",
+"turnover": 68253836
+},
+"RCI-B.TO": {
+"symbol": "RCI-B.TO",
+"name": "Rogers Communications Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 101694041
+},
+"BCE.TO": {
+"symbol": "BCE.TO",
+"name": "BCE Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 109160176
+},
+"WSP.TO": {
+"symbol": "WSP.TO",
+"name": "WSP Global Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 77490578
+},
+"GIB-A.TO": {
+"symbol": "GIB-A.TO",
+"name": "CGI Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 55159861
+},
+"GFL.TO": {
+"symbol": "GFL.TO",
+"name": "GFL Environmental Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 32020812
+},
+"TOU.TO": {
+"symbol": "TOU.TO",
+"name": "Tourmaline Oil Corp.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 103383708
+},
+"FM.TO": {
+"symbol": "FM.TO",
+"name": "First Quantum Minerals Ltd.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 56712365
+},
+"RBA.TO": {
+"symbol": "RBA.TO",
+"name": "RB Global, Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 34833844
+},
+"LUG.TO": {
+"symbol": "LUG.TO",
+"name": "Lundin Gold Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 40129746
+},
+"T.TO": {
+"symbol": "T.TO",
+"name": "TELUS Corporation",
+"country": "ca",
+"currency": "CAD",
+"turnover": 87775247
+},
+"LUN.TO": {
+"symbol": "LUN.TO",
+"name": "Lundin Mining Corporation",
+"country": "ca",
+"currency": "CAD",
+"turnover": 54294787
+},
+"OVV.TO": {
+"symbol": "OVV.TO",
+"name": "Ovintiv Inc.",
+"country": "ca",
+"currency": "CAD",
+"turnover": 23371463
+},
+"EMA.TO": {
+"symbol": "EMA.TO",
+"name": "Emera Incorporated",
+"country": "ca",
+"currency": "CAD",
+"turnover": 95800740
+},
+"PETR4.SA": {
+"symbol": "PETR4.SA",
+"name": "Petróleo Brasileiro S.A. - Petrobras",
+"country": "br",
+"currency": "BRL",
+"turnover": 391778057
+},
+"ITUB4.SA": {
+"symbol": "ITUB4.SA",
+"name": "Itaú Unibanco Holding S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 232299520
+},
+"RAIZ55.SA": {
+"symbol": "RAIZ55.SA",
+"name": "Raízen S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 45325621
+},
+"ABEV3.SA": {
+"symbol": "ABEV3.SA",
+"name": "Ambev S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 104780895
+},
+"WEGE3.SA": {
+"symbol": "WEGE3.SA",
+"name": "WEG S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 98399164
+},
+"BPAC11.SA": {
+"symbol": "BPAC11.SA",
+"name": "Banco BTG Pactual S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 172571938
+},
+"BBDC4.SA": {
+"symbol": "BBDC4.SA",
+"name": "Banco Bradesco S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 172182048
+},
+"ITSA4.SA": {
+"symbol": "ITSA4.SA",
+"name": "Itaúsa S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 74057892
+},
+"AXIA3.SA": {
+"symbol": "AXIA3.SA",
+"name": "AXIA Energia SA",
+"country": "br",
+"currency": "BRL",
+"turnover": 147383925
+},
+"VIVT3.SA": {
+"symbol": "VIVT3.SA",
+"name": "Telefônica Brasil S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 39903965
+},
+"KLBN11.SA": {
+"symbol": "KLBN11.SA",
+"name": "Klabin S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 17488138
+},
+"SBSP3.SA": {
+"symbol": "SBSP3.SA",
+"name": "Companhia de Saneamento Básico do Estado de São Paulo - SABESP",
+"country": "br",
+"currency": "BRL",
+"turnover": 119019294
+},
+"BBAS3.SA": {
+"symbol": "BBAS3.SA",
+"name": "Banco do Brasil S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 143721584
+},
+"EMBJ3.SA": {
+"symbol": "EMBJ3.SA",
+"name": "Embraer S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 133403131
+},
+"RDOR3.SA": {
+"symbol": "RDOR3.SA",
+"name": "Rede D'Or São Luiz S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 55604471
+},
+"B3SA3.SA": {
+"symbol": "B3SA3.SA",
+"name": "B3 S.A. - Brasil, Bolsa, Balcão",
+"country": "br",
+"currency": "BRL",
+"turnover": 150509413
+},
+"BBSE3.SA": {
+"symbol": "BBSE3.SA",
+"name": "BB Seguridade Participações S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 47055946
+},
+"SUZB3.SA": {
+"symbol": "SUZB3.SA",
+"name": "Suzano S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 72626512
+},
+"CXSE3.SA": {
+"symbol": "CXSE3.SA",
+"name": "Caixa Seguridade Participações S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 29144357
+},
+"TIMS3.SA": {
+"symbol": "TIMS3.SA",
+"name": "TIM S.A.",
+"country": "br",
+"currency": "BRL",
+"turnover": 32802169
+},
+"2222.SR": {
+"symbol": "2222.SR",
+"name": "Saudi Arabian Oil Company",
+"country": "sa",
+"currency": "SAR",
+"turnover": 55375636
+},
+"1120.SR": {
+"symbol": "1120.SR",
+"name": "Al Rajhi Banking and Investment Corporation",
+"country": "sa",
+"currency": "SAR",
+"turnover": 76395714
+},
+"1180.SR": {
+"symbol": "1180.SR",
+"name": "The Saudi National Bank",
+"country": "sa",
+"currency": "SAR",
+"turnover": 50467843
+},
+"1211.SR": {
+"symbol": "1211.SR",
+"name": "Saudi Arabian Mining Company (Maaden)",
+"country": "sa",
+"currency": "SAR",
+"turnover": 18853511
+},
+"7010.SR": {
+"symbol": "7010.SR",
+"name": "Saudi Telecom Company",
+"country": "sa",
+"currency": "SAR",
+"turnover": 23056189
+},
+"2010.SR": {
+"symbol": "2010.SR",
+"name": "Saudi Basic Industries Corporation",
+"country": "sa",
+"currency": "SAR",
+"turnover": 14789308
+},
+"2082.SR": {
+"symbol": "2082.SR",
+"name": "ACWA Power Company",
+"country": "sa",
+"currency": "SAR",
+"turnover": 12603537
+},
+"1010.SR": {
+"symbol": "1010.SR",
+"name": "Riyad Bank",
+"country": "sa",
+"currency": "SAR",
+"turnover": 10302964
+},
+"4013.SR": {
+"symbol": "4013.SR",
+"name": "Dr. Sulaiman Al Habib Medical Services Group Company",
+"country": "sa",
+"currency": "SAR",
+"turnover": 9437780
+},
+"1060.SR": {
+"symbol": "1060.SR",
+"name": "Saudi Awwal Bank",
+"country": "sa",
+"currency": "SAR",
+"turnover": 12288072
+},
+"1150.SR": {
+"symbol": "1150.SR",
+"name": "Alinma Bank",
+"country": "sa",
+"currency": "SAR",
+"turnover": 23299907
+},
+"2020.SR": {
+"symbol": "2020.SR",
+"name": "SABIC Agri-Nutrients Company",
+"country": "sa",
+"currency": "SAR",
+"turnover": 10728415
+},
+"7203.SR": {
+"symbol": "7203.SR",
+"name": "Elm Company",
+"country": "sa",
+"currency": "SAR",
+"turnover": 15775804
+},
+"7020.SR": {
+"symbol": "7020.SR",
+"name": "Etihad Etisalat Company",
+"country": "sa",
+"currency": "SAR",
+"turnover": 13078772
+},
+"1050.SR": {
+"symbol": "1050.SR",
+"name": "Banque Saudi Fransi",
+"country": "sa",
+"currency": "SAR",
+"turnover": 7935035
+},
+"1080.SR": {
+"symbol": "1080.SR",
+"name": "Arab National Bank",
+"country": "sa",
+"currency": "SAR",
+"turnover": 6034038
+},
+"2280.SR": {
+"symbol": "2280.SR",
+"name": "Almarai Company",
+"country": "sa",
+"currency": "SAR",
+"turnover": 6083928
+},
+"4030.SR": {
+"symbol": "4030.SR",
+"name": "The National Shipping Company of Saudi Arabia",
+"country": "sa",
+"currency": "SAR",
+"turnover": 12153481
+},
+"1140.SR": {
+"symbol": "1140.SR",
+"name": "Bank Albilad",
+"country": "sa",
+"currency": "SAR",
+"turnover": 8958046
+},
+"2380.SR": {
+"symbol": "2380.SR",
+"name": "Rabigh Refining and Petrochemical Company",
+"country": "sa",
+"currency": "SAR",
+"turnover": 10554356
+},
+"CPI.JO": {
+"symbol": "CPI.JO",
+"name": "Capitec Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 62407930
+},
+"NPN.JO": {
+"symbol": "NPN.JO",
+"name": "Naspers Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 77535796
+},
+"FSR.JO": {
+"symbol": "FSR.JO",
+"name": "FirstRand Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 55049296
+},
+"SBK.JO": {
+"symbol": "SBK.JO",
+"name": "Standard Bank Group Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 42090352
+},
+"MTN.JO": {
+"symbol": "MTN.JO",
+"name": "MTN Group Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 55105195
+},
+"VOD.JO": {
+"symbol": "VOD.JO",
+"name": "Vodacom Group Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 20423621
+},
+"VAL.JO": {
+"symbol": "VAL.JO",
+"name": "Valterra Platinum Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 50647221
+},
+"DSY.JO": {
+"symbol": "DSY.JO",
+"name": "Discovery Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 24310539
+},
+"SHP.JO": {
+"symbol": "SHP.JO",
+"name": "Shoprite Holdings Ltd",
+"country": "za",
+"currency": "ZAc",
+"turnover": 29305646
+},
+"ABG.JO": {
+"symbol": "ABG.JO",
+"name": "Absa Group Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 31613417
+},
+"IMP.JO": {
+"symbol": "IMP.JO",
+"name": "Impala Platinum Holdings Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 32400616
+},
+"SLM.JO": {
+"symbol": "SLM.JO",
+"name": "Sanlam Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 21899637
+},
+"BID.JO": {
+"symbol": "BID.JO",
+"name": "Bid Corporation Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 26458106
+},
+"OUT.JO": {
+"symbol": "OUT.JO",
+"name": "OUTsurance Group Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 11217701
+},
+"HAR.JO": {
+"symbol": "HAR.JO",
+"name": "Harmony Gold Mining Company Limited",
+"country": "za",
+"currency": "ZAc",
+"turnover": 26924490
 },
 "BEP-UN.TO": {
 "symbol": "BEP-UN.TO",
@@ -6104,510 +6636,6 @@
 "country": "ca",
 "currency": "CAD",
 "turnover": 19205793
-},
-"H.TO": {
-"symbol": "H.TO",
-"name": "Hydro One Limited",
-"country": "ca",
-"currency": "CAD",
-"turnover": 73464177
-},
-"BBD-B.TO": {
-"symbol": "BBD-B.TO",
-"name": "Bombardier Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 62309022
-},
-"TECK-B.TO": {
-"symbol": "TECK-B.TO",
-"name": "Teck Resources Limited",
-"country": "ca",
-"currency": "CAD",
-"turnover": 59014762
-},
-"K.TO": {
-"symbol": "K.TO",
-"name": "Kinross Gold Corporation",
-"country": "ca",
-"currency": "CAD",
-"turnover": 72483176
-},
-"RCI-B.TO": {
-"symbol": "RCI-B.TO",
-"name": "Rogers Communications Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 102671518
-},
-"BCE.TO": {
-"symbol": "BCE.TO",
-"name": "BCE Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 112858745
-},
-"WSP.TO": {
-"symbol": "WSP.TO",
-"name": "WSP Global Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 81245822
-},
-"GFL.TO": {
-"symbol": "GFL.TO",
-"name": "GFL Environmental Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 32468634
-},
-"GIB-A.TO": {
-"symbol": "GIB-A.TO",
-"name": "CGI Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 55789221
-},
-"TOU.TO": {
-"symbol": "TOU.TO",
-"name": "Tourmaline Oil Corp.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 104241937
-},
-"RBA.TO": {
-"symbol": "RBA.TO",
-"name": "RB Global, Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 35615980
-},
-"LUG.TO": {
-"symbol": "LUG.TO",
-"name": "Lundin Gold Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 41346402
-},
-"FM.TO": {
-"symbol": "FM.TO",
-"name": "First Quantum Minerals Ltd.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 57222874
-},
-"EMA.TO": {
-"symbol": "EMA.TO",
-"name": "Emera Incorporated",
-"country": "ca",
-"currency": "CAD",
-"turnover": 96692260
-},
-"T.TO": {
-"symbol": "T.TO",
-"name": "TELUS Corporation",
-"country": "ca",
-"currency": "CAD",
-"turnover": 92215230
-},
-"MG.TO": {
-"symbol": "MG.TO",
-"name": "Magna International Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 75762933
-},
-"OVV.TO": {
-"symbol": "OVV.TO",
-"name": "Ovintiv Inc.",
-"country": "ca",
-"currency": "CAD",
-"turnover": 22934192
-},
-"ITUB4.SA": {
-"symbol": "ITUB4.SA",
-"name": "Itaú Unibanco Holding S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 239683677
-},
-"RAIZ55.SA": {
-"symbol": "RAIZ55.SA",
-"name": "Raízen S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 50213511
-},
-"ABEV3.SA": {
-"symbol": "ABEV3.SA",
-"name": "Ambev S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 105107991
-},
-"WEGE3.SA": {
-"symbol": "WEGE3.SA",
-"name": "WEG S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 101102279
-},
-"BPAC11.SA": {
-"symbol": "BPAC11.SA",
-"name": "Banco BTG Pactual S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 175842778
-},
-"BBDC4.SA": {
-"symbol": "BBDC4.SA",
-"name": "Banco Bradesco S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 176965300
-},
-"ITSA4.SA": {
-"symbol": "ITSA4.SA",
-"name": "Itaúsa S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 76252464
-},
-"AXIA3.SA": {
-"symbol": "AXIA3.SA",
-"name": "AXIA Energia SA",
-"country": "br",
-"currency": "BRL",
-"turnover": 154128892
-},
-"VIVT3.SA": {
-"symbol": "VIVT3.SA",
-"name": "Telefônica Brasil S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 41404255
-},
-"KLBN11.SA": {
-"symbol": "KLBN11.SA",
-"name": "Klabin S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 18264109
-},
-"SBSP3.SA": {
-"symbol": "SBSP3.SA",
-"name": "Companhia de Saneamento Básico do Estado de São Paulo - SABESP",
-"country": "br",
-"currency": "BRL",
-"turnover": 121188912
-},
-"BBAS3.SA": {
-"symbol": "BBAS3.SA",
-"name": "Banco do Brasil S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 143111804
-},
-"EMBJ3.SA": {
-"symbol": "EMBJ3.SA",
-"name": "Embraer S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 138102323
-},
-"RDOR3.SA": {
-"symbol": "RDOR3.SA",
-"name": "Rede D'Or São Luiz S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 56451185
-},
-"B3SA3.SA": {
-"symbol": "B3SA3.SA",
-"name": "B3 S.A. - Brasil, Bolsa, Balcão",
-"country": "br",
-"currency": "BRL",
-"turnover": 152982274
-},
-"BBSE3.SA": {
-"symbol": "BBSE3.SA",
-"name": "BB Seguridade Participações S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 46318027
-},
-"SUZB3.SA": {
-"symbol": "SUZB3.SA",
-"name": "Suzano S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 73146683
-},
-"CXSE3.SA": {
-"symbol": "CXSE3.SA",
-"name": "Caixa Seguridade Participações S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 27708887
-},
-"ENEV3.SA": {
-"symbol": "ENEV3.SA",
-"name": "Eneva S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 60307857
-},
-"TIMS3.SA": {
-"symbol": "TIMS3.SA",
-"name": "TIM S.A.",
-"country": "br",
-"currency": "BRL",
-"turnover": 34243913
-},
-"2222.SR": {
-"symbol": "2222.SR",
-"name": "Saudi Arabian Oil Company",
-"country": "sa",
-"currency": "SAR",
-"turnover": 56659821
-},
-"1120.SR": {
-"symbol": "1120.SR",
-"name": "Al Rajhi Banking and Investment Corporation",
-"country": "sa",
-"currency": "SAR",
-"turnover": 77862258
-},
-"1211.SR": {
-"symbol": "1211.SR",
-"name": "Saudi Arabian Mining Company (Maaden)",
-"country": "sa",
-"currency": "SAR",
-"turnover": 19230517
-},
-"1180.SR": {
-"symbol": "1180.SR",
-"name": "The Saudi National Bank",
-"country": "sa",
-"currency": "SAR",
-"turnover": 50586854
-},
-"7010.SR": {
-"symbol": "7010.SR",
-"name": "Saudi Telecom Company",
-"country": "sa",
-"currency": "SAR",
-"turnover": 23131259
-},
-"2010.SR": {
-"symbol": "2010.SR",
-"name": "Saudi Basic Industries Corporation",
-"country": "sa",
-"currency": "SAR",
-"turnover": 15218621
-},
-"2082.SR": {
-"symbol": "2082.SR",
-"name": "ACWA Power Company",
-"country": "sa",
-"currency": "SAR",
-"turnover": 12757766
-},
-"1010.SR": {
-"symbol": "1010.SR",
-"name": "Riyad Bank",
-"country": "sa",
-"currency": "SAR",
-"turnover": 10590626
-},
-"4013.SR": {
-"symbol": "4013.SR",
-"name": "Dr. Sulaiman Al Habib Medical Services Group Company",
-"country": "sa",
-"currency": "SAR",
-"turnover": 9328899
-},
-"1060.SR": {
-"symbol": "1060.SR",
-"name": "Saudi Awwal Bank",
-"country": "sa",
-"currency": "SAR",
-"turnover": 12201580
-},
-"1150.SR": {
-"symbol": "1150.SR",
-"name": "Alinma Bank",
-"country": "sa",
-"currency": "SAR",
-"turnover": 23462789
-},
-"2020.SR": {
-"symbol": "2020.SR",
-"name": "SABIC Agri-Nutrients Company",
-"country": "sa",
-"currency": "SAR",
-"turnover": 10831547
-},
-"7203.SR": {
-"symbol": "7203.SR",
-"name": "Elm Company",
-"country": "sa",
-"currency": "SAR",
-"turnover": 15662476
-},
-"7020.SR": {
-"symbol": "7020.SR",
-"name": "Etihad Etisalat Company",
-"country": "sa",
-"currency": "SAR",
-"turnover": 13574778
-},
-"1050.SR": {
-"symbol": "1050.SR",
-"name": "Banque Saudi Fransi",
-"country": "sa",
-"currency": "SAR",
-"turnover": 7894042
-},
-"1080.SR": {
-"symbol": "1080.SR",
-"name": "Arab National Bank",
-"country": "sa",
-"currency": "SAR",
-"turnover": 5965425
-},
-"2280.SR": {
-"symbol": "2280.SR",
-"name": "Almarai Company",
-"country": "sa",
-"currency": "SAR",
-"turnover": 6036686
-},
-"4030.SR": {
-"symbol": "4030.SR",
-"name": "The National Shipping Company of Saudi Arabia",
-"country": "sa",
-"currency": "SAR",
-"turnover": 12031394
-},
-"1140.SR": {
-"symbol": "1140.SR",
-"name": "Bank Albilad",
-"country": "sa",
-"currency": "SAR",
-"turnover": 9035534
-},
-"2380.SR": {
-"symbol": "2380.SR",
-"name": "Rabigh Refining and Petrochemical Company",
-"country": "sa",
-"currency": "SAR",
-"turnover": 11167872
-},
-"NPN.JO": {
-"symbol": "NPN.JO",
-"name": "Naspers Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 85354524
-},
-"CPI.JO": {
-"symbol": "CPI.JO",
-"name": "Capitec Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 67574467
-},
-"FSR.JO": {
-"symbol": "FSR.JO",
-"name": "FirstRand Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 58243802
-},
-"SBK.JO": {
-"symbol": "SBK.JO",
-"name": "Standard Bank Group Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 44594149
-},
-"MTN.JO": {
-"symbol": "MTN.JO",
-"name": "MTN Group Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 60188126
-},
-"VOD.JO": {
-"symbol": "VOD.JO",
-"name": "Vodacom Group Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 21898216
-},
-"VAL.JO": {
-"symbol": "VAL.JO",
-"name": "Valterra Platinum Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 54018257
-},
-"DSY.JO": {
-"symbol": "DSY.JO",
-"name": "Discovery Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 25748365
-},
-"SHP.JO": {
-"symbol": "SHP.JO",
-"name": "Shoprite Holdings Ltd",
-"country": "za",
-"currency": "ZAc",
-"turnover": 31383775
-},
-"ABG.JO": {
-"symbol": "ABG.JO",
-"name": "Absa Group Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 33208336
-},
-"SLM.JO": {
-"symbol": "SLM.JO",
-"name": "Sanlam Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 23123131
-},
-"IMP.JO": {
-"symbol": "IMP.JO",
-"name": "Impala Platinum Holdings Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 33561831
-},
-"BID.JO": {
-"symbol": "BID.JO",
-"name": "Bid Corporation Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 27780354
-},
-"HAR.JO": {
-"symbol": "HAR.JO",
-"name": "Harmony Gold Mining Company Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 30447223
-},
-"OUT.JO": {
-"symbol": "OUT.JO",
-"name": "OUTsurance Group Limited",
-"country": "za",
-"currency": "ZAc",
-"turnover": 11963764
 }
 }
 }
