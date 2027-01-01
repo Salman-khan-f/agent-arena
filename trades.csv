@@ -338,12 +338,14 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-31T10:00:00+00:00,IN,IN-1,short,dip,buy,ULTRACEMCO.NS,11590.0,102.69,,dip buyer signal
 2026-12-31T10:00:00+00:00,IN,IN-9,short,rebound,buy,ATHERENERG.NS,2097.7,101.09,,rebound signal
 2026-12-31T10:30:00+00:00,EU,EU-2,intraday,opening,buy,SAN.PA,100.32,99.15,,opening breakout signal
+2026-12-31T15:00:00+00:00,RW,RW-7,short,breakout,sell,NPN.JO,70778.0,96.72,-3.28,fell below 10-day average
 2026-12-31T15:45:00+00:00,US,US-4,intraday,pullback,buy,CRWD,268.78,98.07,,average-price pullback signal
 2026-12-31T15:45:00+00:00,US,US-5,intraday,pullback,buy,PANW,515.41,98.7,,average-price pullback signal
 2026-12-31T16:15:00+00:00,RW,RW-3,intraday,pullback,buy,CSU.TO,2756.23,98.37,,average-price pullback signal
 2026-12-31T16:30:00+00:00,EU,EU-1,intraday,opening,sell,AIR.PA,209.45,99.48,0.21,end of day
 2026-12-31T16:30:00+00:00,EU,EU-2,intraday,opening,sell,SAN.PA,100.78,99.51,0.36,end of day
 2026-12-31T16:30:00+00:00,EU,EU-3,intraday,pullback,sell,GLEN.L,518.1,100.57,0.09,end of day
+2026-12-31T16:30:00+00:00,EU,EU-10,short,rebound,buy,BT-A.L,217.5,100.0,,rebound signal
 2026-12-31T16:45:00+00:00,US,US-4,intraday,pullback,sell,CRWD,266.04,96.97,-1.1,stop loss
 2026-12-31T16:45:00+00:00,US,US-5,intraday,pullback,sell,PANW,509.51,97.47,-1.23,stop loss
 2026-12-31T17:00:00+00:00,US,US-4,intraday,pullback,buy,CRWD,266.3,96.97,,average-price pullback signal
@@ -359,3 +361,15 @@ time,market,agent,group,concept,action,symbol,price,amount_usd,profit_usd,reason
 2026-12-31T21:00:00+00:00,US,US-7,short,breakout,sell,HPE,48.69,97.38,-2.62,fell below 10-day average
 2026-12-31T21:00:00+00:00,US,US-8,short,breakout,buy,FCX,56.3,96.08,,breakout signal
 2026-12-31T21:00:00+00:00,US,US-10,short,rebound,sell,TSLA,389.99,101.39,1.39,bounced back
+2026-12-31T21:00:00+00:00,RW,RW-10,short,rebound,sell,BEP-UN.TO,53.46,109.53,9.53,bounced back
+2027-01-01T05:00:00+00:00,IN,IN-2,intraday,opening,buy,M&M.NS,3511.0,101.79,,opening breakout signal
+2027-01-01T05:00:00+00:00,IN,IN-3,intraday,opening,buy,MEESHO.NS,292.5,97.73,,opening breakout signal
+2027-01-01T05:45:00+00:00,IN,IN-3,intraday,opening,sell,MEESHO.NS,290.3,96.9,-0.83,stop loss
+2027-01-01T06:00:00+00:00,IN,IN-3,intraday,opening,buy,LAURUSLABS.NS,2705.0,96.9,,opening breakout signal
+2027-01-01T07:30:00+00:00,IN,IN-2,intraday,opening,sell,M&M.NS,3485.7,100.95,-0.83,stop loss
+2027-01-01T07:30:00+00:00,IN,IN-4,intraday,pullback,buy,MEESHO.NS,287.9,101.36,,average-price pullback signal
+2027-01-01T07:45:00+00:00,IN,IN-2,intraday,opening,buy,PAYTM.NS,1710.9,100.95,,opening breakout signal
+2027-01-01T10:00:00+00:00,IN,IN-2,intraday,opening,sell,PAYTM.NS,1707.2,100.63,-0.32,end of day
+2027-01-01T10:00:00+00:00,IN,IN-3,intraday,opening,sell,LAURUSLABS.NS,2706.5,96.86,-0.04,end of day
+2027-01-01T10:00:00+00:00,IN,IN-4,intraday,pullback,sell,MEESHO.NS,289.15,101.69,0.34,end of day
+2027-01-01T10:00:00+00:00,IN,IN-6,short,dip,sell,LAURUSLABS.NS,2701.9,105.67,2.66,profit target
